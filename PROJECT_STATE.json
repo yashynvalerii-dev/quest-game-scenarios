@@ -13,7 +13,7 @@
     "leadDeveloper": "Claude — owns runtime, editor implementation, Firebase and releases; main repository read-only to scenario department"
   },
   "openTasks": [
-    "Verify repaired QA letter appears in developer inbox",
+    "Check developer response to QER-004",
     "Review tracker and outstanding replies",
     "Audit help topics against current API; propose text changes via authorized workflow",
     "Continue trader tests after developer response; plan universal anomaly recipe and a second-universe example",
@@ -34,7 +34,7 @@
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
     "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261202-0940-quest-game-scenarios-to-quest-game-say-display.md",
     "latestQALetterFormatFix": "027ffb2d1fdb0803696f95c3cb89c7a52461af43",
-    "delivery": "Automated inbox confirmation pending at time of update"
+    "delivery": "Confirmed in dev-hub/inbox/quest-game.md on 2026-12-02; inbox/_problems.md reports no errors; developer reply not confirmed."
   },
   "legacyNodeRed": {
     "prototype": {
