@@ -15,12 +15,12 @@
   "openTasks": [
     "Check developer response to QER-004",
     "Review tracker and outstanding replies",
-    "Audit help topics against current API; propose text changes via authorized workflow",
     "Continue trader tests after developer response; plan universal anomaly recipe and a second-universe example",
-    "Reconcile historical Node-RED issues against current contracts without marking untested issues verified"
+    "Reconcile historical Node-RED issues against current contracts without marking untested issues verified",
+    "Review HELP_AUDIT_2026-12-02.md and draft verified help revisions; keep QER-004 pending."
   ],
   "lastDecision": "D-004",
-  "nextStep": "Audit help and prepare reproducible Blockly tests; keep trader say question open.",
+  "nextStep": "Prepare help text revisions in scenario department; validate examples in lab; coordinate transfer to main repo with lead developer or explicit owner authorization.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted"
@@ -108,5 +108,18 @@
     "codeFinding": "Previous QA inspected main: say writes diary; Now has no say rendering. Deployment not independently checked.",
     "evidence": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261202-0940-quest-game-scenarios-to-quest-game-say-display.md",
     "status": "Await developer response; no workaround with delay"
+  },
+  "helpAudit": {
+    "date": "2026-12-02",
+    "path": "HELP_AUDIT_2026-12-02.md",
+    "commit": "3064056980bfdbdc28ba658436cb0151a862975d",
+    "topics": 38,
+    "groups": 11,
+    "classification": {
+      "noObviousMismatch": 9,
+      "clarificationOrVerification": 26,
+      "substantialMismatch": 3
+    },
+    "status": "Initial static audit completed; no live help edits or runtime tests; prepare proposed wording and verify remaining claims."
   }
 }
