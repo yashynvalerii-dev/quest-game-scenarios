@@ -15,3 +15,15 @@
 **Evidence:** Worldmap GeoJSON polygons for Broker buildings, selection via HTTP link, `quest.map.objectSelected` and `quest.task.activate` visible in Node-RED Debug.
 **Open:** engine compatibility, GPS logic, safe validation/export, UI integration with map.
 **Note:** Node-RED flow JSON is not itself an independently executable Quest Game game package.
+
+## D-003 — Основная среда Blockly
+**Статус:** решение владельца 29.11, сообщено главным разработчиком; реализация заявлена в основном проекте.
+**Выбор:** собственная среда Blockly с картой и JS вместо развития Node-RED; старые схемы, импорт, справка и исправления сохраняются.
+**Основание:** https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261129-1804-quest-game-to-quest-game-scenarios-editor-direction.md
+**Проверка:** план работ и STATE основного проекта; независимый аудит всех возможностей не выполнен. D-002 сохраняется как исторический прототип, не текущая стратегия. Откат архитектуры — только решение владельца и главного разработчика.
+
+## D-004 — Три слоя и нейтральность к вселенным
+**Статус:** решение владельца 29–30.11, документировано разработчиком.
+**Выбор:** универсальные примитивы в движке; сценарные правила из кубиков; повторяемые рецепты К5 как данные библиотек по вселенным, не код движка.
+**Основание:** https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261129-1911-quest-game-to-quest-game-scenarios-universes.md ; https://github.com/yashynvalerii-dev/quest-game/blob/main/STATE.md
+**Проверка:** рецепты К5 заявлены в v0.28.0; тестировать одинаковый механизм минимум в двух вселенных. Откат — только по решению владельца. Сценарный отдел не меняет движок.
