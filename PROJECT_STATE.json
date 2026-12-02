@@ -1,41 +1,26 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-11-28",
-  "status": "scenario-lab-integration-tests",
+  "updated": "2026-12-02",
+  "status": "blockly-studio-scenario-tests",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
   },
   "roles": {
     "owner": "approves scope and decisions",
-    "scenarioDepartment": "scenario design, validation, Node-RED mentorship and documentation",
-    "leadDeveloper": "Claude — owns main Quest Game runtime and Node-RED conversion/validation; corporate correspondence and technical contracts are read-only to scenario department"
-  },
-  "prototype": {
-    "nodeRed": "5.0.10",
-    "worldmap": "5.9.2",
-    "brokerExampleId": "way/34294737",
-    "confirmed": [
-      "Broker object polygons rendered in Worldmap",
-      "HTTP selection by brokerId",
-      "Node-RED flow produced quest.task.activate in Debug"
-    ],
-    "notConfirmed": [
-      "automatic native GeoJSON click ID event",
-      "GPS geofence runtime",
-      "Quest Game engine export contract"
-    ]
+    "scenarioDepartment": "Scenario design, visual programming mentorship, reusable K5 recipes, help content, tracker analysis and testing",
+    "leadDeveloper": "Claude — owns runtime, editor implementation, Firebase and releases; main repository read-only to scenario department"
   },
   "openTasks": [
-    "Test shared-target qg-choice edge case and preserve lab evidence",
-    "Discuss choice label behavior only after contract comparison",
-    "Progressive money effects test (buy 0 / decline 100) after baseline",
-    "Keep ENGINE_REQUIREMENTS.md and TESTS/README.md in sync with lab tests",
-    "Coordinate confirmed engine-contract mismatches with lead developer in one concise dev-hub letter"
+    "Verify repaired QA letter appears in developer inbox",
+    "Review tracker and outstanding replies",
+    "Audit help topics against current API; propose text changes via authorized workflow",
+    "Continue trader tests after developer response; plan universal anomaly recipe and a second-universe example",
+    "Reconcile historical Node-RED issues against current contracts without marking untested issues verified"
   ],
-  "lastDecision": "D-001",
-  "nextStep": "Node-RED: both qg-choice outputs to one qg-finish; Deploy → import and verify laboratory; no new block before this check",
+  "lastDecision": "D-004",
+  "nextStep": "Audit help and prepare reproducible Blockly tests; keep trader say question open.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted"
@@ -46,26 +31,82 @@
     "sentMessage": "20261121-1058-quest-game-scenarios-to-quest-game-scenario-editor-coordination",
     "response": "Corporate messages exchanged; inspect dev-hub inbox for latest, not a permanently pending flag",
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
-    "engineRegistry": "ENGINE_REQUIREMENTS.md"
+    "engineRegistry": "ENGINE_REQUIREMENTS.md",
+    "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261202-0940-quest-game-scenarios-to-quest-game-say-display.md",
+    "latestQALetterFormatFix": "027ffb2d1fdb0803696f95c3cb89c7a52461af43",
+    "delivery": "Automated inbox confirmation pending at time of update"
+  },
+  "legacyNodeRed": {
+    "prototype": {
+      "nodeRed": "5.0.10",
+      "worldmap": "5.9.2",
+      "brokerExampleId": "way/34294737",
+      "confirmed": [
+        "Broker object polygons rendered in Worldmap",
+        "HTTP selection by brokerId",
+        "Node-RED flow produced quest.task.activate in Debug"
+      ],
+      "notConfirmed": [
+        "automatic native GeoJSON click ID event",
+        "GPS geofence runtime",
+        "Quest Game engine export contract"
+      ]
+    },
+    "currentTest": {
+      "questId": "logic-test-01",
+      "title": "Риск или победа",
+      "nodeRedTab": "08 Quest Game Logic Test",
+      "lastVerifiedSnapshotUTC": "2026-11-26T18:40:57.428373+00:00",
+      "confirmed": [
+        "Quest qg-quest initializes counter money=100 in exported Node-RED configuration",
+        "Quest with no qg-task was rejected by lab: Add at least one task",
+        "qg-quest → qg-task → qg-finish accepted by lab: one task, two steps, one edge",
+        "Virtual lab GPS+confirm task can advance to a choice",
+        "Choice with two distinct finish targets led to both finish screens in separate runs"
+      ],
+      "open": [
+        "Reproduce issue with two choice outputs to same finish (not yet confirmed)",
+        "Check choice button label f1/f2 vs configured labels",
+        "Test action money -= 100 and variable persistence in both branches"
+      ],
+      "notes": "The qg-task still had GPS enabled; score 0 is not evidence of money=0. Never claim physical GPS or money actions verified.",
+      "evidence": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/DIAGNOSTICS/node-red-full.json"
+    },
+    "openTasks": [
+      "Test shared-target qg-choice edge case and preserve lab evidence",
+      "Discuss choice label behavior only after contract comparison",
+      "Progressive money effects test (buy 0 / decline 100) after baseline",
+      "Keep ENGINE_REQUIREMENTS.md and TESTS/README.md in sync with lab tests",
+      "Coordinate confirmed engine-contract mismatches with lead developer in one concise dev-hub letter"
+    ],
+    "nextStep": "Node-RED: both qg-choice outputs to one qg-finish; Deploy → import and verify laboratory; no new block before this check",
+    "asOf": "2026-11-28"
+  },
+  "editor": {
+    "primary": "Quest Game Blockly studio",
+    "legacy": "Node-RED import and bug fixes only; historical tests retained",
+    "source": "https://github.com/yashynvalerii-dev/quest-game/blob/main/docs/SCENARIO_LANGUAGE.md"
+  },
+  "capabilities": {
+    "status": "Reported implemented by lead developer; not independently acceptance-tested by successor",
+    "K1": "formulas and variables",
+    "K2": "items and backpack",
+    "K3": "zones and timers",
+    "K4": "characters and commands",
+    "K5": "reusable recipes and libraries",
+    "documentedRelease": "v0.29.0 b0035",
+    "releaseSource": "https://github.com/yashynvalerii-dev/quest-game/blob/main/STATE.md",
+    "plan": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
   },
   "currentTest": {
-    "questId": "logic-test-01",
-    "title": "Риск или победа",
-    "nodeRedTab": "08 Quest Game Logic Test",
-    "lastVerifiedSnapshotUTC": "2026-11-26T18:40:57.428373+00:00",
-    "confirmed": [
-      "Quest qg-quest initializes counter money=100 in exported Node-RED configuration",
-      "Quest with no qg-task was rejected by lab: Add at least one task",
-      "qg-quest → qg-task → qg-finish accepted by lab: one task, two steps, one edge",
-      "Virtual lab GPS+confirm task can advance to a choice",
-      "Choice with two distinct finish targets led to both finish screens in separate runs"
+    "title": "Продавец",
+    "version": "v0.29.0 (reported in QA letter)",
+    "reported": [
+      "Repeated NPC conversation and ask menu with Sell / Buy / Leave",
+      "Sell reply appears in diary, not Now"
     ],
-    "open": [
-      "Reproduce issue with two choice outputs to same finish (not yet confirmed)",
-      "Check choice button label f1/f2 vs configured labels",
-      "Test action money -= 100 and variable persistence in both branches"
-    ],
-    "notes": "The qg-task still had GPS enabled; score 0 is not evidence of money=0. Never claim physical GPS or money actions verified.",
-    "evidence": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/DIAGNOSTICS/node-red-full.json"
+    "codeFinding": "Previous QA inspected main: say writes diary; Now has no say rendering. Deployment not independently checked.",
+    "evidence": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261202-0940-quest-game-scenarios-to-quest-game-say-display.md",
+    "status": "Await developer response; no workaround with delay"
   }
 }
