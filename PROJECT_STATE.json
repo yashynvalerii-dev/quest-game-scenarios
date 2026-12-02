@@ -15,12 +15,14 @@
   "openTasks": [
     "Check developer response to QER-004",
     "Review tracker and outstanding replies",
-    "Continue trader tests after developer response; plan universal anomaly recipe and a second-universe example",
     "Reconcile historical Node-RED issues against current contracts without marking untested issues verified",
-    "Review HELP_AUDIT_2026-12-02.md and draft verified help revisions; keep QER-004 pending."
+    "Review HELP_AUDIT_2026-12-02.md and draft verified help revisions; keep QER-004 pending.",
+    "Await QER-006 fix and run R-01/R-02",
+    "Check QER-005 and QER-007–010 replies",
+    "Continue practical help drafts while runtime tests blocked"
   ],
   "lastDecision": "D-004",
-  "nextStep": "Prepare help text revisions in scenario department; validate examples in lab; coordinate transfer to main repo with lead developer or explicit owner authorization.",
+  "nextStep": "Review practical help and verify developer replies; resume regression after published storage fix",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted"
@@ -32,9 +34,9 @@
     "response": "Corporate messages exchanged; inspect dev-hub inbox for latest, not a permanently pending flag",
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
-    "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261202-0940-quest-game-scenarios-to-quest-game-say-display.md",
+    "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261202-1418-quest-game-scenarios-to-quest-game-blockly-depth-second-repro.md",
     "latestQALetterFormatFix": "027ffb2d1fdb0803696f95c3cb89c7a52461af43",
-    "delivery": "Confirmed in dev-hub/inbox/quest-game.md on 2026-12-02; inbox/_problems.md reports no errors; developer reply not confirmed."
+    "delivery": "Confirmed in developer inbox on 2026-12-02"
   },
   "legacyNodeRed": {
     "prototype": {
@@ -99,15 +101,12 @@
     "plan": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
   },
   "currentTest": {
-    "title": "Продавец",
-    "version": "v0.29.0 (reported in QA letter)",
-    "reported": [
-      "Repeated NPC conversation and ask menu with Sell / Buy / Leave",
-      "Sell reply appears in diary, not Now"
-    ],
-    "codeFinding": "Previous QA inspected main: say writes diary; Now has no say rendering. Deployment not independently checked.",
-    "evidence": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261202-0940-quest-game-scenarios-to-quest-game-say-display.md",
-    "status": "Await developer response; no workaround with delay"
+    "title": "Продавец / Аномалия — тест 01",
+    "status": "Blocked on QER-006 storage failure; anomaly periodic damage confirmed in virtual lab",
+    "evidence": "TESTS/QA_BLOCKLY_2026-12-02.md",
+    "regression": "TESTS/REGRESSION_QER-006.md",
+    "version": "Live build not independently verified",
+    "warning": "Both saved workspaces contain detached executable blocks; do not run as-is"
   },
   "helpAudit": {
     "date": "2026-12-02",
@@ -120,6 +119,7 @@
       "clarificationOrVerification": 26,
       "substantialMismatch": 3
     },
-    "status": "Initial static audit completed; no live help edits or runtime tests; prepare proposed wording and verify remaining claims."
+    "status": "Initial audit plus nine practical draft sections; live help unchanged",
+    "practicalDraft": "HELP_BLOCKLY_PRACTICAL_DRAFT.md"
   }
 }
