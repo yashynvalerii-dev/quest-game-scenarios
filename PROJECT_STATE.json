@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "status": "blockly-studio-scenario-tests",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
@@ -21,11 +21,18 @@
     "Check QER-005 and QER-007–010 replies",
     "Continue practical help drafts while runtime tests blocked"
   ],
-  "lastDecision": "D-004",
+  "lastDecision": "D-005",
   "nextStep": "Review practical help and verify developer replies; resume regression after published storage fix",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
-    "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted"
+    "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
+    "industryPractices": {
+      "decision": "D-005",
+      "mandatory": true,
+      "rule": "Use proven game-industry practices and compatible ready-made free solutions first. No production workarounds or duplicated data/rules. Notify owner before nonstandard approaches; own solutions only with justification and explicit approval.",
+      "source": "DECISIONS.md",
+      "bridge": "Approved and communicated; implementation and acceptance not verified"
+    }
   },
   "communication": {
     "corporateHub": "yashynvalerii-dev/dev-hub",
@@ -121,5 +128,6 @@
     },
     "status": "Initial audit plus nine practical draft sections; live help unchanged",
     "practicalDraft": "HELP_BLOCKLY_PRACTICAL_DRAFT.md"
-  }
+  },
+  "documentationScopeNote": "2026-12-07 update records D-005 only; older QA/status fields are historical as of 2026-12-02 and require reconciliation against current developer reports and lab evidence."
 }
