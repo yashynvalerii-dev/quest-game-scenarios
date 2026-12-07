@@ -36,6 +36,10 @@ Private companion: `yashynvalerii-dev/quest-game-scenarios-private` (access requ
 - `SCENARIOS/README.md`: public reusable scenarios
 - `TESTS/README.md`: empirical outcomes, not claims
 
+## Обязательный инженерный принцип (2026-12-07)
+
+Сначала проверенные практики игровой индустрии и готовые совместимые бесплатные решения. Костыли и собственные обходы не допускаются. При нестандартном решении или недостатке API сообщать владельцу до реализации, обосновывать альтернативы и согласовывать собственную разработку. Единый источник данных, разделение ответственности и повторное использование обязательны. Полный регламент — [D-005](DECISIONS.md#d-005--проверенные-практики-игровой-индустрии-отказ-от-костылей).
+
 ## Operating protocol
 1. Capture user's idea verbatim in a draft.
 2. Review for logic, player experience, safety, feasibility, and conflicts.
