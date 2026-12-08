@@ -20,7 +20,7 @@
     "Check corporate inbox, tracker and plan each session"
   ],
   "lastDecision": "D-006",
-  "nextStep": "15.12: confirm acceptScrap() Blockly function starts a1; then verify activity status API and connect full Ink dialogue; manual collect tests",
+  "nextStep": "15.12 revised: configure a1/t1 for journal and delivery, replace auto-completion with setProgress; then Ink acceptance and delivery",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -105,13 +105,13 @@
     "K3": "zones and timers",
     "K4": "characters and commands",
     "K5": "reusable recipes and libraries",
-    "documentedRelease": "v0.70.0 b0096",
+    "documentedRelease": "v0.71.0",
     "releaseSource": "https://github.com/yashynvalerii-dev/quest-game/blob/main/STATE.md",
     "plan": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
   },
   "currentTest": {
     "title": "Учебный торговец / Free Play",
-    "version": "v0.70.0 b0096",
+    "version": "v0.71.0 (developer report; manual lab pending)",
     "status": "Primary seeding and trade verified in virtual lab; checkScrap and two handlers verified in editor; acceptScrap instructed, not confirmed; no runtime quest completion yet",
     "evidence": "TESTS/QA_BLOCKLY_2026-12-07_08.md",
     "handoff": "HANDOFF_CURRENT.md",
