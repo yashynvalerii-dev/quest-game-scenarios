@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-12-07",
-  "status": "blockly-studio-scenario-tests",
+  "updated": "2026-12-08",
+  "status": "blockly-free-play-qa",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -13,16 +13,14 @@
     "leadDeveloper": "Claude — owns runtime, editor implementation, Firebase and releases; main repository read-only to scenario department"
   },
   "openTasks": [
-    "Check developer response to QER-004",
-    "Review tracker and outstanding replies",
-    "Reconcile historical Node-RED issues against current contracts without marking untested issues verified",
-    "Review HELP_AUDIT_2026-12-02.md and draft verified help revisions; keep QER-004 pending.",
-    "Await QER-006 fix and run R-01/R-02",
-    "Check QER-005 and QER-007–010 replies",
-    "Continue practical help drafts while runtime tests blocked"
+    "Confirm acceptScrap and connect Ink; test collect then deliver, rewards/reputation",
+    "Manual QA v0.69 zone exposure and v0.70 optional/shared location",
+    "Next developer letter: journal item-zone localization and report timestamp semantics; recheck sidebar label for linked zone",
+    "Reconcile historical QER and run outstanding R-01/R-02, popup, timer, GPS tests",
+    "Check corporate inbox, tracker and plan each session"
   ],
-  "lastDecision": "D-005",
-  "nextStep": "Review practical help and verify developer replies; resume regression after published storage fix",
+  "lastDecision": "D-006",
+  "nextStep": "15.12: confirm acceptScrap() Blockly function starts a1; then verify activity status API and connect full Ink dialogue; manual collect tests",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -31,7 +29,11 @@
       "mandatory": true,
       "rule": "Use proven game-industry practices and compatible ready-made free solutions first. No production workarounds or duplicated data/rules. Notify owner before nonstandard approaches; own solutions only with justification and explicit approval.",
       "source": "DECISIONS.md",
-      "bridge": "Approved and communicated; implementation and acceptance not verified"
+      "bridge": "Implemented v0.62, manual trade verified v0.65–0.70"
+    },
+    "freePlay": {
+      "decision": "D-006",
+      "rule": "Activity = player objective; zones and logic = world behavior independent of quests"
     }
   },
   "communication": {
@@ -41,9 +43,9 @@
     "response": "Corporate messages exchanged; inspect dev-hub inbox for latest, not a permanently pending flag",
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
-    "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261202-1418-quest-game-scenarios-to-quest-game-blockly-depth-second-repro.md",
-    "latestQALetterFormatFix": "027ffb2d1fdb0803696f95c3cb89c7a52461af43",
-    "delivery": "Confirmed in developer inbox on 2026-12-02"
+    "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261208-0010-quest-game-scenarios-to-quest-game-trade-qa-final.md",
+    "delivery": "Developer response indexed 20261208-1126; other historical messages retained in hub",
+    "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261208-1110-quest-game-scenarios-to-quest-game-task-place.md"
   },
   "legacyNodeRed": {
     "prototype": {
@@ -97,23 +99,23 @@
     "source": "https://github.com/yashynvalerii-dev/quest-game/blob/main/docs/SCENARIO_LANGUAGE.md"
   },
   "capabilities": {
-    "status": "Reported implemented by lead developer; not independently acceptance-tested by successor",
+    "status": "See current QA for verified vs developer-reported features",
     "K1": "formulas and variables",
     "K2": "items and backpack",
     "K3": "zones and timers",
     "K4": "characters and commands",
     "K5": "reusable recipes and libraries",
-    "documentedRelease": "v0.29.0 b0035",
+    "documentedRelease": "v0.70.0 b0096",
     "releaseSource": "https://github.com/yashynvalerii-dev/quest-game/blob/main/STATE.md",
     "plan": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
   },
   "currentTest": {
-    "title": "Продавец / Аномалия — тест 01",
-    "status": "Blocked on QER-006 storage failure; anomaly periodic damage confirmed in virtual lab",
-    "evidence": "TESTS/QA_BLOCKLY_2026-12-02.md",
-    "regression": "TESTS/REGRESSION_QER-006.md",
-    "version": "Live build not independently verified",
-    "warning": "Both saved workspaces contain detached executable blocks; do not run as-is"
+    "title": "Учебный торговец / Free Play",
+    "version": "v0.70.0 b0096",
+    "status": "Primary seeding and trade verified in virtual lab; checkScrap and two handlers verified in editor; acceptScrap instructed, not confirmed; no runtime quest completion yet",
+    "evidence": "TESTS/QA_BLOCKLY_2026-12-07_08.md",
+    "handoff": "HANDOFF_CURRENT.md",
+    "lastEditorReportUTC": "2026-12-08T12:06:00Z"
   },
   "helpAudit": {
     "date": "2026-12-02",
@@ -129,5 +131,5 @@
     "status": "Initial audit plus nine practical draft sections; live help unchanged",
     "practicalDraft": "HELP_BLOCKLY_PRACTICAL_DRAFT.md"
   },
-  "documentationScopeNote": "2026-12-07 update records D-005 only; older QA/status fields are historical as of 2026-12-02 and require reconciliation against current developer reports and lab evidence."
+  "documentationScopeNote": "Current checkpoint 2026-12-08; legacyNodeRed and helpAudit are historical, unresolved tests not silently closed. Full source reports not published for privacy."
 }
