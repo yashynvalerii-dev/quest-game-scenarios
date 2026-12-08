@@ -59,3 +59,8 @@ A cross-project recommendation from STALKER GPS proposes a stable registry of te
 ## Current direction (2026-12-02)
 
 Blockly studio is the primary environment. K1–K5 and help are reported implemented by lead developer; verify behavior in lab, not merely from release notes. The scenario department owns reusable recipes, scenario design, help drafts and tracker analysis. Read the updated PROJECT_STATE.json and NEW_CHAT_START.md before following historical Node-RED instructions. Current QA: player messages via say (diary vs Now). See ENGINE_REQUIREMENTS.md and TESTS/README.md. Main project read-only. Source: https://github.com/yashynvalerii-dev/quest-game/blob/main/docs/SCENARIO_LANGUAGE.md.
+
+
+## Актуальная точка 08.12.2026
+
+[HANDOFF_CURRENT.md](HANDOFF_CURRENT.md) — точка продолжения урока и актуальная конфигурация. [QA 07–08.12](TESTS/QA_BLOCKLY_2026-12-07_08.md) — результаты и ограничения. Blockly/Ink, Free Play, торговля и диагностический засев вручную проверены; автоматический зачёт пока проверен только по конфигурации. v0.70.0 b0096. Следующее: подтвердить acceptScrap и подключить диалог. D-006 отделяет цели игрока от устройства мира. Старые разделы выше — история. Обновлять точку продолжения после значимых изменений, не ждать окончания чата.
