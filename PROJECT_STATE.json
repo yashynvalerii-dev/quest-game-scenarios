@@ -18,9 +18,10 @@
     "Retest NPC interaction exit and journal progress display after engine fix",
     "Verify source Firestore rules synchronization and cold reload; no unauthorized edits",
     "Outstanding zone effects, field test and historical regressions",
-    "Check corporate inbox, tracker and plan each session"
+    "Check corporate inbox, tracker and plan each session",
+    "Research candidate RPG and multiplayer references; await lead developer's compatibility/options assessment without changing approved roadmap"
   ],
-  "lastDecision": "D-008",
+  "lastDecision": "D-009",
   "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
@@ -36,7 +37,14 @@
       "decision": "D-006",
       "rule": "Activity = player objective; zones and logic = world behavior independent of quests"
     },
-    "codeComments": "D-008: Russian comments for supplied code; checkpoints continuously, full Ink replacement when needed."
+    "codeComments": "D-008: Russian comments for supplied code; checkpoints continuously, full Ink replacement when needed.",
+    "realWorldRPG": {
+      "decision": "D-009",
+      "goal": "Transfer RPG from the monitor into the real world; universal GPS RPG platform with optional activities and multiplayer direction",
+      "reuse": "Prefer proven existing compatible solutions, adapt what exists before custom development; follow D-005–D-007",
+      "status": "Owner-approved strategic direction; technologies, scope, implementation and release order not approved",
+      "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md"
+    }
   },
   "communication": {
     "corporateHub": "yashynvalerii-dev/dev-hub",
@@ -48,7 +56,8 @@
     "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1450-quest-game-scenarios-to-quest-game-free-play-gps-freeze.md",
     "delivery": "Both QER-023 letters (GPS freeze and systemic world lifecycle audit) confirmed indexed in dev-hub/inbox/quest-game.md; inbox/_problems.md empty; no developer reply yet (checked 2026-12-09).",
     "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md",
-    "latestAuditLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1455-quest-game-scenarios-to-quest-game-world-lifecycle-audit.md"
+    "latestAuditLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1455-quest-game-scenarios-to-quest-game-world-lifecycle-audit.md",
+    "latestStrategyLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md"
   },
   "legacyNodeRed": {
     "prototype": {
