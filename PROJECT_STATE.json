@@ -26,7 +26,8 @@
     "QER-027: empty multiplayer map without Broker, gradual live-world publication, stable world identity and preserved progress; await lead developer assessment",
     "QER-028: audit and plan creator-only administrative world closure; independent optional activities including radio direction finding; preserve individual results, no repo merger",
     "QER-029: study ready-made community systems, secure server-authorized membership/visibility and pennant interface; verify current deployed GPS/ping access separately, await lead developer assessment",
-    "QER-030: assess geographic scope independent of Broker, optional shared NPC/service population by demand, atomic deduplication and safe lifecycle; await lead developer assessment"
+    "QER-030: assess geographic scope independent of Broker, optional shared NPC/service population by demand, atomic deduplication and safe lifecycle; await lead developer assessment",
+    "QER-031: distinguish editor tool view from logic conversion and administrative entitlements; non-destructive switching and QA"
   ],
   "lastDecision": "D-011",
   "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
@@ -84,7 +85,8 @@
     "latestEmptyWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1845-quest-game-scenarios-to-quest-game-empty-live-world.md",
     "latestPersistentWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1853-quest-game-scenarios-to-quest-game-persistent-world-platform.md",
     "latestPlayerCommunitiesLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1906-quest-game-scenarios-to-quest-game-player-communities.md",
-    "latestDynamicWorldPopulationLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1919-quest-game-scenarios-to-quest-game-dynamic-world-population.md"
+    "latestDynamicWorldPopulationLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1919-quest-game-scenarios-to-quest-game-dynamic-world-population.md",
+    "latestEditorViewClarificationLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1926-quest-game-scenarios-to-quest-game-editor-view-clarification.md"
   },
   "legacyNodeRed": {
     "prototype": {
