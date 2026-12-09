@@ -152,3 +152,13 @@ onLose("class1", function(step){checkScrap();});
 
 ## Контрольная точка 09.12.2026 10:05 UTC — переход на JS
 Владелец решил испытать штатный режим «Код как источник», работать с JS и картой без Blockly. При переключении v0.71.0 b0097 возник permission-denied. Причина: format.js допускает script.mode='code', firestore.rules допускал только code/blocks. Владелец вручную исправил правила в Firebase Console: hasOnly(['code','blocks','mode']) и дополнительное условие (!('mode' in d.script) || d.script.mode == 'code'); остальная авторизация и ограничения сохранены. Скриншот подтверждает «Сохранено», свежий отчёт 10:05 подтверждает JS-режим без кубиков, прежние функции и Ink, анализатор без замечаний. Полный облачный повторный вход без локального кэша и runtime-регрессии не проверены. Репозиторий движка не изменён; требуется синхронизация firestore.rules главным разработчиком (либо отдельное явное разрешение владельца на изменение). Письмо о блокере: dev-hub/messages/20261209-0923-quest-game-scenarios-to-quest-game-js-save.md, commit 52efbfa67ee1a9957b62b51c83d3c880fb3355c8. Предложение трёх уровней редактора: dev-hub/messages/20261209-0955-quest-game-scenarios-to-quest-game-editor-levels.md, commit 832be4f1ec9a112f8ceb675af2a9d4cf0df7a2ec. В отчёте t1 место zone2 (не соответствует тексту про свалку), нужно выбрать «нет». Следующий шаг: добавить onActivityEnd(a1) с наградой 30 при done, проверить сохранение и пять обработчиков, затем штраф и Ink. Пока нового обработчика нет. Не возвращаться к Blockly: исходные кубики удалены при переключении.
+
+## Контрольная точка 09.12.2026 10:19 UTC — шаг 15.16
+Отчёт v0.71.0 b0097 подтверждает добавление ровно одного нового обработчика:
+```js
+onActivityEnd("a1", function (step) {
+  if (step === "done") { add("coins", 30); }
+  if (step === "failed") { setProp("npc1", "reputation", prop("npc1", "reputation") - 5); }
+});
+``
+Анализатор без замечаний; runtime ещё не испытан. Остальные функции и Ink без изменений, t1 место всё ещё zone2 (нужно «нет», STUDIO_GUIDE §3.6). Следующий шаг 15.17.1: добавить function scrapState(){return activityState("a1");} pure("scrapState"); и function refuseScrap(){if(activityState("a1") !== "running") return false; failActivity("a1"); return true;}. Проверено по public/engine/dialog.js (activityState не входит в DIALOG_API), public/engine/script.js (activityState входит в READ_API), docs/BLOCKS.md и STUDIO_GUIDE. Пока функции не добавлены. Далее полная замена Ink с сохранением торговли. Письмо о восстановлении JS commit 23ec430816f191e4e165346c0be6caf107601bac; предложение CodeMirror 6 commit 1525c20bd78d7b6f63351a29efd2c4c2c9f26a9e в dev-hub. Не публиковать частные данные.
