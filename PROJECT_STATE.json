@@ -27,7 +27,8 @@
     "QER-028: audit and plan creator-only administrative world closure; independent optional activities including radio direction finding; preserve individual results, no repo merger",
     "QER-029: study ready-made community systems, secure server-authorized membership/visibility and pennant interface; verify current deployed GPS/ping access separately, await lead developer assessment",
     "QER-030: assess geographic scope independent of Broker, optional shared NPC/service population by demand, atomic deduplication and safe lifecycle; await lead developer assessment",
-    "QER-031: distinguish editor tool view from logic conversion and administrative entitlements; non-destructive switching and QA"
+    "QER-031: distinguish editor tool view from logic conversion and administrative entitlements; non-destructive switching and QA",
+    "QER-032: human/automatic NPC controller handoff, stable identity, delegated commands, atomic authority transition and GPS/privacy QA; await lead developer assessment"
   ],
   "lastDecision": "D-011",
   "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
@@ -86,7 +87,8 @@
     "latestPersistentWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1853-quest-game-scenarios-to-quest-game-persistent-world-platform.md",
     "latestPlayerCommunitiesLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1906-quest-game-scenarios-to-quest-game-player-communities.md",
     "latestDynamicWorldPopulationLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1919-quest-game-scenarios-to-quest-game-dynamic-world-population.md",
-    "latestEditorViewClarificationLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1926-quest-game-scenarios-to-quest-game-editor-view-clarification.md"
+    "latestEditorViewClarificationLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1926-quest-game-scenarios-to-quest-game-editor-view-clarification.md",
+    "latestNpcControllerHandoffLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2032-quest-game-scenarios-to-quest-game-npc-controller-handoff.md"
   },
   "legacyNodeRed": {
     "prototype": {
