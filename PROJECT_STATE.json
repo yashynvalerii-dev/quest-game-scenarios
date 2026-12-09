@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-09",
-  "status": "js-ink-sequential-quest-qa",
+  "status": "blocked-free-play-gps-after-first-finish",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -21,7 +21,7 @@
     "Check corporate inbox, tracker and plan each session"
   ],
   "lastDecision": "D-008",
-  "nextStep": "11.9.1: continue existing lab run; wait for report after a1 delivery and appearance of a2 offer; do not reset or accept a2 yet",
+  "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -45,8 +45,8 @@
     "response": "Corporate messages exchanged; inspect dev-hub inbox for latest, not a permanently pending flag",
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
-    "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1305-quest-game-scenarios-to-quest-game-progress-display.md",
-    "delivery": "All 25 outgoing 09 Dec letters through 14:30 indexed in lead inbox; format error index empty; incoming latest v0.71 letter 08 Dec",
+    "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1450-quest-game-scenarios-to-quest-game-free-play-gps-freeze.md",
+    "delivery": "25 earlier letters indexed; new blocker letter committed, delivery index pending",
     "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md"
   },
   "legacyNodeRed": {
@@ -114,7 +114,7 @@
   "currentTest": {
     "title": "Учебный торговец / two sequential Free Play activities",
     "version": "v0.71.0 b0097",
-    "status": "a1 previously manually delivered; a2 code and Ink static validation passed; current run a1 ready 6/3, coins90, delivery not yet reported",
+    "status": "a1 done, a2 running 1/3, coins30; spatial QA blocked after end1",
     "evidence": "TESTS/QA_JS_2026-12-09.md",
     "handoff": "HANDOFF_CURRENT.md",
     "scenario": "SCENARIOS/TRADER_CURRENT.md",
