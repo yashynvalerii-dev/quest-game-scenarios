@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-12-08",
-  "status": "blockly-free-play-qa",
+  "updated": "2026-12-09",
+  "status": "js-ink-sequential-quest-qa",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -13,14 +13,15 @@
     "leadDeveloper": "Claude — owns runtime, editor implementation, Firebase and releases; main repository read-only to scenario department"
   },
   "openTasks": [
-    "Confirm acceptScrap and connect Ink; test collect then deliver, rewards/reputation",
-    "Manual QA v0.69 zone exposure and v0.70 optional/shared location",
-    "Next developer letter: journal item-zone localization and report timestamp semantics; recheck sidebar label for linked zone",
-    "Reconcile historical QER and run outstanding R-01/R-02, popup, timer, GPS tests",
+    "Finish 11.9.1 then a2 acceptance/progress/delivery/refusal/F5 tests",
+    "Verify reputation from actual property when report supports it",
+    "Retest NPC interaction exit and journal progress display after engine fix",
+    "Verify source Firestore rules synchronization and cold reload; no unauthorized edits",
+    "Outstanding zone effects, field test and historical regressions",
     "Check corporate inbox, tracker and plan each session"
   ],
-  "lastDecision": "D-006",
-  "nextStep": "15.12 revised: configure a1/t1 for journal and delivery, replace auto-completion with setProgress; then Ink acceptance and delivery",
+  "lastDecision": "D-008",
+  "nextStep": "11.9.1: continue existing lab run; wait for report after a1 delivery and appearance of a2 offer; do not reset or accept a2 yet",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -34,7 +35,8 @@
     "freePlay": {
       "decision": "D-006",
       "rule": "Activity = player objective; zones and logic = world behavior independent of quests"
-    }
+    },
+    "codeComments": "D-008: Russian comments for supplied code; checkpoints continuously, full Ink replacement when needed."
   },
   "communication": {
     "corporateHub": "yashynvalerii-dev/dev-hub",
@@ -43,9 +45,9 @@
     "response": "Corporate messages exchanged; inspect dev-hub inbox for latest, not a permanently pending flag",
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
-    "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261208-0010-quest-game-scenarios-to-quest-game-trade-qa-final.md",
-    "delivery": "Developer response indexed 20261208-1126; other historical messages retained in hub",
-    "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261208-1110-quest-game-scenarios-to-quest-game-task-place.md"
+    "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1305-quest-game-scenarios-to-quest-game-progress-display.md",
+    "delivery": "All 25 outgoing 09 Dec letters through 14:30 indexed in lead inbox; format error index empty; incoming latest v0.71 letter 08 Dec",
+    "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md"
   },
   "legacyNodeRed": {
     "prototype": {
@@ -94,7 +96,7 @@
     "asOf": "2026-11-28"
   },
   "editor": {
-    "primary": "Quest Game Blockly studio",
+    "primary": "Quest Game studio: map + JS + Ink (Blockly supported, do not switch current draft back)",
     "legacy": "Node-RED import and bug fixes only; historical tests retained",
     "source": "https://github.com/yashynvalerii-dev/quest-game/blob/main/docs/SCENARIO_LANGUAGE.md"
   },
@@ -110,12 +112,15 @@
     "plan": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
   },
   "currentTest": {
-    "title": "Учебный торговец / Free Play",
-    "version": "v0.71.0 (developer report; manual lab pending)",
-    "status": "Primary seeding and trade verified in virtual lab; checkScrap and two handlers verified in editor; acceptScrap instructed, not confirmed; no runtime quest completion yet",
-    "evidence": "TESTS/QA_BLOCKLY_2026-12-07_08.md",
+    "title": "Учебный торговец / two sequential Free Play activities",
+    "version": "v0.71.0 b0097",
+    "status": "a1 previously manually delivered; a2 code and Ink static validation passed; current run a1 ready 6/3, coins90, delivery not yet reported",
+    "evidence": "TESTS/QA_JS_2026-12-09.md",
     "handoff": "HANDOFF_CURRENT.md",
-    "lastEditorReportUTC": "2026-12-08T12:06:00Z"
+    "scenario": "SCENARIOS/TRADER_CURRENT.md",
+    "lastEditorReportUTC": "2026-12-09T14:26:00Z",
+    "lastBuildUTC": "2026-12-09T14:27:49.577Z",
+    "lastObservationUTC": "2026-12-09T14:41:00Z"
   },
   "helpAudit": {
     "date": "2026-12-02",
@@ -131,5 +136,5 @@
     "status": "Initial audit plus nine practical draft sections; live help unchanged",
     "practicalDraft": "HELP_BLOCKLY_PRACTICAL_DRAFT.md"
   },
-  "documentationScopeNote": "Current checkpoint 2026-12-08; legacyNodeRed and helpAudit are historical, unresolved tests not silently closed. Full source reports not published for privacy."
+  "documentationScopeNote": "Current checkpoint 2026-12-09; old Node-RED and help audit historical; raw reports excluded for privacy; prior QA partial limitations retained."
 }
