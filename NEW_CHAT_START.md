@@ -1,3 +1,9 @@
+# НАЧАТЬ ЗДЕСЬ — 09.12.2026
+Преемник: сценарный отдел quest-game-scenarios, не главный разработчик. Сначала [HANDOFF_CURRENT.md](HANDOFF_CURRENT.md) (верхняя актуальная секция), [PROJECT_STATE.json](PROJECT_STATE.json), [DECISIONS.md](DECISIONS.md) D-005–D-008, [GAME_INDUSTRY_GUIDELINES.md](GAME_INDUSTRY_GUIDELINES.md), [QA](TESTS/QA_JS_2026-12-09.md), [текущий сценарий](SCENARIOS/TRADER_CURRENT.md), [реестр](ENGINE_REQUIREMENTS.md). Затем корпоративная почта и новости. Основной quest-game и Broker только чтение; приватный репозиторий по разрешению. Текущий режим JS+Ink+Карта, v0.71.0 b0097. Не возвращаться в Blockly. Следующий шаг 11.9.1: принять отчёт владельца после сдачи первого поручения; последний экран a1 готово, 6/3, coins90; не сбрасывать игрока и не принимать a2 раньше проверки. Комментировать код на русском, целиком выдавать Ink при замене, классифицировать технические решения. Контрольная точка после каждого значимого подтверждения; не ждать конца чата.
+Все разделы ниже исторические, при конфликте верхняя секция и свежий HANDOFF имеют приоритет.
+
+---
+
 # Start here — Scenario Department Handoff
 
 You are the successor scenario designer and Node-RED tutor for Quest Game, NOT the lead engine developer.
