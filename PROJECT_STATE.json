@@ -23,9 +23,10 @@
     "QER-024: assess offline multiplayer conflict resolution, durable outbox and authoritative shared state; await lead developer assessment, no implementation approval",
     "QER-025: audit clock use, GNSS/holdover and time uncertainty; await lead developer assessment",
     "QER-026: lead developer to place native shell/background GPS in logical roadmap stage; compare free candidates, Android prototype before iOS, no spending or implementation approval",
-    "QER-027: empty multiplayer map without Broker, gradual live-world publication, stable world identity and preserved progress; await lead developer assessment"
+    "QER-027: empty multiplayer map without Broker, gradual live-world publication, stable world identity and preserved progress; await lead developer assessment",
+    "QER-028: audit and plan creator-only administrative world closure; independent optional activities including radio direction finding; preserve individual results, no repo merger"
   ],
-  "lastDecision": "D-010",
+  "lastDecision": "D-011",
   "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
@@ -54,6 +55,13 @@
       "rule": "Unified server UTC, client estimate with source/uncertainty including GNSS when available and monotonic holdover, separate world and lab time",
       "status": "Owner agreed with principle and proposed GNSS fallback; implementation contract and timing pending",
       "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1745-quest-game-scenarios-to-quest-game-unified-game-clock.md"
+    },
+    "persistentWorld": {
+      "decision": "D-011",
+      "rule": "Persistent world; only creator can close it administratively. Activities and scenario commands never close the world. Functional reuse of Trip Group, Radar Fox, STALKER GPS; no repository merger or discontinuation.",
+      "supersedes": "2026-12-05 Free Play assessment section 6 item 2 insofar as scenario endGame may terminate the entire world",
+      "status": "Owner decision; implementation, migration, administrative states and timing pending",
+      "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1853-quest-game-scenarios-to-quest-game-persistent-world-platform.md"
     }
   },
   "communication": {
@@ -71,7 +79,8 @@
     "latestOfflineArchitectureLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1731-quest-game-scenarios-to-quest-game-offline-world-conflicts.md",
     "latestClockLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1745-quest-game-scenarios-to-quest-game-unified-game-clock.md",
     "latestNativeShellLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1811-quest-game-scenarios-to-quest-game-native-shell-roadmap.md",
-    "latestEmptyWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1845-quest-game-scenarios-to-quest-game-empty-live-world.md"
+    "latestEmptyWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1845-quest-game-scenarios-to-quest-game-empty-live-world.md",
+    "latestPersistentWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1853-quest-game-scenarios-to-quest-game-persistent-world-platform.md"
   },
   "legacyNodeRed": {
     "prototype": {
