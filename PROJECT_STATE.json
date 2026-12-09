@@ -24,7 +24,8 @@
     "QER-025: audit clock use, GNSS/holdover and time uncertainty; await lead developer assessment",
     "QER-026: lead developer to place native shell/background GPS in logical roadmap stage; compare free candidates, Android prototype before iOS, no spending or implementation approval",
     "QER-027: empty multiplayer map without Broker, gradual live-world publication, stable world identity and preserved progress; await lead developer assessment",
-    "QER-028: audit and plan creator-only administrative world closure; independent optional activities including radio direction finding; preserve individual results, no repo merger"
+    "QER-028: audit and plan creator-only administrative world closure; independent optional activities including radio direction finding; preserve individual results, no repo merger",
+    "QER-029: study ready-made community systems, secure server-authorized membership/visibility and pennant interface; verify current deployed GPS/ping access separately, await lead developer assessment"
   ],
   "lastDecision": "D-011",
   "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
@@ -80,7 +81,8 @@
     "latestClockLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1745-quest-game-scenarios-to-quest-game-unified-game-clock.md",
     "latestNativeShellLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1811-quest-game-scenarios-to-quest-game-native-shell-roadmap.md",
     "latestEmptyWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1845-quest-game-scenarios-to-quest-game-empty-live-world.md",
-    "latestPersistentWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1853-quest-game-scenarios-to-quest-game-persistent-world-platform.md"
+    "latestPersistentWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1853-quest-game-scenarios-to-quest-game-persistent-world-platform.md",
+    "latestPlayerCommunitiesLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1906-quest-game-scenarios-to-quest-game-player-communities.md"
   },
   "legacyNodeRed": {
     "prototype": {
