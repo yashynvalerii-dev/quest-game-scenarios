@@ -13,7 +13,7 @@
     "leadDeveloper": "Claude — owns runtime, editor implementation, Firebase and releases; main repository read-only to scenario department"
   },
   "openTasks": [
-    "Finish 11.9.1 then a2 acceptance/progress/delivery/refusal/F5 tests",
+    "After engine fix, verify GPS/tick after end1 with current a1 done, a2 running 1/3, coins30; then a2 progress/delivery/refusal/F5 tests",
     "Verify reputation from actual property when report supports it",
     "Retest NPC interaction exit and journal progress display after engine fix",
     "Verify source Firestore rules synchronization and cold reload; no unauthorized edits",
@@ -46,8 +46,9 @@
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
     "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1450-quest-game-scenarios-to-quest-game-free-play-gps-freeze.md",
-    "delivery": "25 earlier letters indexed; new blocker letter committed, delivery index pending",
-    "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md"
+    "delivery": "Both QER-023 letters (GPS freeze and systemic world lifecycle audit) confirmed indexed in dev-hub/inbox/quest-game.md; inbox/_problems.md empty; no developer reply yet (checked 2026-12-09).",
+    "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md",
+    "latestAuditLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1455-quest-game-scenarios-to-quest-game-world-lifecycle-audit.md"
   },
   "legacyNodeRed": {
     "prototype": {
@@ -120,7 +121,7 @@
     "scenario": "SCENARIOS/TRADER_CURRENT.md",
     "lastEditorReportUTC": "2026-12-09T14:26:00Z",
     "lastBuildUTC": "2026-12-09T14:27:49.577Z",
-    "lastObservationUTC": "2026-12-09T14:41:00Z"
+    "lastObservationUTC": "2026-12-09T14:47:00Z"
   },
   "helpAudit": {
     "date": "2026-12-02",
