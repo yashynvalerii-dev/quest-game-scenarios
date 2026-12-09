@@ -20,9 +20,10 @@
     "Outstanding zone effects, field test and historical regressions",
     "Check corporate inbox, tracker and plan each session",
     "Research candidate RPG and multiplayer references; await lead developer's compatibility/options assessment without changing approved roadmap",
-    "QER-024: assess offline multiplayer conflict resolution, durable outbox and authoritative shared state; await lead developer assessment, no implementation approval"
+    "QER-024: assess offline multiplayer conflict resolution, durable outbox and authoritative shared state; await lead developer assessment, no implementation approval",
+    "QER-025: audit clock use, GNSS/holdover and time uncertainty; await lead developer assessment"
   ],
-  "lastDecision": "D-009",
+  "lastDecision": "D-010",
   "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
@@ -45,6 +46,12 @@
       "reuse": "Prefer proven existing compatible solutions, adapt what exists before custom development; follow D-005–D-007",
       "status": "Owner-approved strategic direction; technologies, scope, implementation and release order not approved",
       "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md"
+    },
+    "unifiedGameClock": {
+      "decision": "D-010",
+      "rule": "Unified server UTC, client estimate with source/uncertainty including GNSS when available and monotonic holdover, separate world and lab time",
+      "status": "Owner agreed with principle and proposed GNSS fallback; implementation contract and timing pending",
+      "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1745-quest-game-scenarios-to-quest-game-unified-game-clock.md"
     }
   },
   "communication": {
@@ -59,7 +66,8 @@
     "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md",
     "latestAuditLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1455-quest-game-scenarios-to-quest-game-world-lifecycle-audit.md",
     "latestStrategyLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md",
-    "latestOfflineArchitectureLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1731-quest-game-scenarios-to-quest-game-offline-world-conflicts.md"
+    "latestOfflineArchitectureLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1731-quest-game-scenarios-to-quest-game-offline-world-conflicts.md",
+    "latestClockLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1745-quest-game-scenarios-to-quest-game-unified-game-clock.md"
   },
   "legacyNodeRed": {
     "prototype": {
