@@ -1,3 +1,8 @@
+# Актуальный протокол 09.12.2026
+[QA_JS_2026-12-09.md](QA_JS_2026-12-09.md) — текущая серия Free Play, проверка сдачи/отказа/F5 первого поручения и начало последовательных поручений. Код [TRADER_CURRENT](../SCENARIOS/TRADER_CURRENT.md). Следующее испытание 11.9.1. Старые записи ниже исторические; непроверенные регрессии не закрыты.
+
+---
+
 # Test evidence and acceptance criteria
 
 Never label a capability 'implemented' based solely on an anticipated output.
