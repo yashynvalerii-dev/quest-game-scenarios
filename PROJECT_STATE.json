@@ -19,7 +19,8 @@
     "Verify source Firestore rules synchronization and cold reload; no unauthorized edits",
     "Outstanding zone effects, field test and historical regressions",
     "Check corporate inbox, tracker and plan each session",
-    "Research candidate RPG and multiplayer references; await lead developer's compatibility/options assessment without changing approved roadmap"
+    "Research candidate RPG and multiplayer references; await lead developer's compatibility/options assessment without changing approved roadmap",
+    "QER-024: assess offline multiplayer conflict resolution, durable outbox and authoritative shared state; await lead developer assessment, no implementation approval"
   ],
   "lastDecision": "D-009",
   "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
@@ -57,7 +58,8 @@
     "delivery": "Both QER-023 letters (GPS freeze and systemic world lifecycle audit) confirmed indexed in dev-hub/inbox/quest-game.md; inbox/_problems.md empty; no developer reply yet (checked 2026-12-09).",
     "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md",
     "latestAuditLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1455-quest-game-scenarios-to-quest-game-world-lifecycle-audit.md",
-    "latestStrategyLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md"
+    "latestStrategyLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md",
+    "latestOfflineArchitectureLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1731-quest-game-scenarios-to-quest-game-offline-world-conflicts.md"
   },
   "legacyNodeRed": {
     "prototype": {
