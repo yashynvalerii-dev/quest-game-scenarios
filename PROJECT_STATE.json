@@ -22,7 +22,8 @@
     "Research candidate RPG and multiplayer references; await lead developer's compatibility/options assessment without changing approved roadmap",
     "QER-024: assess offline multiplayer conflict resolution, durable outbox and authoritative shared state; await lead developer assessment, no implementation approval",
     "QER-025: audit clock use, GNSS/holdover and time uncertainty; await lead developer assessment",
-    "QER-026: lead developer to place native shell/background GPS in logical roadmap stage; compare free candidates, Android prototype before iOS, no spending or implementation approval"
+    "QER-026: lead developer to place native shell/background GPS in logical roadmap stage; compare free candidates, Android prototype before iOS, no spending or implementation approval",
+    "QER-027: empty multiplayer map without Broker, gradual live-world publication, stable world identity and preserved progress; await lead developer assessment"
   ],
   "lastDecision": "D-010",
   "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
@@ -69,7 +70,8 @@
     "latestStrategyLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md",
     "latestOfflineArchitectureLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1731-quest-game-scenarios-to-quest-game-offline-world-conflicts.md",
     "latestClockLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1745-quest-game-scenarios-to-quest-game-unified-game-clock.md",
-    "latestNativeShellLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1811-quest-game-scenarios-to-quest-game-native-shell-roadmap.md"
+    "latestNativeShellLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1811-quest-game-scenarios-to-quest-game-native-shell-roadmap.md",
+    "latestEmptyWorldLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1845-quest-game-scenarios-to-quest-game-empty-live-world.md"
   },
   "legacyNodeRed": {
     "prototype": {
