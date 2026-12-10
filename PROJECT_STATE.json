@@ -88,13 +88,15 @@
       "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1100-quest-game-scenarios-to-quest-game-map-catalog-editor.md",
       "catalogOrganization": {
         "rule": "Nested hierarchy, categories and layers with editor visibility controls; zone author notes not displayed in code editors.",
-        "status": "Owner requirement; technical model pending; supplement not sent",
-        "recommendations": "Keep editor visibility independent of player visibility and activation; notes author-only; stable IDs; preserve single catalog."
+        "status": "Owner requirement; technical model pending; supplement sent",
+        "recommendations": "Keep editor visibility independent of player visibility and activation; notes author-only; stable IDs; preserve single catalog.",
+        "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1117-quest-game-scenarios-to-quest-game-map-catalog-layers-identity.md"
       },
       "osmNaming": {
-        "proposal": "Derive system name from original OSM type and ID for newly imported zones; internally generated ID for drawn zones.",
-        "constraint": "Current ID_RE ^[A-Za-z0-9_-]{1,40}$ disallows slash; way_34294737 candidate, preserve original type/id separately. Never rename existing IDs; duplicate derived zones and migrations require explicit policy.",
-        "status": "Owner suggestion; exact format pending; supplement not sent"
+        "rule": "All geozones receive independent Quest Game system IDs, regardless of provenance; OSM/Broker identifiers are separate provenance metadata. Multiple independent zones may share an external source. Preserve existing IDs.",
+        "supersedes": "Rejected OSM-derived system names.",
+        "status": "Owner approved; algorithm, uniqueness scope and migration pending; supplement sent",
+        "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1117-quest-game-scenarios-to-quest-game-map-catalog-layers-identity.md"
       }
     }
   },
@@ -125,7 +127,8 @@
     "latestDemandToolkitSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1954-quest-game-scenarios-to-quest-game-demand-driven-world-toolkit.md",
     "latestChangeValidationSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2004-quest-game-scenarios-to-quest-game-editor-change-validation.md",
     "latestInboundResearch": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2241-trip-group-assistant-to-quest-game-scenarios-wherigo-research-handoff.md",
-    "latestMapCatalogLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1100-quest-game-scenarios-to-quest-game-map-catalog-editor.md"
+    "latestMapCatalogLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1100-quest-game-scenarios-to-quest-game-map-catalog-editor.md",
+    "latestMapCatalogSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1117-quest-game-scenarios-to-quest-game-map-catalog-layers-identity.md"
   },
   "legacyNodeRed": {
     "prototype": {
@@ -240,7 +243,7 @@
   },
   "currentDiscussion": {
     "track": "Quest Game editor reorganization — map and geozone catalog",
-    "status": "QER-035 initial letter delivered; additions hierarchy/layers/notes and OSM-derived IDs recorded, supplement pending",
+    "status": "QER-035 initial letter and supplement sent; owner approved independent IDs for all zones; hierarchy/layers/notes requirements recorded; implementation pending",
     "source": "HANDOFF_CURRENT.md"
   }
 }
