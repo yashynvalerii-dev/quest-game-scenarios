@@ -85,7 +85,12 @@
       "source": "DECISIONS.md",
       "status": "Owner-approved principle and editor organization; sent for technical assessment; implementation pending",
       "editorOrganization": "Map is geography and geozone catalog only. Other entity declarations and behavior are authored via simple blocks or advanced JavaScript, not map menus. Preserve existing capabilities and data; exact editor/API implementation pending.",
-      "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1100-quest-game-scenarios-to-quest-game-map-catalog-editor.md"
+      "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1100-quest-game-scenarios-to-quest-game-map-catalog-editor.md",
+      "catalogOrganization": {
+        "rule": "Nested hierarchy, categories and layers with editor visibility controls; zone author notes not displayed in code editors.",
+        "status": "Owner requirement; technical model pending; supplement not sent",
+        "recommendations": "Keep editor visibility independent of player visibility and activation; notes author-only; stable IDs; preserve single catalog."
+      }
     }
   },
   "communication": {
@@ -230,7 +235,7 @@
   },
   "currentDiscussion": {
     "track": "Quest Game editor reorganization — map and geozone catalog",
-    "status": "D-013 and editor organization sent to lead developer; QER-035; implementation pending",
+    "status": "QER-035 original letter delivered; owner added hierarchy, layer/category visibility and author-only notes; supplement pending",
     "source": "HANDOFF_CURRENT.md"
   }
 }
