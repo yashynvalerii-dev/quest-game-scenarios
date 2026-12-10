@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "status": "blocked-free-play-gps-after-first-finish",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
@@ -30,10 +30,12 @@
     "QER-031: distinguish editor tool view from logic conversion and administrative entitlements; non-destructive switching and QA",
     "QER-032: human/automatic NPC controller handoff, stable identity, delegated commands, atomic authority transition and GPS/privacy QA; await lead developer assessment",
     "QER-033: functional virtual phone UI builder, canonical data binding, authorized commands, player-to-player virtual trade and NPC screen QA; await lead developer assessment",
-    "D-012: assess scenario format evolution, industry references and interoperability; separate world definition from live and personal state; no implementation approval"
+    "D-012: assess scenario format evolution, industry references and interoperability; separate world definition from live and personal state; no implementation approval",
+    "QER-034: interactive OSM overlay, three manual modes, shared cache and preventive rate/area/volume limiter; await assessment.",
+    "CacheSleuth: test programmatic JSON import and two full games; document differences under D-012; no other platform until owner agrees."
   ],
   "lastDecision": "D-012",
-  "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
+  "nextStep": "Resume CacheSleuth research: import RESEARCH/Treasure-Riddle.wherigo.json, Validate, Check compile, Check for problems, Playtest, test branches. Quest Game spatial QA remains blocked by QER-023; preserve current lab run.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -84,7 +86,7 @@
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
     "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1450-quest-game-scenarios-to-quest-game-free-play-gps-freeze.md",
-    "delivery": "Both QER-023 letters (GPS freeze and systemic world lifecycle audit) confirmed indexed in dev-hub/inbox/quest-game.md; inbox/_problems.md empty; no developer reply yet (checked 2026-12-09).",
+    "delivery": "QER-023, 030/031 supplements, QER-032–034 indexed in dev-hub/inbox/quest-game.md. Checked 2026-12-10; latest lead-developer incoming v0.71.0 2026-12-08 13:44 UTC. Two unrelated Radar Fox malformed letters in _problems.md. No reply to QER-023 confirmed.",
     "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md",
     "latestAuditLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1455-quest-game-scenarios-to-quest-game-world-lifecycle-audit.md",
     "latestStrategyLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md",
@@ -99,7 +101,10 @@
     "latestNpcControllerHandoffLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2032-quest-game-scenarios-to-quest-game-npc-controller-handoff.md",
     "latestVirtualPhoneAppBuilderLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2046-quest-game-scenarios-to-quest-game-virtual-phone-app-builder.md",
     "latestInteractiveOsmLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-0809-quest-game-scenarios-to-quest-game-interactive-osm-loader.md",
-    "latestInteractiveOsmStatus": "QER-034 sent for architectural assessment; three manual modes, shared cache and mandatory preventive limiter; parameters and implementation pending."
+    "latestInteractiveOsmStatus": "QER-034 sent for architectural assessment; three manual modes, shared cache and mandatory preventive limiter; parameters and implementation pending.",
+    "latestDemandToolkitSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1954-quest-game-scenarios-to-quest-game-demand-driven-world-toolkit.md",
+    "latestChangeValidationSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2004-quest-game-scenarios-to-quest-game-editor-change-validation.md",
+    "latestInboundResearch": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2241-trip-group-assistant-to-quest-game-scenarios-wherigo-research-handoff.md"
   },
   "legacyNodeRed": {
     "prototype": {
@@ -188,5 +193,27 @@
     "status": "Initial audit plus nine practical draft sections; live help unchanged",
     "practicalDraft": "HELP_BLOCKLY_PRACTICAL_DRAFT.md"
   },
-  "documentationScopeNote": "Current checkpoint 2026-12-09; old Node-RED and help audit historical; raw reports excluded for privacy; prior QA partial limitations retained."
+  "documentationScopeNote": "Checkpoint 2026-12-10: active external-platform research distinct from blocked native QA. Raw reports excluded for privacy; prior QA partial limitations retained. Read top of HANDOFF_CURRENT and RESEARCH/CACHESLEUTH_2026-12-10.md.",
+  "activeWork": {
+    "track": "External platform research — CacheSleuth/Wherigo",
+    "status": "paused by owner for documentation checkpoint; resume on instruction",
+    "reference": "RESEARCH/CACHESLEUTH_2026-12-10.md",
+    "fixture": "RESEARCH/Treasure-Riddle.wherigo.json",
+    "version": "formatVersion 1; JS df3f70b71",
+    "verified": [
+      "Hidden Treasure browser and Android Chrome Russian text/emoji/buttons; accept desktop, refuse phone",
+      "QR transfer and browser GPS indicator",
+      "Both JSON projects passed isolated client validator again 2026-12-10"
+    ],
+    "notVerified": [
+      "Treasure Riddle import/compile/playthrough",
+      "Cyrillic NPC/item/task names",
+      "Native app compatibility",
+      "Public API and editor license"
+    ],
+    "next": "Back up Hidden Treasure; import Treasure Riddle; validate/compile/playtest all branches; then two full games (treasure hunt, trader) before another platform.",
+    "sourceSHA256": "281b4ff11f72bf2328c25861f29da16f1ddd7b4098b0cda2ef444f15f8e3ced9",
+    "sourceURL": "https://www.cachesleuth.com/assets/js/tools/wherigobuilder.js?v=df3f70b71",
+    "localBackup": "Original JS, exported JSON/GWZ/GWC and full Russian reference kept as user-side research materials, not public repo."
+  }
 }
