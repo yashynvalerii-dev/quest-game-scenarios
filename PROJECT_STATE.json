@@ -97,7 +97,9 @@
     "latestDynamicWorldPopulationLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1919-quest-game-scenarios-to-quest-game-dynamic-world-population.md",
     "latestEditorViewClarificationLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1926-quest-game-scenarios-to-quest-game-editor-view-clarification.md",
     "latestNpcControllerHandoffLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2032-quest-game-scenarios-to-quest-game-npc-controller-handoff.md",
-    "latestVirtualPhoneAppBuilderLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2046-quest-game-scenarios-to-quest-game-virtual-phone-app-builder.md"
+    "latestVirtualPhoneAppBuilderLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2046-quest-game-scenarios-to-quest-game-virtual-phone-app-builder.md",
+    "latestInteractiveOsmLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-0809-quest-game-scenarios-to-quest-game-interactive-osm-loader.md",
+    "latestInteractiveOsmStatus": "QER-034 sent for architectural assessment; three manual modes, shared cache and mandatory preventive limiter; parameters and implementation pending."
   },
   "legacyNodeRed": {
     "prototype": {
