@@ -36,7 +36,7 @@
     "QER-035: audit geography-only map and catalog, immutable IDs, programmatic authoring of other entities via blocks/JS; await lead developer assessment."
   ],
   "lastDecision": "D-013",
-  "nextStep": "Continue owner discussion; QER-035 sent for assessment. CacheSleuth paused at Check compile; QER-023 spatial QA blocked.",
+  "nextStep": "CacheSleuth resumed: Playtest Treasure Riddle; QER-035 sent, QER-023 spatial QA blocked.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -220,7 +220,7 @@
   "documentationScopeNote": "Checkpoint 2026-12-10: active external-platform research distinct from blocked native QA. Raw reports excluded for privacy; prior QA partial limitations retained. Read top of HANDOFF_CURRENT and RESEARCH/CACHESLEUTH_2026-12-10.md.",
   "activeWork": {
     "track": "External platform research — CacheSleuth/Wherigo",
-    "status": "Paused by owner; Treasure Riddle imported and Validate passed, warning no zones, 3/170",
+    "status": "Resumed; Treasure Riddle imported, validated, compiled, static and automated walkthrough completed with known warnings",
     "reference": "RESEARCH/CACHESLEUTH_2026-12-10.md",
     "fixture": "RESEARCH/Treasure-Riddle.wherigo.json",
     "version": "formatVersion 1; JS df3f70b71",
@@ -228,15 +228,16 @@
       "Hidden Treasure browser and Android Chrome Russian text/emoji/buttons; accept desktop, refuse phone",
       "QR transfer and browser GPS indicator",
       "Both JSON projects passed isolated client validator again 2026-12-10",
-      "2026-12-10 11:49 Berlin: Treasure Riddle imported, Validate no errors, no-zones warning, 3/170"
+      "2026-12-10 11:49 Berlin: Treasure Riddle imported, Validate no errors, no-zones warning, 3/170",
+      "2026-12-10: Check compile no errors; Check for problems 1 warning/4 notes; Walk it through correct branch, 5 steps, 2 save checks, 3 skipped, 0 differences; no completecartridge"
     ],
     "notVerified": [
-      "Treasure Riddle compile/playthrough",
       "Cyrillic NPC/item/task names",
       "Native app compatibility",
-      "Public API and editor license"
+      "Public API and editor license",
+      "Treasure Riddle manual Playtest, alternative branches, formal completion after separate revision"
     ],
-    "next": "Check compile, Check for problems, Playtest, then two full games when owner resumes research.",
+    "next": "Playtest current Treasure Riddle on desktop, verify branches; then separate completion revision and two GPS games.",
     "sourceSHA256": "281b4ff11f72bf2328c25861f29da16f1ddd7b4098b0cda2ef444f15f8e3ced9",
     "sourceURL": "https://www.cachesleuth.com/assets/js/tools/wherigobuilder.js?v=df3f70b71",
     "localBackup": "Original JS, exported JSON/GWZ/GWC and full Russian reference kept as user-side research materials, not public repo."
