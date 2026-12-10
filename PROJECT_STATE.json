@@ -82,7 +82,8 @@
       "rule": "After an object is added to the catalog its system ID never changes; only the scenario author's display label can be renamed.",
       "scope": "Geozone catalog discussion; broader applicability and technical details to clarify",
       "source": "DECISIONS.md",
-      "status": "Owner-approved principle, not implementation; no letter yet"
+      "status": "Owner-approved principle, not implementation; no letter yet",
+      "editorOrganization": "Map is geography and geozone catalog only. Other entity declarations and behavior are authored via simple blocks or advanced JavaScript, not map menus. Preserve existing capabilities and data; exact editor/API implementation pending."
     }
   },
   "communication": {
@@ -226,7 +227,7 @@
   },
   "currentDiscussion": {
     "track": "Quest Game editor reorganization — map and geozone catalog",
-    "status": "Owner discussion, immutable ID rule D-013 approved; implementation not approved",
+    "status": "Owner clarified map-only geography and programmatic entity creation in blocks/JS; D-013 ID rule preserved; implementation and migration pending; letter not sent",
     "source": "HANDOFF_CURRENT.md"
   }
 }
