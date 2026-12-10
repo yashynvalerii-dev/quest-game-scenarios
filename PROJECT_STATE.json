@@ -34,8 +34,8 @@
     "QER-034: interactive OSM overlay, three manual modes, shared cache and preventive rate/area/volume limiter; await assessment.",
     "CacheSleuth: test programmatic JSON import and two full games; document differences under D-012; no other platform until owner agrees."
   ],
-  "lastDecision": "D-012",
-  "nextStep": "Resume CacheSleuth research: import RESEARCH/Treasure-Riddle.wherigo.json, Validate, Check compile, Check for problems, Playtest, test branches. Quest Game spatial QA remains blocked by QER-023; preserve current lab run.",
+  "lastDecision": "D-013",
+  "nextStep": "Continue owner discussion of Quest Game tool organization; D-013 recorded. CacheSleuth paused at Check compile; QER-023 spatial QA blocked.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -76,6 +76,13 @@
       "rule": "Develop the existing Quest Game scenario format using proven game-industry solutions; no replacement by Wherigo or another engine format.",
       "status": "Owner-approved strategic direction; package, schema, compatibility, dependencies and implementation pending architectural assessment.",
       "source": "DECISIONS.md"
+    },
+    "catalogIdentity": {
+      "decision": "D-013",
+      "rule": "After an object is added to the catalog its system ID never changes; only the scenario author's display label can be renamed.",
+      "scope": "Geozone catalog discussion; broader applicability and technical details to clarify",
+      "source": "DECISIONS.md",
+      "status": "Owner-approved principle, not implementation; no letter yet"
     }
   },
   "communication": {
@@ -196,24 +203,30 @@
   "documentationScopeNote": "Checkpoint 2026-12-10: active external-platform research distinct from blocked native QA. Raw reports excluded for privacy; prior QA partial limitations retained. Read top of HANDOFF_CURRENT and RESEARCH/CACHESLEUTH_2026-12-10.md.",
   "activeWork": {
     "track": "External platform research — CacheSleuth/Wherigo",
-    "status": "paused by owner for documentation checkpoint; resume on instruction",
+    "status": "Paused by owner; Treasure Riddle imported and Validate passed, warning no zones, 3/170",
     "reference": "RESEARCH/CACHESLEUTH_2026-12-10.md",
     "fixture": "RESEARCH/Treasure-Riddle.wherigo.json",
     "version": "formatVersion 1; JS df3f70b71",
     "verified": [
       "Hidden Treasure browser and Android Chrome Russian text/emoji/buttons; accept desktop, refuse phone",
       "QR transfer and browser GPS indicator",
-      "Both JSON projects passed isolated client validator again 2026-12-10"
+      "Both JSON projects passed isolated client validator again 2026-12-10",
+      "2026-12-10 11:49 Berlin: Treasure Riddle imported, Validate no errors, no-zones warning, 3/170"
     ],
     "notVerified": [
-      "Treasure Riddle import/compile/playthrough",
+      "Treasure Riddle compile/playthrough",
       "Cyrillic NPC/item/task names",
       "Native app compatibility",
       "Public API and editor license"
     ],
-    "next": "Back up Hidden Treasure; import Treasure Riddle; validate/compile/playtest all branches; then two full games (treasure hunt, trader) before another platform.",
+    "next": "Check compile, Check for problems, Playtest, then two full games when owner resumes research.",
     "sourceSHA256": "281b4ff11f72bf2328c25861f29da16f1ddd7b4098b0cda2ef444f15f8e3ced9",
     "sourceURL": "https://www.cachesleuth.com/assets/js/tools/wherigobuilder.js?v=df3f70b71",
     "localBackup": "Original JS, exported JSON/GWZ/GWC and full Russian reference kept as user-side research materials, not public repo."
+  },
+  "currentDiscussion": {
+    "track": "Quest Game editor reorganization — map and geozone catalog",
+    "status": "Owner discussion, immutable ID rule D-013 approved; implementation not approved",
+    "source": "HANDOFF_CURRENT.md"
   }
 }
