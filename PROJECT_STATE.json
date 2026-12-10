@@ -32,10 +32,11 @@
     "QER-033: functional virtual phone UI builder, canonical data binding, authorized commands, player-to-player virtual trade and NPC screen QA; await lead developer assessment",
     "D-012: assess scenario format evolution, industry references and interoperability; separate world definition from live and personal state; no implementation approval",
     "QER-034: interactive OSM overlay, three manual modes, shared cache and preventive rate/area/volume limiter; await assessment.",
-    "CacheSleuth: test programmatic JSON import and two full games; document differences under D-012; no other platform until owner agrees."
+    "CacheSleuth: test programmatic JSON import and two full games; document differences under D-012; no other platform until owner agrees.",
+    "QER-035: audit geography-only map and catalog, immutable IDs, programmatic authoring of other entities via blocks/JS; await lead developer assessment."
   ],
   "lastDecision": "D-013",
-  "nextStep": "Continue owner discussion of Quest Game tool organization; D-013 recorded. CacheSleuth paused at Check compile; QER-023 spatial QA blocked.",
+  "nextStep": "Continue owner discussion; QER-035 sent for assessment. CacheSleuth paused at Check compile; QER-023 spatial QA blocked.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -82,8 +83,9 @@
       "rule": "After an object is added to the catalog its system ID never changes; only the scenario author's display label can be renamed.",
       "scope": "Geozone catalog discussion; broader applicability and technical details to clarify",
       "source": "DECISIONS.md",
-      "status": "Owner-approved principle, not implementation; no letter yet",
-      "editorOrganization": "Map is geography and geozone catalog only. Other entity declarations and behavior are authored via simple blocks or advanced JavaScript, not map menus. Preserve existing capabilities and data; exact editor/API implementation pending."
+      "status": "Owner-approved principle and editor organization; sent for technical assessment; implementation pending",
+      "editorOrganization": "Map is geography and geozone catalog only. Other entity declarations and behavior are authored via simple blocks or advanced JavaScript, not map menus. Preserve existing capabilities and data; exact editor/API implementation pending.",
+      "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1100-quest-game-scenarios-to-quest-game-map-catalog-editor.md"
     }
   },
   "communication": {
@@ -112,7 +114,8 @@
     "latestInteractiveOsmStatus": "QER-034 sent for architectural assessment; three manual modes, shared cache and mandatory preventive limiter; parameters and implementation pending.",
     "latestDemandToolkitSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1954-quest-game-scenarios-to-quest-game-demand-driven-world-toolkit.md",
     "latestChangeValidationSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2004-quest-game-scenarios-to-quest-game-editor-change-validation.md",
-    "latestInboundResearch": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2241-trip-group-assistant-to-quest-game-scenarios-wherigo-research-handoff.md"
+    "latestInboundResearch": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2241-trip-group-assistant-to-quest-game-scenarios-wherigo-research-handoff.md",
+    "latestMapCatalogLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1100-quest-game-scenarios-to-quest-game-map-catalog-editor.md"
   },
   "legacyNodeRed": {
     "prototype": {
@@ -227,7 +230,7 @@
   },
   "currentDiscussion": {
     "track": "Quest Game editor reorganization — map and geozone catalog",
-    "status": "Owner clarified map-only geography and programmatic entity creation in blocks/JS; D-013 ID rule preserved; implementation and migration pending; letter not sent",
+    "status": "D-013 and editor organization sent to lead developer; QER-035; implementation pending",
     "source": "HANDOFF_CURRENT.md"
   }
 }
