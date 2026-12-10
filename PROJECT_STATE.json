@@ -90,6 +90,11 @@
         "rule": "Nested hierarchy, categories and layers with editor visibility controls; zone author notes not displayed in code editors.",
         "status": "Owner requirement; technical model pending; supplement not sent",
         "recommendations": "Keep editor visibility independent of player visibility and activation; notes author-only; stable IDs; preserve single catalog."
+      },
+      "osmNaming": {
+        "proposal": "Derive system name from original OSM type and ID for newly imported zones; internally generated ID for drawn zones.",
+        "constraint": "Current ID_RE ^[A-Za-z0-9_-]{1,40}$ disallows slash; way_34294737 candidate, preserve original type/id separately. Never rename existing IDs; duplicate derived zones and migrations require explicit policy.",
+        "status": "Owner suggestion; exact format pending; supplement not sent"
       }
     }
   },
@@ -235,7 +240,7 @@
   },
   "currentDiscussion": {
     "track": "Quest Game editor reorganization — map and geozone catalog",
-    "status": "QER-035 original letter delivered; owner added hierarchy, layer/category visibility and author-only notes; supplement pending",
+    "status": "QER-035 initial letter delivered; additions hierarchy/layers/notes and OSM-derived IDs recorded, supplement pending",
     "source": "HANDOFF_CURRENT.md"
   }
 }
