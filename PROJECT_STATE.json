@@ -29,9 +29,10 @@
     "QER-030: assess geographic scope independent of Broker, optional shared NPC/service population by demand, atomic deduplication and safe lifecycle; await lead developer assessment",
     "QER-031: distinguish editor tool view from logic conversion and administrative entitlements; non-destructive switching and QA",
     "QER-032: human/automatic NPC controller handoff, stable identity, delegated commands, atomic authority transition and GPS/privacy QA; await lead developer assessment",
-    "QER-033: functional virtual phone UI builder, canonical data binding, authorized commands, player-to-player virtual trade and NPC screen QA; await lead developer assessment"
+    "QER-033: functional virtual phone UI builder, canonical data binding, authorized commands, player-to-player virtual trade and NPC screen QA; await lead developer assessment",
+    "D-012: assess scenario format evolution, industry references and interoperability; separate world definition from live and personal state; no implementation approval"
   ],
-  "lastDecision": "D-011",
+  "lastDecision": "D-012",
   "nextStep": "Wait for engine fix and verify GPS/tick after end1; preserve existing lab run; no JS/Ink edits",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
@@ -67,6 +68,12 @@
       "supersedes": "2026-12-05 Free Play assessment section 6 item 2 insofar as scenario endGame may terminate the entire world",
       "status": "Owner decision; implementation, migration, administrative states and timing pending",
       "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1853-quest-game-scenarios-to-quest-game-persistent-world-platform.md"
+    },
+    "scenarioFormat": {
+      "decision": "D-012",
+      "rule": "Develop the existing Quest Game scenario format using proven game-industry solutions; no replacement by Wherigo or another engine format.",
+      "status": "Owner-approved strategic direction; package, schema, compatibility, dependencies and implementation pending architectural assessment.",
+      "source": "DECISIONS.md"
     }
   },
   "communication": {
