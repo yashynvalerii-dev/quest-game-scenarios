@@ -59,3 +59,5 @@
 **CS-015, 10.12.2026 19:55 CET:** владелец импортировал сценарий, видны 8 геозон, 8/170 объектов+callbacks. Validate: No problems found. The project is ready to compile. Check compile: The Lua compiled with no errors. Подтверждено скриншотами. Исполнение RNG и Resume пока не проверено; следующий шаг Playtest.
 
 **CS-015, Playtest №1 (10.12.2026 20:02 CET):** TXT-снимок браузерного проигрывателя Random Three Sites Test подтверждает ровно три отображаемые геозоны 2, 4, 5, также в Places. Начальное исполнение выбора подтверждено; вариативность Restart и Resume не проверены. Следующий шаг Restart cartridge, сравнить новый набор.
+
+**CS-015, Playtest №2 (10.12.2026 20:05 CET):** после Restart TXT подтверждает ровно три геозоны 3, 6, 8 в карте и Places (предыдущие 2, 4, 5). Вариативность при первом Restart подтверждена; последующие Restart и Resume остаются на проверку.
