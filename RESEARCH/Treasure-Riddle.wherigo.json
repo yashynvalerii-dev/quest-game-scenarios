@@ -1,0 +1,88 @@
+{
+  "formatVersion": 1,
+  "guid": "60aae72d-92aa-462c-895d-73f826164662",
+  "cartridge": {
+    "name": "Treasure Riddle",
+    "description": "Follow the clues and solve two riddles to find the treasure.",
+    "author": "",
+    "company": "",
+    "version": "1.0",
+    "activityType": "Fiction",
+    "targetDevice": "PocketPC",
+    "completionCode": "",
+    "splashMedia": "",
+    "iconMedia": "",
+    "startLocation": {
+      "lat": 40.689247,
+      "lon": -74.044502,
+      "alt": 0,
+      "description": ""
+    },
+    "events": {
+      "OnStart": [
+        {
+          "type": "message",
+          "text": "Привет, искатель приключений! 🗺️ Хочешь разгадать две загадки и найти сокровище?",
+          "buttons": [
+            "Начать поиск",
+            "Отказаться"
+          ],
+          "onButton1": [
+            {
+              "type": "message",
+              "text": "Первая загадка: что указывает направление, но не делает ни одного шага?",
+              "buttons": [
+                "Компас",
+                "Рюкзак"
+              ],
+              "onButton1": [
+                {
+                  "type": "message",
+                  "text": "Ты нашёл сундук. На замке написано: «Что можно открыть, но нельзя закрыть обратно: секрет или дверь?»",
+                  "buttons": [
+                    "Секрет",
+                    "Дверь"
+                  ],
+                  "onButton1": [
+                    {
+                      "type": "message",
+                      "text": "Верно! Секрет раскрыт. Ты нашёл сокровище! 🏆 Тест завершён."
+                    }
+                  ],
+                  "onButton2": [
+                    {
+                      "type": "message",
+                      "text": "Неверно. Дверь можно снова закрыть. Попробуй начать игру заново."
+                    }
+                  ]
+                }
+              ],
+              "onButton2": [
+                {
+                  "type": "message",
+                  "text": "Неверно. Рюкзак не указывает направление. Начни игру заново."
+                }
+              ]
+            }
+          ],
+          "onButton2": [
+            {
+              "type": "message",
+              "text": "Хорошо. Возвращайся, когда будешь готов."
+            }
+          ]
+        }
+      ],
+      "OnRestore": []
+    },
+    "rawPrelude": ""
+  },
+  "media": [],
+  "zones": [],
+  "items": [],
+  "characters": [],
+  "tasks": [],
+  "variables": [],
+  "timers": [],
+  "inputs": []
+}
