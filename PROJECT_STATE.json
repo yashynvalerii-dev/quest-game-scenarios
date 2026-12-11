@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-11",
-  "status": "blocked-free-play-gps-after-first-finish",
+  "status": "native-free-play-regression-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -13,7 +13,7 @@
     "leadDeveloper": "Claude — owns runtime, editor implementation, Firebase and releases; main repository read-only to scenario department"
   },
   "openTasks": [
-    "After engine fix, verify GPS/tick after end1 with current a1 done, a2 running 1/3, coins30; then a2 progress/delivery/refusal/F5 tests",
+    "QER-023: developer reports fix live; verify GPS/tick after end1 using saved a1 done, a2 running 1/3, coins30 if available; then a2 progress/delivery/refusal/F5 tests",
     "Verify reputation from actual property when report supports it",
     "Retest NPC interaction exit and journal progress display after engine fix",
     "Verify source Firestore rules synchronization and cold reload; no unauthorized edits",
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "D-014",
-  "nextStep": "Owner review interactive Operation Restart 4.3 draft 06; agree multiple failed sections and quiz threshold, then make CacheSleuth JSON, validate/compile/playtest. Field 3.1.1 pending. Native QER-023 remains blocked.",
+  "nextStep": "Resume native Quest Game Free Play QA on v0.72.0 or newer: verify GPS/tick after a1 end1 with preserved a2 1/3, coins30 if available; inspect lab report, then second activity and UI regressions. Do not reset or alter JS/Ink without need. Stage A: CodeMirror, device+Net mini-game vertical slice, owner field test.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -104,9 +104,9 @@
       "decision": "D-014",
       "mandatory": true,
       "canonical": "https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/main/INDUSTRY_PRACTICES/README.md",
-      "version": "1.3",
+      "version": "1.4",
       "scope": "Every story, scenario, quest, mechanic and substantive design change; evaluate against industry practice before implementation, classify D-007, document deviations, oppose workarounds",
-      "status": "Owner-approved mandatory review rule; digest 1.3 adds optional SCC with Broker-backed context and simplified fallback; QER-036 awaiting engine contract."
+      "status": "Owner approved single-pass interaction, identical match of result and phase-based dossier record"
     }
   },
   "communication": {
@@ -117,7 +117,7 @@
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
     "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1450-quest-game-scenarios-to-quest-game-free-play-gps-freeze.md",
-    "delivery": "QER-023, 030/031 supplements, QER-032–034 indexed in dev-hub/inbox/quest-game.md. Checked 2026-12-10; latest lead-developer incoming v0.71.0 2026-12-08 13:44 UTC. Two unrelated Radar Fox malformed letters in _problems.md. No reply to QER-023 confirmed.",
+    "delivery": "11.12 read five incoming letters 15:39, 16:32, 16:49, 16:54, 17:11 UTC; developer reports QER-023 fixed, rules synchronized, QA pending; plan audit D-046/047 and newer D-048 read from main.",
     "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md",
     "latestAuditLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1455-quest-game-scenarios-to-quest-game-world-lifecycle-audit.md",
     "latestStrategyLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md",
@@ -204,13 +204,14 @@
   "currentTest": {
     "title": "Учебный торговец / two sequential Free Play activities",
     "version": "v0.71.0 b0097",
-    "status": "a1 done, a2 running 1/3, coins30; spatial QA blocked after end1",
+    "status": "Developer reports fix live v0.71.4; native regression pending; last observed a1 done, a2 running 1/3, coins30 (v0.71.0)",
     "evidence": "TESTS/QA_JS_2026-12-09.md",
     "handoff": "HANDOFF_CURRENT.md",
     "scenario": "SCENARIOS/TRADER_CURRENT.md",
     "lastEditorReportUTC": "2026-12-09T14:26:00Z",
     "lastBuildUTC": "2026-12-09T14:27:49.577Z",
-    "lastObservationUTC": "2026-12-09T14:47:00Z"
+    "lastObservationUTC": "2026-12-09T14:47:00Z",
+    "targetVersion": "v0.72.0 b0102 or newer"
   },
   "helpAudit": {
     "date": "2026-12-02",
@@ -226,28 +227,28 @@
     "status": "Initial audit plus nine practical draft sections; live help unchanged",
     "practicalDraft": "HELP_BLOCKLY_PRACTICAL_DRAFT.md"
   },
-  "documentationScopeNote": "Checkpoint 2026-12-10: active external-platform research distinct from blocked native QA. Raw reports excluded for privacy; prior QA partial limitations retained. Read top of HANDOFF_CURRENT and RESEARCH/CACHESLEUTH_2026-12-10.md.",
+  "documentationScopeNote": "11.12 owner returns to native Quest Game, CacheSleuth paused. Historical scenario-department D-xxx IDs mean S-xxx from developer decision D-047; engine decisions keep D. Historical links unchanged. No main engine or Firebase writes.",
   "activeWork": {
-    "track": "Operation Restart 4.3 / Industry Practice Digest",
+    "track": "CacheSleuth research paused; Operation Restart 4.3.2",
     "branch": "research/cachesleuth",
-    "version": "4.3 draft 06",
-    "status": "interactive HTML created; user review pending; no JSON 4.3",
+    "version": "4.3.2",
+    "status": "paused on owner instruction; owner-edited 4.3.1 preserved and isolated eye patch 4.3.2 published; platform retest pending",
     "reference": "https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/README.md",
-    "fixture": "https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/prototypes/Operation-Restart-Draft-06.html",
+    "fixture": "https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/prototypes/Operation-Restart-4.3.2-edited.wherigo.json",
     "textDraft": "https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/prototypes/Operation-Restart-4.3-text-draft.md",
     "test": "https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/prototypes/test-draft43.cjs",
     "catalog": "https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/catalogs/Geraaue_Mixed_Remote_Grid100m.kml",
-    "digestVersion": "1.3",
+    "digestVersion": "1.4",
     "verified": [
       "3.1.1 owner-reported bench pass",
       "4.3 210 action-model simulations, 140 win/70 fail, 210 distinct layouts",
-      "KML 112 candidate roles, 59 circles, 36 buildings, 17 complexes"
+      "KML 112 candidate roles, 59 circles, 36 buildings, 17 complexes",
+      "4.3.2 120 mock runs; restricted diff against owner JSON",
+      "Late Reveal browser stages and Restart"
     ],
     "notVerified": [
-      "4.3 visual browser playtest",
-      "4.3 CacheSleuth JSON/compile",
-      "field accessibility and GPS, actual remote behavior",
-      "browser storage and full-version Resume evidence"
+      "4.3.2 CacheSleuth bench and field",
+      "Late Reveal Resume action not explicitly confirmed"
     ],
     "unresolved": [
       "multiple failed sections one shared penalty mission provisional",
@@ -255,11 +256,27 @@
       "CacheSleuth internal links and UI/tool support",
       "QER-036 engine contract pending"
     ],
-    "next": "Owner review interactive Operation Restart 4.3 draft 06; agree multiple failed sections and quiz threshold, then make CacheSleuth JSON, validate/compile/playtest. Field 3.1.1 pending. Native QER-023 remains blocked."
+    "next": "Resume only on owner instruction; Validate, Check compile, Playtest 4.3.2."
   },
   "currentDiscussion": {
-    "track": "Quest Game editor reorganization — map and geozone catalog",
-    "status": "QER-035 initial letter and supplement sent; owner approved independent IDs for all zones; hierarchy/layers/notes requirements recorded; implementation pending",
+    "track": "Native Quest Game stage A",
+    "status": "Audit accepted D-046/047/048; continue existing QA before vertical slice; no stage B/C implementation ahead of gates",
     "source": "HANDOFF_CURRENT.md"
+  },
+  "planAudit": {
+    "engineDecisions": [
+      "D-044",
+      "D-045",
+      "D-046",
+      "D-047",
+      "D-048"
+    ],
+    "stage": "A",
+    "gates": [
+      "field test passed",
+      "first quest played with friends and lawyer response"
+    ],
+    "scenarioDecisionPrefix": "S-",
+    "source": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
   }
 }
