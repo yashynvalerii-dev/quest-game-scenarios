@@ -1,3 +1,8 @@
+# CS-029 — 11.12.2026: актуальная контрольная точка
+Читайте [полную передачу дел CS-029](https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/HANDOFF_2026-12-11.md) **первой**. Operation Restart 4.3 HTML 06 создан; проверка владельцем, потом JSON. Старые записи ниже — история.
+
+---
+
 # Актуальная точка входа — 11.12.2026, CS-029
 Сначала [HANDOFF_CURRENT.md](HANDOFF_CURRENT.md) и [PROJECT_STATE.json](PROJECT_STATE.json), затем [Industry Practice Digest 1.3](https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/main/INDUSTRY_PRACTICES/README.md) (D-014), [журнал CacheSleuth](https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/README.md) и dev-hub. Следующее: владелец проходит [HTML 4.3](https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/prototypes/Operation-Restart-Draft-06.html), согласует правки; JSON ещё не создан. QER-023 отдельно заблокирован, QER-036 ожидает ответа. Не менять основной движок/Broker.
 
