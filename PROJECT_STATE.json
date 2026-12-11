@@ -35,7 +35,7 @@
     "CacheSleuth: test programmatic JSON import and two full games; document differences under D-012; no other platform until owner agrees.",
     "QER-035: audit geography-only map and catalog, immutable IDs, programmatic authoring of other entities via blocks/JS; await lead developer assessment."
   ],
-  "lastDecision": "D-013",
+  "lastDecision": "D-014",
   "nextStep": "Field test Operation Restart 3.1.1 following LQM v1.0 draft. Owner reports laboratory pass; detailed Restart/Resume and dynamic properties evidence pending. Native QER-023 remains blocked.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
@@ -98,6 +98,14 @@
         "status": "Owner approved; algorithm, uniqueness scope and migration pending; supplement sent",
         "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1117-quest-game-scenarios-to-quest-game-map-catalog-layers-identity.md"
       }
+    },
+    "industryPracticeDigest": {
+      "decision": "D-014",
+      "mandatory": true,
+      "canonical": "https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/main/INDUSTRY_PRACTICES/README.md",
+      "version": "1.0",
+      "scope": "Every story, scenario, quest, mechanic and substantive design change; evaluate against industry practice before implementation, classify D-007, document deviations, oppose workarounds",
+      "status": "Owner-approved rule; knowledge base distinct from LQM and engine specification"
     }
   },
   "communication": {
