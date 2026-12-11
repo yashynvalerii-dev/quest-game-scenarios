@@ -1,0 +1,513 @@
+{
+  "formatVersion": 1,
+  "guid": "9d53081a-dcf6-4db1-8f23-49c836b9cca1",
+  "cartridge": {
+    "name": "Late Reveal Test 1.0",
+    "description": "Browser-only test of deferred zone placement.",
+    "author": "Quest Game Scenario Department",
+    "company": "",
+    "version": "1.0",
+    "activityType": "Fiction",
+    "targetDevice": "PocketPC",
+    "completionCode": "",
+    "splashMedia": "",
+    "iconMedia": "",
+    "startLocation": {
+      "lat": 51.00975,
+      "lon": 11.003,
+      "alt": 0,
+      "description": "Geraaue virtual lab"
+    },
+    "events": {
+      "OnStart": [
+        {
+          "type": "rawlua",
+          "code": "LateTest.bind(objCartridge,late1,late2,late3)\nLateTest.start()"
+        },
+        {
+          "type": "message",
+          "text": "Тест отложенного назначения координат. Включи глазик. Должна появиться только одна игровая точка и технические слоты вне игрового поля. Используй Move, не GPS."
+        }
+      ],
+      "OnRestore": [
+        {
+          "type": "rawlua",
+          "code": "LateTest.bind(objCartridge,late1,late2,late3)\nLateTest.sync()"
+        }
+      ]
+    },
+    "rawPrelude": "LateTest={}\nlocal T=LateTest\nT.pool={{51.00765515,10.99691340},{51.00757480,11.00713330},{51.00846163,11.00418022},{51.00935125,10.99993426},{51.01016806,10.99854096},{51.01030900,11.00935267},{51.01117020,11.00699840},{51.01172550,11.00396508}}\nT.park={51.01637808,10.99564093}\nfunction T.bind(c,a,b,d) T.v=c.ZVariables;T.z={a,b,d} end\nfunction T.place(z,loc)\n local q=loc>0 and T.pool[loc] or T.park\n local pts={}\n for k=0,15 do\n  local a=k*math.pi/8\n  pts[#pts+1]=Wherigo.ZonePoint(q[1]+12*math.cos(a)/111195,q[2]+12*math.sin(a)/(111195*math.cos(q[1]*math.pi/180)),0)\n end\n z.Points=pts\n z.OriginalPoint=Wherigo.ZonePoint(q[1],q[2],0)\nend\nfunction T.sync()\n for i,z in ipairs(T.z) do\n  local loc=T.v[\"slot\"..i]\n  if loc==0 then z.Active=false;z.Visible=false;T.place(z,0);z.Name=\"TECH SLOT \"..i;z.Description=\"Технический слот. Не посещать.\"\n  else T.place(z,loc);z.Name=(i<T.v.stage and \"✅ \" or \"📍 \")..\"Точка \"..i;z.Description=\"Открытая тестовая зона. Только браузерный тест.\";z.Visible=true;z.Active=i==T.v.stage end\n end\nend\nfunction T.reveal(i)\n if T.v[\"slot\"..i]~=0 then return end\n local options={}\n for k=1,#T.pool do local used=false;for p=1,3 do if T.v[\"slot\"..p]==k then used=true end end;if not used then options[#options+1]=k end end\n T.v[\"slot\"..i]=options[math.random(#options)]\nend\nfunction T.start()\n if T.v.stage==0 then\n  if os and os.time and math.randomseed then pcall(function()math.randomseed(os.time())end) end\n  T.v.stage=1;T.reveal(1)\n end\n T.sync()\nend\nfunction T.advance(i)\n if T.v.stage~=i then return end\n T.v.stage=i+1\n if i<3 then T.reveal(i+1) end\n T.sync()\nend\n"
+  },
+  "media": [],
+  "zones": [
+    {
+      "id": "late1",
+      "name": "TECH SLOT 1",
+      "description": "Технический слот. Не посещать.",
+      "media": "",
+      "icon": "",
+      "active": false,
+      "visible": false,
+      "showObjects": "OnEnter",
+      "distanceRange": 2000,
+      "proximityRange": -1,
+      "points": [
+        {
+          "lat": 51.01648599852151,
+          "lon": 10.99564093
+        },
+        {
+          "lat": 51.016477783713206,
+          "lon": 10.995706577349031
+        },
+        {
+          "lat": 51.01645438991837,
+          "lon": 10.995762230484265
+        },
+        {
+          "lat": 51.016419378630225,
+          "lon": 10.995799416720361
+        },
+        {
+          "lat": 51.016378079999996,
+          "lon": 10.99581247478997
+        },
+        {
+          "lat": 51.016336781369766,
+          "lon": 10.995799416720361
+        },
+        {
+          "lat": 51.01630177008162,
+          "lon": 10.995762230484265
+        },
+        {
+          "lat": 51.016278376286785,
+          "lon": 10.995706577349031
+        },
+        {
+          "lat": 51.01627016147848,
+          "lon": 10.99564093
+        },
+        {
+          "lat": 51.016278376286785,
+          "lon": 10.99557528265097
+        },
+        {
+          "lat": 51.01630177008162,
+          "lon": 10.995519629515735
+        },
+        {
+          "lat": 51.016336781369766,
+          "lon": 10.99548244327964
+        },
+        {
+          "lat": 51.016378079999996,
+          "lon": 10.995469385210031
+        },
+        {
+          "lat": 51.016419378630225,
+          "lon": 10.99548244327964
+        },
+        {
+          "lat": 51.01645438991837,
+          "lon": 10.995519629515735
+        },
+        {
+          "lat": 51.016477783713206,
+          "lon": 10.99557528265097
+        }
+      ],
+      "originalPoint": {
+        "lat": 51.016378079999996,
+        "lon": 10.99564093,
+        "alt": 0
+      },
+      "events": {
+        "OnEnter": [
+          {
+            "type": "if",
+            "conditions": [
+              {
+                "kind": "variable",
+                "variable": "stage",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "kind": "inzone",
+                "zone": "late1",
+                "inside": true
+              }
+            ],
+            "mode": "all",
+            "then": [
+              {
+                "type": "rawlua",
+                "code": "LateTest.advance(1)"
+              },
+              {
+                "type": "message",
+                "text": "Точка 1 пройдена. Проверь глазик: открылась точка 2."
+              }
+            ]
+          }
+        ],
+        "OnExit": [],
+        "OnProximity": [],
+        "OnDistant": [],
+        "OnClick": [
+          {
+            "type": "if",
+            "conditions": [
+              {
+                "kind": "variable",
+                "variable": "stage",
+                "op": "eq",
+                "value": 1
+              },
+              {
+                "kind": "inzone",
+                "zone": "late1",
+                "inside": true
+              }
+            ],
+            "mode": "all",
+            "then": [
+              {
+                "type": "rawlua",
+                "code": "LateTest.advance(1)"
+              },
+              {
+                "type": "message",
+                "text": "Точка 1 пройдена. Проверь глазик: открылась точка 2."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "late2",
+      "name": "TECH SLOT 2",
+      "description": "Технический слот. Не посещать.",
+      "media": "",
+      "icon": "",
+      "active": false,
+      "visible": false,
+      "showObjects": "OnEnter",
+      "distanceRange": 2000,
+      "proximityRange": -1,
+      "points": [
+        {
+          "lat": 51.01648599852151,
+          "lon": 10.99564093
+        },
+        {
+          "lat": 51.016477783713206,
+          "lon": 10.995706577349031
+        },
+        {
+          "lat": 51.01645438991837,
+          "lon": 10.995762230484265
+        },
+        {
+          "lat": 51.016419378630225,
+          "lon": 10.995799416720361
+        },
+        {
+          "lat": 51.016378079999996,
+          "lon": 10.99581247478997
+        },
+        {
+          "lat": 51.016336781369766,
+          "lon": 10.995799416720361
+        },
+        {
+          "lat": 51.01630177008162,
+          "lon": 10.995762230484265
+        },
+        {
+          "lat": 51.016278376286785,
+          "lon": 10.995706577349031
+        },
+        {
+          "lat": 51.01627016147848,
+          "lon": 10.99564093
+        },
+        {
+          "lat": 51.016278376286785,
+          "lon": 10.99557528265097
+        },
+        {
+          "lat": 51.01630177008162,
+          "lon": 10.995519629515735
+        },
+        {
+          "lat": 51.016336781369766,
+          "lon": 10.99548244327964
+        },
+        {
+          "lat": 51.016378079999996,
+          "lon": 10.995469385210031
+        },
+        {
+          "lat": 51.016419378630225,
+          "lon": 10.99548244327964
+        },
+        {
+          "lat": 51.01645438991837,
+          "lon": 10.995519629515735
+        },
+        {
+          "lat": 51.016477783713206,
+          "lon": 10.99557528265097
+        }
+      ],
+      "originalPoint": {
+        "lat": 51.016378079999996,
+        "lon": 10.99564093,
+        "alt": 0
+      },
+      "events": {
+        "OnEnter": [
+          {
+            "type": "if",
+            "conditions": [
+              {
+                "kind": "variable",
+                "variable": "stage",
+                "op": "eq",
+                "value": 2
+              },
+              {
+                "kind": "inzone",
+                "zone": "late2",
+                "inside": true
+              }
+            ],
+            "mode": "all",
+            "then": [
+              {
+                "type": "rawlua",
+                "code": "LateTest.advance(2)"
+              },
+              {
+                "type": "message",
+                "text": "Точка 2 пройдена. Проверь глазик: открылась точка 3."
+              }
+            ]
+          }
+        ],
+        "OnExit": [],
+        "OnProximity": [],
+        "OnDistant": [],
+        "OnClick": [
+          {
+            "type": "if",
+            "conditions": [
+              {
+                "kind": "variable",
+                "variable": "stage",
+                "op": "eq",
+                "value": 2
+              },
+              {
+                "kind": "inzone",
+                "zone": "late2",
+                "inside": true
+              }
+            ],
+            "mode": "all",
+            "then": [
+              {
+                "type": "rawlua",
+                "code": "LateTest.advance(2)"
+              },
+              {
+                "type": "message",
+                "text": "Точка 2 пройдена. Проверь глазик: открылась точка 3."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "late3",
+      "name": "TECH SLOT 3",
+      "description": "Технический слот. Не посещать.",
+      "media": "",
+      "icon": "",
+      "active": false,
+      "visible": false,
+      "showObjects": "OnEnter",
+      "distanceRange": 2000,
+      "proximityRange": -1,
+      "points": [
+        {
+          "lat": 51.01648599852151,
+          "lon": 10.99564093
+        },
+        {
+          "lat": 51.016477783713206,
+          "lon": 10.995706577349031
+        },
+        {
+          "lat": 51.01645438991837,
+          "lon": 10.995762230484265
+        },
+        {
+          "lat": 51.016419378630225,
+          "lon": 10.995799416720361
+        },
+        {
+          "lat": 51.016378079999996,
+          "lon": 10.99581247478997
+        },
+        {
+          "lat": 51.016336781369766,
+          "lon": 10.995799416720361
+        },
+        {
+          "lat": 51.01630177008162,
+          "lon": 10.995762230484265
+        },
+        {
+          "lat": 51.016278376286785,
+          "lon": 10.995706577349031
+        },
+        {
+          "lat": 51.01627016147848,
+          "lon": 10.99564093
+        },
+        {
+          "lat": 51.016278376286785,
+          "lon": 10.99557528265097
+        },
+        {
+          "lat": 51.01630177008162,
+          "lon": 10.995519629515735
+        },
+        {
+          "lat": 51.016336781369766,
+          "lon": 10.99548244327964
+        },
+        {
+          "lat": 51.016378079999996,
+          "lon": 10.995469385210031
+        },
+        {
+          "lat": 51.016419378630225,
+          "lon": 10.99548244327964
+        },
+        {
+          "lat": 51.01645438991837,
+          "lon": 10.995519629515735
+        },
+        {
+          "lat": 51.016477783713206,
+          "lon": 10.99557528265097
+        }
+      ],
+      "originalPoint": {
+        "lat": 51.016378079999996,
+        "lon": 10.99564093,
+        "alt": 0
+      },
+      "events": {
+        "OnEnter": [
+          {
+            "type": "if",
+            "conditions": [
+              {
+                "kind": "variable",
+                "variable": "stage",
+                "op": "eq",
+                "value": 3
+              },
+              {
+                "kind": "inzone",
+                "zone": "late3",
+                "inside": true
+              }
+            ],
+            "mode": "all",
+            "then": [
+              {
+                "type": "rawlua",
+                "code": "LateTest.advance(3)"
+              },
+              {
+                "type": "message",
+                "text": "Точка 3 пройдена. Все три точки пройдены. Тест завершён."
+              }
+            ]
+          }
+        ],
+        "OnExit": [],
+        "OnProximity": [],
+        "OnDistant": [],
+        "OnClick": [
+          {
+            "type": "if",
+            "conditions": [
+              {
+                "kind": "variable",
+                "variable": "stage",
+                "op": "eq",
+                "value": 3
+              },
+              {
+                "kind": "inzone",
+                "zone": "late3",
+                "inside": true
+              }
+            ],
+            "mode": "all",
+            "then": [
+              {
+                "type": "rawlua",
+                "code": "LateTest.advance(3)"
+              },
+              {
+                "type": "message",
+                "text": "Точка 3 пройдена. Все три точки пройдены. Тест завершён."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "items": [],
+  "characters": [],
+  "tasks": [],
+  "variables": [
+    {
+      "id": "stage",
+      "name": "stage",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "id": "slot1",
+      "name": "slot1",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "id": "slot2",
+      "name": "slot2",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "id": "slot3",
+      "name": "slot3",
+      "type": "number",
+      "value": 0
+    }
+  ],
+  "timers": [],
+  "inputs": []
+}
