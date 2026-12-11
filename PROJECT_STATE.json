@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-11",
-  "status": "native-free-play-regression-pending",
+  "status": "native-free-play-regression-pass-f5-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -13,7 +13,7 @@
     "leadDeveloper": "Claude — owns runtime, editor implementation, Firebase and releases; main repository read-only to scenario department"
   },
   "openTasks": [
-    "QER-023: developer reports fix live; verify GPS/tick after end1 using saved a1 done, a2 running 1/3, coins30 if available; then a2 progress/delivery/refusal/F5 tests",
+    "QER-023 manual movement/zone regression PASS v0.72.0 after both finishes; standalone timer and F5 pending.",
     "Verify reputation from actual property when report supports it",
     "Retest NPC interaction exit and journal progress display after engine fix",
     "Verify source Firestore rules synchronization and cold reload; no unauthorized edits",
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "D-014",
-  "nextStep": "Resume native Quest Game Free Play QA on v0.72.0 or newer: verify GPS/tick after a1 end1 with preserved a2 1/3, coins30 if available; inspect lab report, then second activity and UI regressions. Do not reset or alter JS/Ink without need. Stage A: CodeMirror, device+Net mini-game vertical slice, owner field test.",
+  "nextStep": "F5 without reset: both activities done, coins230, empty inventory, dismissed notifications remain dismissed; then verify movement, standalone timer/tick, UI and refusal/reputation regressions.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -203,15 +203,16 @@
   },
   "currentTest": {
     "title": "Учебный торговец / two sequential Free Play activities",
-    "version": "v0.71.0 b0097",
-    "status": "Developer reports fix live v0.71.4; native regression pending; last observed a1 done, a2 running 1/3, coins30 (v0.71.0)",
+    "version": "v0.72.0 b0102",
+    "status": "Both a1 and a2 done; coins230, empty backpack; movement after both finals verified, world continues",
     "evidence": "TESTS/QA_JS_2026-12-09.md",
     "handoff": "HANDOFF_CURRENT.md",
     "scenario": "SCENARIOS/TRADER_CURRENT.md",
     "lastEditorReportUTC": "2026-12-09T14:26:00Z",
-    "lastBuildUTC": "2026-12-09T14:27:49.577Z",
+    "lastBuildUTC": "2026-12-11T17:47:15.431Z",
     "lastObservationUTC": "2026-12-09T14:47:00Z",
-    "targetVersion": "v0.72.0 b0102 or newer"
+    "targetVersion": "v0.72.0 b0102 or newer",
+    "lastObservation": "11.12 delivered lab report 18:01 UTC; internal simulated snapshot date 09.12"
   },
   "helpAudit": {
     "date": "2026-12-02",
