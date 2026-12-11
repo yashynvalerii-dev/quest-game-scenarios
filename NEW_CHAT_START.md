@@ -1,3 +1,8 @@
+# Актуальная точка входа — 11.12.2026, CS-029
+Сначала [HANDOFF_CURRENT.md](HANDOFF_CURRENT.md) и [PROJECT_STATE.json](PROJECT_STATE.json), затем [Industry Practice Digest 1.3](https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/main/INDUSTRY_PRACTICES/README.md) (D-014), [журнал CacheSleuth](https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/README.md) и dev-hub. Следующее: владелец проходит [HTML 4.3](https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/research/cachesleuth/cachesleuth/prototypes/Operation-Restart-Draft-06.html), согласует правки; JSON ещё не создан. QER-023 отдельно заблокирован, QER-036 ожидает ответа. Не менять основной движок/Broker.
+
+---
+
 # Обязательная оценка сценариев — D-014 (11.12.2026)
 **D-014 (11.12.2026, решение владельца):** [РПГ на улице — база отраслевых практик (каноническая main)](https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/main/INDUSTRY_PRACTICES/README.md) — обязательный самостоятельный компонент и эталон оценки каждого разрабатываемого сюжета, сценария, квеста и механики. Сопоставлять с релевантным опытом до реализации, классифицировать решение по D-007, предупреждать о костылях и предлагать рабочую альтернативу. При пробеле исследовать и расширять канонический справочник. LQM не изменяется автоматически; база не является спецификацией движка.
 
