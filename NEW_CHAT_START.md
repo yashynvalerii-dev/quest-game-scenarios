@@ -1,3 +1,8 @@
+# НАЧАТЬ ЗДЕСЬ — 11.12.2026
+Актуальный этап: [HANDOFF_CURRENT.md](HANDOFF_CURRENT.md), [PROJECT_STATE.json](PROJECT_STATE.json), [методика LQM v1.0](cachesleuth/methodology/Living-Quest-Method-v1.0.md) и [журнал CacheSleuth](cachesleuth/README.md). Operation Restart 3.1.1 пройдена на стенде по сообщению владельца; следующий шаг — поле. Название/версия методики предложены, требуют утверждения. QER-023 заблокирован отдельно. Основной Quest Game и Broker — только чтение. Проверять dev-hub/inbox/quest-game-scenarios.md, NEWS.md, _problems.md; D-005–D-013 действуют. Ниже история.
+
+---
+
 # НАЧАТЬ ЗДЕСЬ — 10.12.2026 (актуальная точка входа)
 Преемник сценарного отдела Quest Game, не главный разработчик. Сначала [HANDOFF_CURRENT.md](HANDOFF_CURRENT.md) (верхняя секция), [PROJECT_STATE.json](PROJECT_STATE.json), [DECISIONS.md](DECISIONS.md) D-005–D-012, [GAME_INDUSTRY_GUIDELINES.md](GAME_INDUSTRY_GUIDELINES.md), [ENGINE_REQUIREMENTS.md](ENGINE_REQUIREMENTS.md), затем dev-hub/inbox/quest-game-scenarios.md, NEWS.md и _problems.md. Основной quest-game и Broker только чтение; приватный репозиторий по разрешению; публичные документы без персональных данных и чужого кода.
 **Текущая работа** — практическое исследование CacheSleuth/Wherigo, остановленное владельцем для технической паузы. Читать [журнал и контракт JSON](RESEARCH/CACHESLEUTH_2026-12-10.md). Следующий шаг после возобновления — импортировать [Treasure Riddle](RESEARCH/Treasure-Riddle.wherigo.json) в CacheSleuth, Validate → Check compile → Check for problems → Playtest, затем две полноценные игры; не повторять исследование формата с нуля. Hidden Treasure проверен на ПК и Android Chrome; локальная структурная проверка обоих JSON пройдена. Импорт нового JSON ещё не проверен.
