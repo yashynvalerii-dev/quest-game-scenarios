@@ -103,9 +103,9 @@
       "decision": "D-014",
       "mandatory": true,
       "canonical": "https://github.com/yashynvalerii-dev/quest-game-scenarios/blob/main/INDUSTRY_PRACTICES/README.md",
-      "version": "1.2",
+      "version": "1.3",
       "scope": "Every story, scenario, quest, mechanic and substantive design change; evaluate against industry practice before implementation, classify D-007, document deviations, oppose workarounds",
-      "status": "Owner-approved mandatory review rule; digest 1.2 adds mixed geometry and optional remote interaction; QER-036 awaiting engine contract; Operation Restart 4.2 text draft."
+      "status": "Owner-approved mandatory review rule; digest 1.3 adds optional SCC with Broker-backed context and simplified fallback; QER-036 awaiting engine contract."
     }
   },
   "communication": {
