@@ -1,0 +1,1469 @@
+{
+  "source": "geraaue-0_55km2.json.gz",
+  "date": "2026-12-11",
+  "method": "approximate local metric projection; radius 12 m, 5 m additional screening buffer; conservative outer relation rings; line features evaluated by centerline; field access not verified",
+  "points": [
+    {
+      "id": "P-S01-01",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/97063222",
+          "distance_m": 3.08,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "yes"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/97063210",
+          "distance_m": 6.77,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "yes"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/97063218",
+          "distance_m": 7.23,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S01-02",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "barrier",
+          "id": "way/229931934",
+          "distance_m": 9.44,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "barrier": "hedge"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S01-03",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/906071933",
+          "distance_m": 3.77,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "roof"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/906071932",
+          "distance_m": 8.25,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/906071936",
+          "distance_m": 14.39,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {}
+        }
+      ]
+    },
+    {
+      "id": "P-S01-04",
+      "source_tags": {
+        "highway": "footway",
+        "surface": "concrete"
+      },
+      "hits": [
+        {
+          "kind": "major_road",
+          "id": "way/258135869",
+          "distance_m": 11.62,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "secondary",
+            "name": "Straße der Nationen"
+          }
+        },
+        {
+          "kind": "major_road",
+          "id": "way/460581664",
+          "distance_m": 15.72,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "secondary",
+            "name": "Straße der Nationen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S01-05",
+      "source_tags": {
+        "bicycle": "yes",
+        "highway": "footway",
+        "surface": "concrete:plates"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S01-06",
+      "source_tags": {
+        "footway": "track",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/88645020",
+          "distance_m": 12.61,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "access": "private",
+            "amenity": "parking",
+            "building": "yes",
+            "name": "Anwohner-Parkhaus"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S01-07",
+      "source_tags": {
+        "check_date:surface": "2025-05-09",
+        "foot": "yes",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S01-08",
+      "source_tags": {
+        "highway": "path",
+        "surface": "fine_gravel"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S01-09",
+      "source_tags": {
+        "bicycle": "designated",
+        "check_date": "2021-05-02",
+        "foot": "designated",
+        "highway": "path",
+        "lit": "yes",
+        "segregated": "no",
+        "smoothness": "excellent",
+        "surface": "asphalt",
+        "traffic_sign": "DE:240"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S01-10",
+      "source_tags": {
+        "bicycle": "yes",
+        "foot": "designated",
+        "highway": "footway",
+        "smoothness": "intermediate",
+        "surface": "fine_gravel",
+        "traffic_sign": "DE:239,DE:1022-10"
+      },
+      "hits": [
+        {
+          "kind": "water",
+          "id": "way/232998639",
+          "distance_m": 10.5,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "natural": "water"
+          }
+        },
+        {
+          "kind": "water",
+          "id": "way/154581325",
+          "distance_m": 16.94,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "name": "Gera",
+            "waterway": "river"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S02-01",
+      "source_tags": {
+        "highway": "path"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/97063208",
+          "distance_m": 5.96,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S02-02",
+      "source_tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/301832828",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": true,
+          "tags": {
+            "building": "roof"
+          }
+        },
+        {
+          "kind": "restricted_access",
+          "id": "way/301832827",
+          "distance_m": 1.85,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "access": "customers",
+            "amenity": "parking"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/254766997",
+          "distance_m": 2.94,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "retail",
+            "name": "Nahversorgungszentrum Moskauer Platz"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S02-03",
+      "source_tags": {
+        "area": "yes",
+        "bicycle": "yes",
+        "highway": "pedestrian",
+        "motor_vehicle:conditional": "delivery @ (05:00-22:00)",
+        "name": "Moskauer Platz",
+        "wikidata": "Q100634543"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/936606902",
+          "distance_m": 10.79,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S02-04",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "major_road",
+          "id": "way/296458599",
+          "distance_m": 14.03,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "tertiary",
+            "name": "Bukarester Straße"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/34290026",
+          "distance_m": 16.11,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S02-05",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "barrier",
+          "id": "way/232700385",
+          "distance_m": 9.1,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "barrier": "hedge"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/232192432",
+          "distance_m": 11.52,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S02-06",
+      "source_tags": {
+        "bicycle": "designated",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "oneway": "no",
+        "oneway:bicycle": "yes",
+        "segregated": "no",
+        "smoothness": "intermediate",
+        "surface": "concrete",
+        "tactile_paving": "no"
+      },
+      "hits": [
+        {
+          "kind": "major_road",
+          "id": "way/258135873",
+          "distance_m": 5.52,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "secondary",
+            "name": "Straße der Nationen"
+          }
+        },
+        {
+          "kind": "major_road",
+          "id": "way/258135864",
+          "distance_m": 9.61,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "secondary",
+            "name": "Straße der Nationen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S02-07",
+      "source_tags": {
+        "highway": "path",
+        "surface": "paving_stones"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S02-08",
+      "source_tags": {
+        "highway": "path",
+        "lit": "yes",
+        "smoothness": "intermediate",
+        "surface": "fine_gravel"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S02-09",
+      "source_tags": {
+        "highway": "path",
+        "surface": "gravel"
+      },
+      "hits": [
+        {
+          "kind": "water",
+          "id": "way/232998639",
+          "distance_m": 8.19,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "natural": "water"
+          }
+        },
+        {
+          "kind": "water",
+          "id": "way/191708658",
+          "distance_m": 8.46,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "natural": "water"
+          }
+        },
+        {
+          "kind": "water",
+          "id": "way/154581325",
+          "distance_m": 15.17,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "name": "Gera",
+            "waterway": "river"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S02-10",
+      "source_tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "surface": "asphalt"
+      },
+      "hits": [
+        {
+          "kind": "barrier",
+          "id": "way/232480686",
+          "distance_m": 14.28,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "barrier": "fence"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S03-01",
+      "source_tags": {
+        "highway": "path",
+        "surface": "fine_gravel"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S03-02",
+      "source_tags": {
+        "area": "yes",
+        "bicycle": "yes",
+        "highway": "pedestrian",
+        "name": "Moskauer Platz",
+        "surface": "paving_stones",
+        "wikidata": "Q100634543"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/254766997",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "retail",
+            "name": "Nahversorgungszentrum Moskauer Platz"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/301832828",
+          "distance_m": 11.3,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "roof"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/88517779",
+          "distance_m": 12.49,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "building": "retail"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S03-03",
+      "source_tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "hits": [
+        {
+          "kind": "restricted_access",
+          "id": "way/231562453",
+          "distance_m": 3.65,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "access": "customers",
+            "amenity": "parking"
+          }
+        },
+        {
+          "kind": "major_road",
+          "id": "way/367566981",
+          "distance_m": 5.55,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "tertiary",
+            "name": "Bukarester Straße"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S03-04",
+      "source_tags": {
+        "bicycle": "yes",
+        "highway": "footway",
+        "surface": "paved"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/34290026",
+          "distance_m": 11.45,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        },
+        {
+          "kind": "restricted_area",
+          "id": "way/1246797335",
+          "distance_m": 16.85,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "amenity": "kindergarten",
+            "name": "LICHTblick"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S03-05",
+      "source_tags": {
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/88492595",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "kindergarten"
+          }
+        },
+        {
+          "kind": "restricted_area",
+          "id": "way/942855454",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": true,
+          "tags": {
+            "amenity": "kindergarten",
+            "landuse": "residential"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S03-06",
+      "source_tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/88492592",
+          "distance_m": 2.22,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S03-07",
+      "source_tags": {
+        "highway": "path",
+        "surface": "sett"
+      },
+      "hits": [
+        {
+          "kind": "water",
+          "id": "way/1086964353",
+          "distance_m": 15.89,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "amenity": "kneipp_water_cure",
+            "natural": "water"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S03-08",
+      "source_tags": {
+        "bicycle": "designated",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "oneway": "no",
+        "oneway:bicycle": "yes",
+        "segregated": "no",
+        "smoothness": "intermediate",
+        "surface": "concrete",
+        "tactile_paving": "no"
+      },
+      "hits": [
+        {
+          "kind": "major_road",
+          "id": "way/459911546",
+          "distance_m": 5.17,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "secondary",
+            "name": "Straße der Nationen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S03-09",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/234308618",
+          "distance_m": 5.31,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "service",
+            "name": "Trinkwasser Versorgungsanlage"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S04-01",
+      "source_tags": {
+        "highway": "path",
+        "surface": "compacted"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S04-02",
+      "source_tags": {
+        "area": "yes",
+        "bicycle": "yes",
+        "highway": "pedestrian",
+        "name": "Moskauer Platz",
+        "surface": "paving_stones",
+        "wikidata": "Q100634543"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/88517779",
+          "distance_m": 13.21,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "building": "retail"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S04-03",
+      "source_tags": {
+        "bicycle": "yes",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/34290025",
+          "distance_m": 4.82,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        },
+        {
+          "kind": "restricted_access",
+          "id": "way/232224045",
+          "distance_m": 6.93,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "access": "private",
+            "amenity": "parking"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S04-04",
+      "source_tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "hits": [
+        {
+          "kind": "restricted_access",
+          "id": "way/70032825",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "access": "private",
+            "foot": "yes",
+            "highway": "residential",
+            "name": "Helsinkier Straße"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/34290027",
+          "distance_m": 6.99,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S04-05",
+      "source_tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/233298509",
+          "distance_m": 4.43,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S04-06",
+      "source_tags": {
+        "highway": "path",
+        "surface": "paving_stones"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/88492594",
+          "distance_m": 8.4,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S04-07",
+      "source_tags": {
+        "highway": "path",
+        "lit": "no",
+        "surface": "fine_gravel"
+      },
+      "hits": [
+        {
+          "kind": "water",
+          "id": "way/866267447",
+          "distance_m": 12.01,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "name": "Auenteich",
+            "natural": "water"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S04-08",
+      "source_tags": {
+        "highway": "path",
+        "smoothness": "intermediate",
+        "surface": "fine_gravel",
+        "width": "2.0"
+      },
+      "hits": [
+        {
+          "kind": "water",
+          "id": "way/151998541",
+          "distance_m": 15.98,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "natural": "water"
+          }
+        },
+        {
+          "kind": "barrier",
+          "id": "way/948068453",
+          "distance_m": 16.03,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "barrier": "retaining_wall"
+          }
+        },
+        {
+          "kind": "water",
+          "id": "way/932410878",
+          "distance_m": 16.97,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "natural": "water"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S04-09",
+      "source_tags": {
+        "highway": "path",
+        "traffic_sign": "DE:250",
+        "vehicle": "no"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S04-10",
+      "source_tags": {
+        "bicycle": "yes",
+        "foot": "designated",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "oneway": "no",
+        "oneway:bicycle": "yes",
+        "surface": "paving_stones",
+        "traffic_sign": "DE:239,DE:1022-10",
+        "width": "3.0"
+      },
+      "hits": [
+        {
+          "kind": "major_road",
+          "id": "way/459911545",
+          "distance_m": 6.34,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "secondary",
+            "name": "Straße der Nationen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S05-01",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/170260890",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": true,
+          "tags": {
+            "building": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S05-02",
+      "source_tags": {
+        "footway": "sidewalk",
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "restricted_area",
+          "id": "way/230889621",
+          "distance_m": 1.97,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "amenity": "school"
+          }
+        },
+        {
+          "kind": "major_road",
+          "id": "way/367566980",
+          "distance_m": 6.6,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "tertiary",
+            "name": "Bukarester Straße"
+          }
+        },
+        {
+          "kind": "major_road",
+          "id": "way/301886899",
+          "distance_m": 8.41,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "foot": "use_sidepath",
+            "highway": "tertiary",
+            "name": "Bukarester Straße"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S05-03",
+      "source_tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "footway",
+        "motor_vehicle": "no",
+        "surface": "paved"
+      },
+      "hits": [
+        {
+          "kind": "restricted_area",
+          "id": "way/230889621",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": true,
+          "tags": {
+            "amenity": "school"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/89311539",
+          "distance_m": 10.11,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "school"
+          }
+        },
+        {
+          "kind": "barrier",
+          "id": "way/230889577",
+          "distance_m": 12.84,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "barrier": "hedge"
+          }
+        },
+        {
+          "kind": "restricted_access",
+          "id": "way/1182771211",
+          "distance_m": 14.28,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "access": "permit",
+            "amenity": "parking"
+          }
+        },
+        {
+          "kind": "restricted_access",
+          "id": "way/1182771892",
+          "distance_m": 16.46,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "access": "no",
+            "highway": "service"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S05-04",
+      "source_tags": {
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/34290032",
+          "distance_m": 8.55,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "apartments"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S05-05",
+      "source_tags": {
+        "highway": "footway",
+        "surface": "compacted"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S05-06",
+      "source_tags": {
+        "highway": "path",
+        "lit": "no",
+        "surface": "fine_gravel"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S05-07",
+      "source_tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "lit": "yes",
+        "segregated": "no",
+        "smoothness": "excellent",
+        "surface": "asphalt",
+        "traffic_sign": "DE:240",
+        "width": "3.5"
+      },
+      "hits": [
+        {
+          "kind": "water",
+          "id": "way/866267447",
+          "distance_m": 9.89,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "name": "Auenteich",
+            "natural": "water"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S05-08",
+      "source_tags": {
+        "highway": "path",
+        "smoothness": "intermediate",
+        "surface": "fine_gravel",
+        "width": "2.0"
+      },
+      "hits": [
+        {
+          "kind": "water",
+          "id": "way/151998541",
+          "distance_m": 13.52,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "natural": "water"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S05-09",
+      "source_tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "hits": [
+        {
+          "kind": "barrier",
+          "id": "way/232959287",
+          "distance_m": 9.81,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "barrier": "fence"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S05-10",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/89415090",
+          "distance_m": 10.55,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "yes",
+            "name": "Sportpark Erfurt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S06-01",
+      "source_tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "asphalt"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S06-02",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/228983203",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "yes"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/228983205",
+          "distance_m": 9.84,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "yes"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/228983204",
+          "distance_m": 13.66,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "building": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S06-03",
+      "source_tags": {
+        "access": "designated",
+        "highway": "footway"
+      },
+      "hits": [
+        {
+          "kind": "building",
+          "id": "way/89412232",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": true,
+          "tags": {
+            "amenity": "school",
+            "building": "school",
+            "name": "Staatliche Grundschule 28 \"An der Geraaue\""
+          }
+        },
+        {
+          "kind": "restricted_area",
+          "id": "way/230993706",
+          "distance_m": 0,
+          "intersects_R12": true,
+          "center_inside": true,
+          "tags": {
+            "amenity": "school"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S06-04",
+      "source_tags": {
+        "highway": "path",
+        "surface": "compacted"
+      },
+      "hits": [
+        {
+          "kind": "restricted_area",
+          "id": "way/230889621",
+          "distance_m": 2.24,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "amenity": "school"
+          }
+        },
+        {
+          "kind": "restricted_area",
+          "id": "way/1154486398",
+          "distance_m": 2.64,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "landuse": "construction",
+            "name": "Auenkamp"
+          }
+        },
+        {
+          "kind": "restricted_area",
+          "id": "way/230993706",
+          "distance_m": 11.45,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "amenity": "school"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/89311533",
+          "distance_m": 13.02,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "building": "sports_hall"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S06-05",
+      "source_tags": {
+        "highway": "path",
+        "informal": "yes",
+        "smoothness": "bad",
+        "surface": "ground"
+      },
+      "hits": [
+        {
+          "kind": "restricted_area",
+          "id": "way/1154486398",
+          "distance_m": 2.5,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "landuse": "construction",
+            "name": "Auenkamp"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/34294738",
+          "distance_m": 15.72,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "amenity": "restaurant",
+            "building": "yes",
+            "name": "Himmelblau"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S06-06",
+      "source_tags": {
+        "highway": "path",
+        "lit": "yes",
+        "surface": "compacted"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S06-07",
+      "source_tags": {
+        "highway": "path",
+        "informal": "yes",
+        "surface": "ground"
+      },
+      "hits": []
+    },
+    {
+      "id": "P-S06-08",
+      "source_tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "path",
+        "lit": "no",
+        "motor_vehicle": "no",
+        "smoothness": "intermediate",
+        "stroller": "yes",
+        "surface": "fine_gravel",
+        "traffic_sign": "DE:250",
+        "trail_visibility": "excellent",
+        "width": "2.0"
+      },
+      "hits": [
+        {
+          "kind": "water",
+          "id": "way/151998566",
+          "distance_m": 14.56,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "natural": "water"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S06-09",
+      "source_tags": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "hits": [
+        {
+          "kind": "restricted_area",
+          "id": "way/233673223",
+          "distance_m": 9.25,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "landuse": "industrial"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/689603479",
+          "distance_m": 9.25,
+          "intersects_R12": true,
+          "center_inside": false,
+          "tags": {
+            "building": "yes"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/689603477",
+          "distance_m": 15.39,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "building": "industrial"
+          }
+        },
+        {
+          "kind": "building",
+          "id": "way/89415090",
+          "distance_m": 16.54,
+          "intersects_R12": false,
+          "center_inside": false,
+          "tags": {
+            "building": "yes",
+            "name": "Sportpark Erfurt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-S06-10",
+      "source_tags": {
+        "highway": "footway"
+      },
+      "hits": []
+    }
+  ]
+}
