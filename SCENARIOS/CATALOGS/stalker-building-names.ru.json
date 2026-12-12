@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "locale": "ru",
+  "templates": {
+    "company": "{type} компании «{name}»",
+    "proper": "{type} «{name}»",
+    "scientist": "{type} имени {name}"
+  },
+  "types": {
+    "institute": {
+      "label": "Институт",
+      "namePools": [
+        "proper",
+        "scientist"
+      ]
+    },
+    "laboratory": {
+      "label": "Лаборатория",
+      "namePools": [
+        "company",
+        "proper",
+        "scientist"
+      ]
+    },
+    "researchCenter": {
+      "label": "Научный центр",
+      "namePools": [
+        "company",
+        "proper",
+        "scientist"
+      ]
+    },
+    "designBureau": {
+      "label": "Конструкторское бюро",
+      "namePools": [
+        "company",
+        "proper",
+        "scientist"
+      ]
+    },
+    "observatory": {
+      "label": "Обсерватория",
+      "namePools": [
+        "proper",
+        "scientist"
+      ]
+    },
+    "archive": {
+      "label": "Архив",
+      "namePools": [
+        "company",
+        "proper",
+        "scientist"
+      ]
+    },
+    "clinic": {
+      "label": "Клиника",
+      "namePools": [
+        "proper",
+        "scientist"
+      ]
+    },
+    "administration": {
+      "label": "Административный корпус",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "workshop": {
+      "label": "Мастерская",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "factory": {
+      "label": "Завод",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "depot": {
+      "label": "Депо",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "warehouse": {
+      "label": "Склад",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "powerSubstation": {
+      "label": "Электроподстанция",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "waterTreatment": {
+      "label": "Станция водоочистки",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "communications": {
+      "label": "Узел связи",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "testFacility": {
+      "label": "Испытательный корпус",
+      "namePools": [
+        "company",
+        "proper",
+        "scientist"
+      ]
+    }
+  },
+  "namePools": {
+    "company": [
+      "Севертакт",
+      "Векторузел",
+      "Меридианика",
+      "Технокромка",
+      "Контурит",
+      "Фазолиния",
+      "Рудоспектр",
+      "Кванторез",
+      "Аэросвод",
+      "Инфрагрань",
+      "Геостык",
+      "Термоступ"
+    ],
+    "proper": [
+      "Зеркальный свод",
+      "Нижний горизонт",
+      "Седьмой контур",
+      "Северный створ",
+      "Дальний рубеж",
+      "Тихий спектр",
+      "Фаза-12",
+      "Корпус М-7",
+      "Веха",
+      "Полюс-3",
+      "Секция К",
+      "Белый пласт"
+    ],
+    "scientist": [
+      "Агаты Вересковой",
+      "Мирона Ладожина",
+      "Лидии Керновой",
+      "Никиты Штилёва",
+      "Нины Рубежной",
+      "Эмиля Кромарева",
+      "Софьи Мерновой",
+      "Льва Осокина-Младшего",
+      "Веры Сводовой",
+      "Павла Рудогранова"
+    ]
+  }
+}
