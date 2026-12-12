@@ -41,6 +41,7 @@ Private companion: `yashynvalerii-dev/quest-game-scenarios-private` (access requ
 - `SCENARIOS/README.md`: public reusable scenarios
 - [Прозвища NPC](SCENARIOS/CATALOGS/stalker-npc-names.ru.json) и [названия точек](SCENARIOS/CATALOGS/stalker-point-names.ru.json) — пополняемые русскоязычные коллекции. Для точки выбирайте префикс своего типа и позывной либо подтверждённый ориентир. Поле `requires` обозначает требование к месту, ключи каталога не являются тегами Broker. Выбранные имена сохраняются на прохождение.
 - [Названия зданий](SCENARIOS/CATALOGS/stalker-building-names.ru.json) — типы зданий, вымышленные компании, собственные и кодовые названия, имена вымышленных учёных. Выбирайте тип для сюжетной роли здания, затем совместимую коллекцию из `namePools` и её шаблон. Сохраняйте итоговое название на прохождение.
+- [Названия комплексов зданий](SCENARIOS/CATALOGS/stalker-building-complex-names.ru.json) — типы и собственные названия для зданий, объединённых в один объект карты. Шаблоны, компании и имена учёных берутся из файла, указанного в `sharedCatalog`. Для `proper` используется коллекция комплекса. Итоговое название назначается всему контуру и сохраняется на прохождение.
 - `TESTS/README.md`: empirical outcomes, not claims
 
 ## Обязательный инженерный принцип (2026-12-07)
