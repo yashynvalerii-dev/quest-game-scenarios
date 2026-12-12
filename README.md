@@ -39,6 +39,7 @@ Private companion: `yashynvalerii-dev/quest-game-scenarios-private` (access requ
 - `CONTRACTS/README.md`: proposals for game-data contracts
 - `NODE_RED/README.md`: learning and prototype notes
 - `SCENARIOS/README.md`: public reusable scenarios
+- [Прозвища NPC](SCENARIOS/CATALOGS/stalker-npc-names.ru.json) и [названия точек](SCENARIOS/CATALOGS/stalker-point-names.ru.json) — пополняемые русскоязычные коллекции. Для точки выбирайте префикс своего типа и позывной либо подтверждённый ориентир. Поле `requires` обозначает требование к месту, ключи каталога не являются тегами Broker. Выбранные имена сохраняются на прохождение.
 - `TESTS/README.md`: empirical outcomes, not claims
 
 ## Обязательный инженерный принцип (2026-12-07)
