@@ -123,6 +123,83 @@
         "proper",
         "scientist"
       ]
+    },
+    "storageFacility": {
+      "label": "Хранилище",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "materialBase": {
+      "label": "База снабжения",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "distributionCenter": {
+      "label": "Распределительный центр",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "cargoTerminal": {
+      "label": "Грузовой терминал",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "refrigeratedWarehouse": {
+      "label": "Склад-холодильник",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "grainElevator": {
+      "label": "Зернохранилище",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "bulkStorage": {
+      "label": "Ангар хранения",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "tankFarm": {
+      "label": "Резервуарный парк",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "sparePartsWarehouse": {
+      "label": "Склад запчастей",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "documentRepository": {
+      "label": "Хранилище документов",
+      "namePools": [
+        "company",
+        "proper"
+      ]
+    },
+    "materialRepository": {
+      "label": "Фондохранилище",
+      "namePools": [
+        "company",
+        "proper"
+      ]
     }
   },
   "namePools": {
@@ -138,7 +215,11 @@
       "Аэросвод",
       "Инфрагрань",
       "Геостык",
-      "Термоступ"
+      "Термоступ",
+      "Таросвод",
+      "Запасфера",
+      "Логистык",
+      "Складомер"
     ],
     "proper": [
       "Зеркальный свод",
@@ -152,7 +233,13 @@
       "Веха",
       "Полюс-3",
       "Секция К",
-      "Белый пласт"
+      "Белый пласт",
+      "Дальний резерв",
+      "Сухой отсек",
+      "Восточные ворота",
+      "Третий пакгауз",
+      "Ледяной ярус",
+      "Резерв-7"
     ],
     "scientist": [
       "Агаты Вересковой",
