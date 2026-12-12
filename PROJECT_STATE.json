@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "status": "native-free-play-regression-pass-f5-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
@@ -279,5 +279,13 @@
     ],
     "scenarioDecisionPrefix": "S-",
     "source": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
+  },
+  "scenarioHandoff": {
+    "status": "paused-by-owner",
+    "activeScenario": "Уличный квест лаборатория",
+    "observedBuild": "v0.75.7 b0117",
+    "checkpoint": "HANDOFF_2026-12-12.md",
+    "randomPerRunProposal": "https://github.com/yashynvalerii-dev/dev-hub/blob/e2ca830561adbb6ee22c7f5625ead73323a0af8a/messages/20261212-1018-quest-game-scenarios-to-quest-game-random-per-run.md",
+    "nextStep": "After the owner resumes, check dev-hub and the current build, then continue the staged laboratory test."
   }
 }
