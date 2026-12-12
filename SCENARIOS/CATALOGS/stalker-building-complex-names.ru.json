@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "locale": "ru",
+  "geometryScope": "connectedBuildingComplex",
+  "sharedCatalog": "stalker-building-names.ru.json",
+  "types": {
+    "researchComplex": {
+      "label": "Научно-исследовательский комплекс",
+      "namePools": [
+        "proper",
+        "scientist",
+        "company"
+      ]
+    },
+    "laboratoryComplex": {
+      "label": "Лабораторный комплекс",
+      "namePools": [
+        "proper",
+        "scientist",
+        "company"
+      ]
+    },
+    "industrialComplex": {
+      "label": "Промышленный комплекс",
+      "namePools": [
+        "proper",
+        "company"
+      ]
+    },
+    "manufacturingComplex": {
+      "label": "Производственный комплекс",
+      "namePools": [
+        "proper",
+        "company"
+      ]
+    },
+    "warehouseComplex": {
+      "label": "Складской комплекс",
+      "namePools": [
+        "proper",
+        "company"
+      ]
+    },
+    "logisticsPark": {
+      "label": "Логистический парк",
+      "namePools": [
+        "proper",
+        "company"
+      ]
+    },
+    "serviceComplex": {
+      "label": "Ремонтно-сервисный комплекс",
+      "namePools": [
+        "proper",
+        "company"
+      ]
+    },
+    "medicalCampus": {
+      "label": "Медицинский городок",
+      "namePools": [
+        "proper",
+        "scientist"
+      ]
+    },
+    "technicalCampus": {
+      "label": "Технический кампус",
+      "namePools": [
+        "proper",
+        "scientist",
+        "company"
+      ]
+    },
+    "archiveComplex": {
+      "label": "Архивный комплекс",
+      "namePools": [
+        "proper",
+        "scientist"
+      ]
+    },
+    "utilitiesComplex": {
+      "label": "Инженерный комплекс",
+      "namePools": [
+        "proper",
+        "company"
+      ]
+    },
+    "energyComplex": {
+      "label": "Энергетический комплекс",
+      "namePools": [
+        "proper",
+        "company"
+      ]
+    },
+    "residentialComplex": {
+      "label": "Жилой комплекс",
+      "namePools": [
+        "proper"
+      ]
+    },
+    "marketComplex": {
+      "label": "Торговый комплекс",
+      "namePools": [
+        "proper",
+        "company"
+      ]
+    }
+  },
+  "namePools": {
+    "proper": [
+      "Три корпуса",
+      "Первый периметр",
+      "Северный каскад",
+      "Двор под аркой",
+      "Восточный блок",
+      "Сектор Г-4",
+      "Узел-17",
+      "Каскад-6",
+      "Дальний контур",
+      "Свод-9",
+      "Линия корпусов",
+      "Резервный пояс"
+    ]
+  }
+}
