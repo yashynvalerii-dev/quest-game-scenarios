@@ -1,5 +1,7 @@
 # Contract drafts — not yet agreed with lead developer
 
+[Каталог кандидатов карты и реестр активных зон прохождения](BROKER_CANDIDATES_AND_ACTIVE_ZONES.md) — сценарная схема для D-052.
+
 Proposed authoring pipeline:
 `GameGIS Broker dataset → map overlays → Node-RED game-specific nodes/flows → validated export → Quest Game runtime`.
 
