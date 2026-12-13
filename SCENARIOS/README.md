@@ -2,6 +2,10 @@
 
 Store spoiler-free descriptions, replayable mechanics and approved examples here.
 
+## Templates
+
+- [Лаборатория: перезапуск](LABORATORY_RESTART.md) — шаблон с новой раскладкой относительно точки старта.
+
 Each scenario should include:
 - scenario ID, title, owner decision status, version;
 - player goal, setting and intended experience;
