@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-12-12",
-  "status": "native-free-play-regression-pass-f5-pending",
+  "updated": "2026-12-13",
+  "status": "laboratory-restart-field-test-1-pass-regression-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "D-014",
-  "nextStep": "F5 without reset: both activities done, coins230, empty inventory, dismissed notifications remain dismissed; then verify movement, standalone timer/tick, UI and refusal/reputation regressions.",
+  "nextStep": "Прогнать JS v0.81 в лаборатории на актуальной сборке, проверить D-062 и D-064, затем провести второй полевой тест. D-065 проверяется отдельным прогоном.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -281,11 +281,12 @@
     "source": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
   },
   "scenarioHandoff": {
-    "status": "paused-by-owner",
+    "status": "field-test-1-pass-next-run-pending",
     "activeScenario": "Уличный квест лаборатория",
-    "observedBuild": "v0.75.7 b0117",
-    "checkpoint": "HANDOFF_2026-12-12.md",
+    "observedBuild": "v0.80.0 b0124",
+    "checkpoint": "HANDOFF_2026-12-13.md",
     "randomPerRunProposal": "https://github.com/yashynvalerii-dev/dev-hub/blob/e2ca830561adbb6ee22c7f5625ead73323a0af8a/messages/20261212-1018-quest-game-scenarios-to-quest-game-random-per-run.md",
-    "nextStep": "After the owner resumes, check dev-hub and the current build, then continue the staged laboratory test."
+    "nextStep": "Прогнать JS v0.81 в лаборатории на актуальной сборке, проверить D-062 и D-064, затем провести второй полевой тест. D-065 проверяется отдельным прогоном.",
+    "developerReportedBuild": "v0.84.0"
   }
 }
