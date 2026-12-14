@@ -1,0 +1,100 @@
+{
+  "format": "quest-game/scenario",
+  "formatVersion": 2,
+  "id": "qa-hand-sensor",
+  "title": "Тест 1. Детектор и замер",
+  "status": "draft",
+  "settings": {
+    "mode": "self",
+    "scoring": "none",
+    "contact": "",
+    "labStart": {
+      "lat": 0.001,
+      "lon": 0.001
+    }
+  },
+  "vars": [],
+  "participants": [],
+  "nodes": [],
+  "edges": [],
+  "items": [
+    {
+      "id": "qa-probe",
+      "title": "Детектор",
+      "icon": "📟",
+      "wear": "hand",
+      "sensor": {
+        "tag": "test-field",
+        "range": 150,
+        "label": "сигнал"
+      }
+    },
+    {
+      "id": "qa-probe-1",
+      "of": "qa-probe",
+      "start": {
+        "where": "player"
+      }
+    }
+  ],
+  "zones": [
+    {
+      "id": "qa-start",
+      "title": "Старт",
+      "visible": true,
+      "place": {
+        "kind": "circle",
+        "lat": 0.001,
+        "lon": 0.001,
+        "radiusM": 10,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "qa-anomaly",
+      "title": "Контрольная аномалия",
+      "visible": true,
+      "place": {
+        "kind": "circle",
+        "lat": 0.0017,
+        "lon": 0.001,
+        "radiusM": 10,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      },
+      "text": "Здесь можно проверить замер детектором.",
+      "sense": "test-field",
+      "commands": [
+        {
+          "id": "measure",
+          "title": "Измерить"
+        }
+      ],
+      "states": {
+        "new": {
+          "label": "Ожидает замера",
+          "cmds": {
+            "measure": {
+              "hand": "qa-probe",
+              "off": "Возьми детектор в руку"
+            }
+          }
+        },
+        "done": {
+          "label": "Измерено",
+          "text": "Замер записан.",
+          "cmds": {
+            "measure": {
+              "off": "Замер уже записан"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "script": {
+    "mode": "code",
+    "code": "onCommand(\"qa-anomaly\", \"measure\", function () {\n    if (!inHand(\"qa-probe\") || get(\"qaMeasured\")) return;\n    set(\"qaMeasured\", true);\n    setZoneState(\"qa-anomaly\", \"done\");\n    popup(\"qa-success\", \"Замер записан.\", {title: \"Контрольная аномалия\", diary: true});\n});"
+  }
+}
