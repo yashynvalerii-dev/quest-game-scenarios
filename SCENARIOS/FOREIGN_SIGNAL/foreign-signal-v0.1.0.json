@@ -1,0 +1,196 @@
+{
+  "format": "quest-game/scenario",
+  "formatVersion": 2,
+  "id": "foreign-signal",
+  "title": "Чужой сигнал",
+  "status": "draft",
+  "settings": {
+    "mode": "self",
+    "scoring": "fixed",
+    "contact": "",
+    "labStart": {
+      "lat": 0.001,
+      "lon": 0.001
+    }
+  },
+  "vars": [],
+  "participants": [],
+  "nodes": [],
+  "edges": [],
+  "characters": [
+    {
+      "id": "trader",
+      "title": "Торговец",
+      "place": {
+        "kind": "circle",
+        "lat": 0.001,
+        "lon": 0.001,
+        "radiusM": 9,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      },
+      "visible": true,
+      "commands": [
+        {
+          "id": "talk",
+          "title": "Поговорить"
+        }
+      ]
+    },
+    {
+      "id": "scientist",
+      "title": "Учёный",
+      "place": {
+        "kind": "circle",
+        "lat": 0.00135,
+        "lon": 0.001,
+        "radiusM": 9,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      },
+      "visible": false,
+      "commands": [
+        {
+          "id": "talk",
+          "title": "Поговорить"
+        }
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "camp",
+      "title": "Стоянка Торговца",
+      "visible": true,
+      "place": {
+        "kind": "circle",
+        "lat": 0.001,
+        "lon": 0.001,
+        "radiusM": 9,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "lab",
+      "title": "Лаборатория",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.00135,
+        "lon": 0.001,
+        "radiusM": 9,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "relay",
+      "title": "Источник сигнала",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.00215,
+        "lon": 0.001,
+        "radiusM": 9,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      },
+      "sense": "unknown-radio",
+      "commands": [
+        {
+          "id": "inspect",
+          "title": "Обследовать"
+        },
+        {
+          "id": "decode",
+          "title": "Расшифровать"
+        }
+      ],
+      "states": {
+        "new": {
+          "label": "Найден",
+          "text": "Блок с антенной передаёт короткие пакеты.",
+          "cmds": {
+            "inspect": {
+              "hand": "receiver",
+              "off": "Возьми приёмник в руку"
+            },
+            "decode": "hidden"
+          }
+        },
+        "active": {
+          "label": "Готов к дешифровке",
+          "text": "Для приёма полного пакета подключи дешифратор.",
+          "cmds": {
+            "inspect": "hidden",
+            "decode": {
+              "hand": "decoder",
+              "off": "Возьми дешифратор в руку"
+            }
+          }
+        },
+        "done": {
+          "label": "Пакет расшифрован",
+          "text": "Запись сохранена. Отнеси её Учёному.",
+          "cmds": {
+            "inspect": "hidden",
+            "decode": {
+              "off": "Пакет уже расшифрован"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "receiver",
+      "title": "Приёмник",
+      "icon": "📟",
+      "wear": "hand",
+      "sensor": {
+        "tag": "unknown-radio",
+        "range": 150,
+        "label": "сигнал"
+      }
+    },
+    {
+      "id": "receiver-1",
+      "of": "receiver",
+      "start": {
+        "where": "nowhere"
+      }
+    },
+    {
+      "id": "decoder",
+      "title": "Дешифратор",
+      "icon": "🔧",
+      "wear": "hand"
+    },
+    {
+      "id": "decoder-1",
+      "of": "decoder",
+      "start": {
+        "where": "nowhere"
+      }
+    }
+  ],
+  "minigames": [
+    {
+      "id": "signal-net",
+      "kind": "net",
+      "title": "Восстанови каналы",
+      "rules": "Поворачивай плитки, пока все линии не соединятся с центром.",
+      "colours": {
+        "bg": "#101827",
+        "wire": "#64748B",
+        "lit": "#FFB454"
+      }
+    }
+  ],
+  "script": {
+    "mode": "code",
+    "code": "function tell(id, title, text) {\n    popup(id, text, {title: title, diary: true});\n}\n\nfunction showRelayIfFound() {\n    if (get(\"phase\") === \"search\" && inZone(\"relay\") && inHand(\"receiver\")) {\n        showZone(\"relay\");\n    }\n}\n\nonStart(function () {\n    set(\"phase\", \"intro\");\n    disableZone(\"relay\");\n    hide(\"scientist\");\n    hideZone(\"lab\");\n    tell(\"welcome\", \"Чужой сигнал\", \"Торговец ищет человека для полевой работы. Его стоянка отмечена на карте.\");\n});\nonClose(\"welcome\", function () { tabHint(\"map\"); });\n\nonCommand(\"trader\", \"talk\", function () {\n    var phase = get(\"phase\");\n    if (phase === \"intro\") {\n        set(\"phase\", \"briefing\");\n        show(\"scientist\");\n        showZone(\"lab\");\n        tell(\"trader-job\", \"Торговец\",\n            \"Учёные ловят неизвестный сигнал. Узнай у них, чем помочь. Если доведёшь работу до конца, заплачу 100 баллов.\");\n    } else if (phase === \"reward\") {\n        set(\"phase\", \"free\");\n        points(100);\n        tell(\"payment\", \"Торговец\", \"Учёные подтвердили работу. Твои 100 баллов. Дальше свободная игра.\");\n    } else if (phase === \"free\") {\n        say(\"Торговец: Награду ты уже забрал.\");\n    } else {\n        say(\"Торговец: О плате поговорим, когда Учёный примет результаты.\");\n    }\n});\nonClose(\"trader-job\", function () { tabHint(\"map\"); });\n\nonCommand(\"scientist\", \"talk\", function () {\n    var phase = get(\"phase\");\n    if (phase === \"briefing\") {\n        set(\"phase\", \"search\");\n        give(\"receiver-1\");\n        enableZone(\"relay\");\n        tell(\"briefing\", \"Учёный\",\n            \"Третью ночь ловим короткие одинаковые пакеты. Ищи источник севернее лаборатории. \" +\n            \"Приёмник уже настроен. Найдёшь блок — осмотри его и принеси запись.\\n\\n\" +\n            \"💭 Пришла мысль\\nВозьму приёмник в руку. Чем ближе источник, тем сильнее сигнал.\");\n    } else if (phase === \"inspection\") {\n        set(\"phase\", \"decode\");\n        give(\"decoder-1\");\n        setZoneState(\"relay\", \"active\");\n        tell(\"decoder-issued\", \"Учёный\",\n            \"Это служебная преамбула старой сети. Записи недостаточно: нужен полный пакет. \" +\n            \"Возьми дешифратор, вернись к антенне и восстанови каналы приёма.\");\n    } else if (phase === \"report\") {\n        set(\"phase\", \"reward\");\n        tell(\"report-accepted\", \"Учёный\",\n            \"Запись принята. Этот блок ретранслировал журнал другого объекта. Спасибо. Награду забери у Торговца.\");\n    } else {\n        say(\"Учёный: Следующий шаг записан в дневнике.\");\n    }\n});\nonClose(\"decoder-issued\", function () { tabHint(\"map\"); });\nonClose(\"report-accepted\", function () { tabHint(\"map\"); });\n\nonEnter(\"relay\", function () { showRelayIfFound(); });\nonHand(\"receiver-1\", function () { showRelayIfFound(); });\n\nonCommand(\"relay\", \"inspect\", function () {\n    if (get(\"phase\") !== \"search\" || !inHand(\"receiver\")) return;\n    set(\"phase\", \"inspection\");\n    take(\"receiver-1\");\n    setCommand(\"relay\", \"inspect\", {enabled: false, reason: \"Обследование записано\"});\n    tell(\"relay-found\", \"Обследование\",\n        \"Герметичный блок с антенной и стёртым номером. Он передаёт одинаковые пакеты. \" +\n        \"Ритм передачи и образец сигнала сохранены.\\n\\n💭 Пришла мысль\\nОтнесу запись Учёному.\");\n});\nonClose(\"relay-found\", function () { tabHint(\"map\"); });\n\nonCommand(\"relay\", \"decode\", function () {\n    if (get(\"phase\") !== \"decode\" || !inHand(\"decoder\") || minigameOpen()) return;\n    minigame(\"decode-packet\", \"signal-net\", \"5x5\",\n        {leave: \"warn\", seconds: 30, zone: \"relay\", text: \"Вернись к антенне, чтобы продолжить приём.\"});\n});\n\nonMinigameEnd(\"decode-packet\", function (result) {\n    if (get(\"phase\") !== \"decode\") return;\n    if (result !== \"solved\") {\n        say(\"Дешифратор готов к новой попытке.\");\n        return;\n    }\n    set(\"phase\", \"report\");\n    setZoneState(\"relay\", \"done\");\n    tell(\"decoded-log\", \"Пакет расшифрован\",\n        \"«Автоматический журнал. Объект не отвечает. Повторяю последний пакет до подтверждения приёма».\\n\\n\" +\n        \"💡 Озарение\\nМы нашли ретранслятор. Он повторяет последнюю запись с пропавшего объекта. Покажу её Учёному.\");\n});\nonClose(\"decoded-log\", function () { tabHint(\"map\"); });\n"
+  }
+}
