@@ -1,0 +1,102 @@
+{
+  "format": "quest-game/scenario",
+  "formatVersion": 2,
+  "id": "forst-zinna-first-cache",
+  "title": "Эхо периметра: первый тайник",
+  "status": "draft",
+  "settings": {
+    "mode": "self",
+    "scoring": "none",
+    "contact": "",
+    "random": "run",
+    "labStart": {
+      "lat": 0.001,
+      "lon": 0.001
+    }
+  },
+  "vars": [],
+  "participants": [],
+  "nodes": [],
+  "edges": [],
+  "zones": [
+    {
+      "id": "camp-west",
+      "title": "Западная стоянка",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.001161696011498383,
+        "lon": 0.0006586417535034136,
+        "radiusM": 7,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "camp-east",
+      "title": "Восточная стоянка",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.001161696011498383,
+        "lon": 0.0013413582464965866,
+        "radiusM": 7,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "training-cache",
+      "title": "Учебный тайник",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.0016827164929931729,
+        "lon": 0.001,
+        "radiusM": 7,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "NPC1",
+      "title": "Торговец",
+      "place": {
+        "kind": "circle",
+        "lat": 0.001161696011498383,
+        "lon": 0.0006586417535034136,
+        "radiusM": 7,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      },
+      "visible": false,
+      "commands": [
+        {
+          "id": "talk",
+          "title": "Поговорить"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "tour-note",
+      "title": "Полевая памятка",
+      "icon": "📄",
+      "text": "На карте ищи отмеченные места. Когда подойдёшь, открой «Сейчас». Найденные вещи лежат в «Рюкзаке», а записи сохраняются в «Дневнике»."
+    },
+    {
+      "id": "tour-note-1",
+      "of": "tour-note",
+      "start": {
+        "where": "nowhere"
+      }
+    }
+  ],
+  "script": {
+    "mode": "code",
+    "code": "var nicknames = [\"Жмот\",\"Счётчик\",\"Мелочь\",\"Завсклад\",\"Пломба\"];\nfunction tell(id, title, text) {\n    popup(id, text, {title: title, diary: true});\n}\n\nonStart(function () {\n    var camp = random() < 0.5 ? \"camp-west\" : \"camp-east\";\n    var nick = nicknames[Math.floor(random() * nicknames.length)];\n    set(\"traderName\", nick);\n    set(\"phase\", \"intro\");\n    disableZone(\"training-cache\");\n    moveTo(\"NPC1\", camp);\n    zoneTitle(camp, \"Стоянка: \" + nick);\n    showZone(camp);\n    show(\"NPC1\");\n    tell(\"fz-welcome\", \"Эхо периметра\",\n        \"Ты впервые у периметра. На карте отмечена стоянка торговца. Подойди и выбери «Поговорить» на вкладке «Сейчас».\\n\\n\" +\n        \"💭 Пришла мысль\\nОткрою карту и найду торговца.\");\n});\nonClose(\"fz-welcome\", function () { tabHint(\"map\"); });\n\nonCommand(\"NPC1\", \"talk\", function () {\n    var phase = get(\"phase\");\n    var nick = get(\"traderName\");\n    if (phase === \"intro\") {\n        ask(\"fz-offer\",\n            \"Зови меня \" + nick + \". Для начала найди отмеченный тайник. Там полевая памятка. Возьмёшься?\",\n            [\"Возьмусь\", \"Позже\"], [\"accept\", \"later\"], {near: \"NPC1\"});\n    } else if (phase === \"search\") {\n        say(nick + \": Тайник отмечен на карте. На месте открой «Сейчас» и выбери «Обыскать».\");\n    } else {\n        say(nick + \": Памятка у тебя. Первый урок пройден.\");\n    }\n});\n\nonAnswer(\"fz-offer\", function (answer) {\n    if (answer !== \"accept\" || get(\"phase\") !== \"intro\") return;\n    set(\"phase\", \"search\");\n    enableZone(\"training-cache\");\n    showZone(\"training-cache\");\n    tell(\"fz-go-cache\", get(\"traderName\"), \"Отметил тайник. Подойди к нему и открой «Сейчас».\");\n});\nonClose(\"fz-go-cache\", function () { tabHint(\"map\"); });\n\nonEnter(\"training-cache\", function () {\n    if (get(\"phase\") !== \"search\") return;\n    ask(\"fz-search\", \"У тайника. Обыскать?\", [\"Обыскать\", \"Позже\"], [\"search\", \"later\"],\n        {near: \"training-cache\", button: \"К тайнику\"});\n});\n\nonAnswer(\"fz-search\", function (answer) {\n    if (answer !== \"search\" || get(\"phase\") !== \"search\" || !inZone(\"training-cache\")) return;\n    set(\"phase\", \"done\");\n    give(\"tour-note-1\");\n    hideZone(\"training-cache\");\n    disableZone(\"training-cache\");\n    tell(\"fz-found\", \"Первый урок пройден\",\n        \"В тайнике лежала полевая памятка. Она теперь в рюкзаке. К торговцу возвращаться не нужно.\\n\\n\" +\n        \"💭 Пришла мысль\\nОткрою рюкзак, прочитаю памятку и загляну в дневник.\");\n});\nonClose(\"fz-found\", function () { tabHint(\"bag\"); });\n"
+  }
+}
