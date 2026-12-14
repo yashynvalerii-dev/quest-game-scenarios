@@ -4,6 +4,8 @@ Store spoiler-free descriptions, replayable mechanics and approved examples here
 
 ## Templates
 
+- [Сталкер новичок](STALKER_NOVICE/README.md) — квест со случайными тайниками, сборкой детектора и замером аномалии.
+
 - [Лаборатория: перезапуск](LABORATORY_RESTART.md) — шаблон с новой раскладкой относительно точки старта.
 
 ## CLS — обязательное правило оформления сценариев
