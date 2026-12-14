@@ -1,0 +1,356 @@
+{
+  "format": "quest-game/scenario",
+  "formatVersion": 2,
+  "id": "foreign-signal-combined",
+  "title": "Чужой сигнал: первое поручение",
+  "status": "draft",
+  "settings": {
+    "mode": "self",
+    "scoring": "fixed",
+    "contact": "",
+    "labStart": {
+      "lat": 0.001,
+      "lon": 0.001
+    },
+    "random": "run"
+  },
+  "vars": [],
+  "participants": [],
+  "nodes": [],
+  "edges": [],
+  "characters": [
+    {
+      "id": "trader",
+      "title": "Торговец",
+      "place": {
+        "kind": "circle",
+        "lat": 0.001,
+        "lon": 0.001,
+        "radiusM": 7,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      },
+      "visible": true,
+      "commands": [
+        {
+          "id": "talk",
+          "title": "Поговорить"
+        }
+      ]
+    },
+    {
+      "id": "scientist",
+      "title": "Учёный",
+      "place": {
+        "kind": "circle",
+        "lat": 0.0013413582464965866,
+        "lon": 0.001,
+        "radiusM": 10,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      },
+      "visible": false,
+      "commands": [
+        {
+          "id": "talk",
+          "title": "Поговорить"
+        }
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "camp",
+      "title": "Стоянка Торговца",
+      "visible": true,
+      "place": {
+        "kind": "circle",
+        "lat": 0.001,
+        "lon": 0.001,
+        "radiusM": 7,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "lab",
+      "title": "Лаборатория",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.0013413582464965866,
+        "lon": 0.001,
+        "radiusM": 10,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      },
+      "commands": [
+        {
+          "id": "unlock",
+          "title": "Восстановить контур замка"
+        },
+        {
+          "id": "safe",
+          "title": "Открыть сейф"
+        }
+      ],
+      "states": {
+        "new": {
+          "label": "Заперто",
+          "text": "Учёный ждёт у двери лаборатории.",
+          "cmds": {
+            "unlock": {
+              "off": "Поговори с Учёным"
+            },
+            "safe": "hidden"
+          }
+        },
+        "active": {
+          "label": "Готов к настройке",
+          "text": "Терминал управляет дверью.",
+          "cmds": {
+            "unlock": "on",
+            "safe": "hidden"
+          }
+        },
+        "done": {
+          "label": "Дверь открыта",
+          "text": "В лаборатории есть сейф с полевым оборудованием.",
+          "cmds": {
+            "unlock": {
+              "off": "Дверь уже открыта"
+            },
+            "safe": "on"
+          }
+        }
+      }
+    },
+    {
+      "id": "relay",
+      "title": "Источник сигнала",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.0018084800574919152,
+        "lon": 0.001,
+        "radiusM": 7,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      },
+      "sense": "unknown-radio",
+      "commands": [
+        {
+          "id": "inspect",
+          "title": "Обследовать"
+        },
+        {
+          "id": "decode",
+          "title": "Расшифровать"
+        }
+      ],
+      "states": {
+        "new": {
+          "label": "Найден",
+          "text": "Блок с антенной передаёт короткие пакеты.",
+          "cmds": {
+            "inspect": {
+              "hand": "receiver",
+              "off": "Возьми приёмник в руку"
+            },
+            "decode": "hidden"
+          }
+        },
+        "active": {
+          "label": "Готов к дешифровке",
+          "text": "Для приёма полного пакета подключи дешифратор.",
+          "cmds": {
+            "inspect": "hidden",
+            "decode": {
+              "hand": "decoder",
+              "off": "Возьми дешифратор в руку"
+            }
+          }
+        },
+        "done": {
+          "label": "Пакет расшифрован",
+          "text": "Запись сохранена. Отнеси её Учёному.",
+          "cmds": {
+            "inspect": "hidden",
+            "decode": {
+              "off": "Пакет уже расшифрован"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "cache1",
+      "title": "Тайник 1",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.0013413582464965866,
+        "lon": 0.0007754222062522458,
+        "radiusM": 3,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "cache2",
+      "title": "Тайник 2",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.0015569529284944305,
+        "lon": 0.0007754222062522458,
+        "radiusM": 3,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "cache3",
+      "title": "Тайник 3",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.0016108515989938915,
+        "lon": 0.001,
+        "radiusM": 3,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "cache4",
+      "title": "Тайник 4",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.0015569529284944305,
+        "lon": 0.0012245777937477543,
+        "radiusM": 3,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    },
+    {
+      "id": "cache5",
+      "title": "Тайник 5",
+      "visible": false,
+      "place": {
+        "kind": "circle",
+        "lat": 0.0013413582464965866,
+        "lon": 0.0012245777937477543,
+        "radiusM": 3,
+        "playerRadiusM": 5,
+        "exitBufferPct": 15
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "receiver",
+      "title": "Приёмник",
+      "icon": "📟",
+      "wear": "hand",
+      "sensor": {
+        "tag": "unknown-radio",
+        "range": 150,
+        "label": "сигнал"
+      }
+    },
+    {
+      "id": "receiver-1",
+      "of": "receiver",
+      "start": {
+        "where": "nowhere"
+      }
+    },
+    {
+      "id": "decoder",
+      "title": "Дешифратор",
+      "icon": "🔧",
+      "wear": "hand"
+    },
+    {
+      "id": "decoder-1",
+      "of": "decoder",
+      "start": {
+        "where": "nowhere"
+      }
+    },
+    {
+      "id": "broken",
+      "title": "Неисправный приёмник",
+      "icon": "📟",
+      "commands": [
+        {
+          "id": "repair",
+          "title": "Починить и настроить"
+        }
+      ]
+    },
+    {
+      "id": "broken-1",
+      "of": "broken",
+      "start": {
+        "where": "nowhere"
+      }
+    },
+    {
+      "id": "battery",
+      "title": "Блок питания",
+      "icon": "🔧"
+    },
+    {
+      "id": "battery-1",
+      "of": "battery",
+      "start": {
+        "where": "nowhere"
+      }
+    },
+    {
+      "id": "filter",
+      "title": "Фильтр",
+      "icon": "🔧"
+    },
+    {
+      "id": "filter-1",
+      "of": "filter",
+      "start": {
+        "where": "nowhere"
+      }
+    },
+    {
+      "id": "board",
+      "title": "Плата",
+      "icon": "🔧"
+    },
+    {
+      "id": "board-1",
+      "of": "board",
+      "start": {
+        "where": "nowhere"
+      }
+    }
+  ],
+  "minigames": [
+    {
+      "id": "signal-net",
+      "kind": "net",
+      "title": "Расшифруй пакет",
+      "rules": "Соедини все линии с центром, чтобы прочитать пакет.",
+      "colours": {
+        "bg": "#101827",
+        "wire": "#64748B",
+        "lit": "#FFB454"
+      }
+    }
+  ],
+  "script": {
+    "mode": "code",
+    "code": "var caches = [\"cache1\", \"cache2\", \"cache3\", \"cache4\", \"cache5\"];\nvar parts = [\"battery-1\", \"filter-1\", \"board-1\"];\nvar names = {\"battery-1\": \"Блок питания\", \"filter-1\": \"Фильтр\", \"board-1\": \"Плата\"};\n\nfunction tell(id, title, body) {\n    popup(id, body, {title: title, diary: true});\n}\n\nfunction repairReady() {\n    var count = parts.filter(function (part) { return has(part); }).length;\n    return count === parts.length;\n}\n\nfunction updateRepair() {\n    if (!has(\"broken-1\")) return;\n    var count = parts.filter(function (part) { return has(part); }).length;\n    if (get(\"phase\") === \"parts\" && count < parts.length) {\n        setCommand(\"broken-1\", \"repair\", {enabled: false, reason: \"Собрано деталей \" + count + \"/3\"});\n    } else if (!inZone(\"lab\")) {\n        setCommand(\"broken-1\", \"repair\", {enabled: false, reason: \"Вернись в лабораторию\"});\n    } else {\n        setCommand(\"broken-1\", \"repair\", {enabled: true});\n    }\n}\n\nfunction showRelay() {\n    if (get(\"phase\") === \"search\" && inZone(\"relay\") && inHand(\"receiver\")) showZone(\"relay\");\n}\n\nfunction startCalibration() {\n    minigame(\"calibration\", \"signal-net\", get(\"assisted\") ? \"3x3\" : \"5x5\", {\n        title: get(\"assisted\") ? \"Подключи датчик\" : \"Настрой приёмник\",\n        rules: \"Соедини линии с центральным узлом.\",\n        colours: {bg: \"#14201B\", wire: \"#66766E\", lit: \"#68F5A0\"},\n        leave: \"warn\", seconds: 30, zone: \"lab\", text: \"Вернись в лабораторию!\"\n    });\n}\n\nonStart(function () {\n    set(\"phase\", \"intro\");\n    set(\"pay\", 100);\n    set(\"attempts\", 0);\n    moveTo(\"trader\", \"camp\");\n    moveTo(\"scientist\", \"lab\");\n    disableZone(\"relay\");\n    caches.forEach(function (zone) { disableZone(zone); });\n    var slots = caches.slice();\n    parts.forEach(function (part) {\n        var zone = slots.splice(Math.floor(random() * slots.length), 1)[0];\n        set(\"loot-\" + zone, part);\n    });\n    tell(\"intro\", \"Чужой сигнал\", \"Торговец ищет новичка для полевой работы. Найди его на стоянке.\");\n});\nonClose(\"intro\", function () { tabHint(\"map\"); });\n\nonCommand(\"trader\", \"talk\", function () {\n    var phase = get(\"phase\");\n    if (phase === \"intro\") {\n        set(\"phase\", \"briefing\");\n        show(\"scientist\");\n        showZone(\"lab\");\n        tell(\"job\", \"Торговец\", \"Учёные засекли странную передачу. Найди Учёного у лаборатории. За работу — 100 баллов.\");\n    } else if (phase === \"reward\") {\n        set(\"phase\", \"free\");\n        var pay = get(\"pay\");\n        points(pay);\n        tell(\"payment\", \"Торговец\", \"Договор выполнен. Твои \" + pay + \" баллов. Дальше свободная игра.\");\n    } else if (phase === \"free\") {\n        say(\"Торговец: Награду ты уже забрал.\");\n    } else {\n        say(\"Торговец: Вернись, когда Учёный примет запись.\");\n    }\n});\n\nonCommand(\"scientist\", \"talk\", function () {\n    var phase = get(\"phase\");\n    if (phase === \"briefing\") {\n        set(\"phase\", \"unlock\");\n        setZoneState(\"lab\", \"active\");\n        tell(\"brief\", \"Учёный\", \"В сейфе лаборатории есть приёмник. Дверь заклинило. Начни с короткой схемы замка.\");\n    } else if (phase === \"inspection\") {\n        set(\"phase\", \"decode\");\n        take(\"receiver-1\");\n        give(\"decoder-1\");\n        setZoneState(\"relay\", \"active\");\n        tell(\"decoder\", \"Учёный\", \"Преамбула знакомая, но нужен полный пакет. Приёмник оставь мне, возьми дешифратор и вернись к антенне.\");\n    } else if (phase === \"report\") {\n        set(\"phase\", \"reward\");\n        tell(\"accepted\", \"Учёный\", \"Запись принята. Выясним, что за объект пропал со связи. Награду забери у Торговца.\");\n    } else {\n        say(\"Учёный: Следующий шаг записан в дневнике.\");\n    }\n});\n\nonClose(\"job\", function () { tabHint(\"map\"); });\nonClose(\"safe\", function () { tabHint(\"map\"); });\nonClose(\"decoder\", function () { tabHint(\"map\"); });\n\nonCommand(\"lab\", \"unlock\", function () {\n    if (get(\"phase\") !== \"unlock\" || minigameOpen()) return;\n    minigame(\"door\", \"signal-net\", \"3x3\", {\n        title: \"Восстанови контур замка\", rules: \"Поверни плитки, чтобы соединить замок с центральным узлом.\",\n        colours: {bg: \"#20242D\", wire: \"#8591A4\", lit: \"#80DFEE\"},\n        leave: \"warn\", seconds: 30, zone: \"lab\", text: \"Вернись к замку!\"\n    });\n});\nonMinigameEnd(\"door\", function (result) {\n    if (get(\"phase\") !== \"unlock\" || result !== \"solved\") return;\n    set(\"phase\", \"safe\");\n    setZoneState(\"lab\", \"done\");\n    tell(\"door-open\", \"Дверь открыта\", \"Теперь можно открыть сейф в карточке лаборатории.\");\n});\n\nonCommand(\"lab\", \"safe\", function () {\n    if (get(\"phase\") !== \"safe\") return;\n    set(\"phase\", \"parts\");\n    setCommand(\"lab\", \"safe\", {enabled: false, reason: \"Сейф уже открыт\"});\n    give(\"broken-1\");\n    updateRepair();\n    caches.forEach(function (zone) { enableZone(zone); showZone(zone); });\n    tell(\"safe\", \"Неисправный приёмник\",\n        \"Учёный отметил пять тайников. Нужны блок питания, фильтр и плата. Две наводки могут быть пустыми.\");\n});\n\ncaches.forEach(function (zone) {\n    onEnter(zone, function () {\n        if (get(\"phase\") !== \"parts\" || get(\"searched-\" + zone)) return;\n        ask(\"search-\" + zone, \"Обыскать тайник?\", [\"Обыскать\", \"Позже\"], [\"yes\", \"later\"], {near: zone});\n    });\n    onAnswer(\"search-\" + zone, function (answer) {\n        if (answer !== \"yes\" || get(\"phase\") !== \"parts\" || get(\"searched-\" + zone) || !inZone(zone)) return;\n        set(\"searched-\" + zone, true);\n        hideZone(zone);\n        disableZone(zone);\n        var item = get(\"loot-\" + zone);\n        if (!item) {\n            tell(\"empty\", \"Пустой тайник\", \"На дне только пыль. Эта наводка устарела.\");\n            return;\n        }\n        give(item);\n        updateRepair();\n        var count = parts.filter(function (part) { return has(part); }).length;\n        tell(\"found\", \"Тайник обыскан\", \"Найдено: \" + names[item] + \". Собрано \" + count + \"/3.\" +\n            (repairReady() ? \"\\n\\n💭 Пришла мысль\\nВернусь в лабораторию и открою приёмник в рюкзаке.\" : \"\"));\n    });\n});\n\nonEnter(\"lab\", function () { updateRepair(); });\nonExit(\"lab\", function () { updateRepair(); });\nonCommand(\"broken-1\", \"repair\", function () {\n    var phase = get(\"phase\");\n    if (!inZone(\"lab\") || minigameOpen()) return;\n    if (phase === \"parts\" && repairReady()) {\n        parts.forEach(function (item) { take(item); });\n        caches.forEach(function (zone) { hideZone(zone); disableZone(zone); });\n        set(\"phase\", \"calibrate\");\n    } else if (phase !== \"calibrate\") {\n        return;\n    }\n    startCalibration();\n});\n\nonMinigameEnd(\"calibration\", function (result) {\n    if (get(\"phase\") !== \"calibrate\") return;\n    if (result === \"solved\") {\n        set(\"phase\", \"search\");\n        take(\"broken-1\");\n        give(\"receiver-1\");\n        enableZone(\"relay\");\n        tell(\"ready\", \"Учёный\", \"Приёмник настроен. Источник севернее лаборатории.\\n\\n💭 Пришла мысль\\nВозьму приёмник в руку и пойду по сигналу.\");\n    } else if (result === \"gaveup\" && !get(\"assisted\")) {\n        var attempts = (get(\"attempts\") || 0) + 1;\n        set(\"attempts\", attempts);\n        if (attempts === 1) {\n            tell(\"tip\", \"Совет Учёного\", \"Начни с углов: провод там не должен упираться в край поля.\");\n        } else if (attempts === 2) {\n            ask(\"help\", \"Я соберу основную цепь, а тебе останется подключить датчик. За совместную работу Торговец заплатит 80 вместо 100. Подключаюсь?\",\n                [\"Сам — 100\", \"С помощью — 80\"], [\"alone\", \"assist\"], {near: \"lab\"});\n        }\n    }\n});\n\nonAnswer(\"help\", function (answer) {\n    if (answer !== \"assist\" || get(\"phase\") !== \"calibrate\" || !inZone(\"lab\") || minigameOpen()) return;\n    set(\"assisted\", true);\n    set(\"pay\", 80);\n    startCalibration();\n});\n\nonEnter(\"relay\", function () { showRelay(); });\nonHand(function () { showRelay(); });\nonCommand(\"relay\", \"inspect\", function () {\n    if (get(\"phase\") !== \"search\" || !inHand(\"receiver\")) return;\n    set(\"phase\", \"inspection\");\n    setCommand(\"relay\", \"inspect\", {enabled: false, reason: \"Обследование записано\"});\n    tell(\"inspection\", \"Источник обследован\", \"Герметичный блок с антенной повторяет один пакет. Номер стёрт. Отнеси образец Учёному.\");\n});\nonCommand(\"relay\", \"decode\", function () {\n    if (get(\"phase\") !== \"decode\" || !inHand(\"decoder\") || minigameOpen()) return;\n    minigame(\"decode\", \"signal-net\", \"5x5\", {\n        leave: \"warn\", seconds: 30, zone: \"relay\", text: \"Вернись к источнику!\"\n    });\n});\nonMinigameEnd(\"decode\", function (result) {\n    if (get(\"phase\") !== \"decode\" || result !== \"solved\") return;\n    set(\"phase\", \"report\");\n    setZoneState(\"relay\", \"done\");\n    tell(\"decoded\", \"Запись прочитана\",\n        \"«Объект не отвечает. Повторяю последний пакет до подтверждения».\\n\\n💡 Озарение\\nЭто ретранслятор. Он повторяет запись пропавшего объекта. Отнесу пакет Учёному.\");\n});\n"
+  }
+}
