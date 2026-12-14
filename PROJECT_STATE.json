@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-14",
-  "status": "laboratory-restart-field-test-3-terminal-retry-pending",
+  "status": "stalker-novice-0.1.0-lab-pass-field-to-safe",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "D-014",
-  "nextStep": "В Лаборатории проверить повторный вход у терминала после «Позже», явную привязку повторного вопроса к зоне и предупреждение на 30 секунд. Перед полем сверить номер сценария на телефоне с редактором.",
+  "nextStep": "Продолжить полевой прогон 0.1.0 с этапа запчастей либо отдельно собрать ревизию с детектором v0.97.0 и проверить её в Лаборатории.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -281,12 +281,13 @@
     "source": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
   },
   "scenarioHandoff": {
-    "status": "laboratory-restart-field-test-3-terminal-retry-pending",
-    "activeScenario": "Уличный квест лаборатория",
-    "observedBuild": "v0.91.0 b0147",
+    "status": "stalker-novice-0.1.0-lab-pass-field-to-safe",
+    "activeScenario": "Сталкер новичок",
+    "observedBuild": "v0.95.0 b0156",
     "checkpoint": "HANDOFF_CURRENT.md",
     "randomPerRunProposal": "https://github.com/yashynvalerii-dev/dev-hub/blob/e2ca830561adbb6ee22c7f5625ead73323a0af8a/messages/20261212-1018-quest-game-scenarios-to-quest-game-random-per-run.md",
-    "nextStep": "В Лаборатории проверить повторный вход у терминала после «Позже», явную привязку повторного вопроса к зоне и предупреждение на 30 секунд. Перед полем сверить номер сценария на телефоне с редактором.",
-    "developerReportedBuild": "v0.91.0"
+    "nextStep": "Продолжить полевой прогон 0.1.0 с этапа запчастей либо отдельно собрать ревизию с детектором v0.97.0 и проверить её в Лаборатории.",
+    "developerReportedBuild": "v0.97.0",
+    "scenarioVersion": "0.1.0"
   }
 }
