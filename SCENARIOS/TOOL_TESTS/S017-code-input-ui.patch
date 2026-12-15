@@ -1,0 +1,44 @@
+diff --git a/public/style.css b/public/style.css
+--- a/public/style.css
++++ b/public/style.css
+@@ -481,1 +481,5 @@
+-.ph-row input { flex: 1; min-width: 0; min-height: 40px; padding: 0 10px; border-radius: 8px; border: 1px solid #cfd6cf; font: inherit; }
++.ph-row input { flex: 1; min-width: 0; min-height: 40px; padding: 0 10px; border-radius: 8px; border: 1px solid #cfd6cf; font: inherit; }
++.ph-check .ph-input-label { display: block; font-weight: 600; color: #14231c; }
++.ph-check .ph-row input.ph-check-entry { background: #fff; color: #14231c; border: 1px solid #74877a; caret-color: #14231c; font-size: 16px; }
++.ph-check .ph-row input.ph-check-entry::placeholder { color: #536459; opacity: 1; }
++.ph-check .ph-row input.ph-check-entry:focus { border-color: #256d43; outline: 2px solid #256d43; outline-offset: 1px; }
+diff --git a/public/player/screen.js b/public/player/screen.js
+--- a/public/player/screen.js
++++ b/public/player/screen.js
+@@ -394,8 +394,12 @@
+-    const key = `${it.id}:${c.kind}`;
+-    const input = h('input', {type: 'text', 'data-key': key, value: kept[key] ?? '', autocomplete: 'off',
+-      placeholder: t(`play.check.${c.kind}`), 'aria-label': t(`play.check.${c.kind}`)});
+-    const send = () => { if (input.value.trim()) act({type: 'submit', node: it.id, kind: c.kind, value: input.value}); input.value = ''; };
+-    input.addEventListener('keydown', e => { if (e.key === 'Enter') send(); });
+-    parts.push(h('div', {class: `ph-check${done ? ' is-done' : ''}`},
+-      done ? t('play.check.done') : [h('div', {class: 'ph-row'}, input, h('button', {type: 'button', class: 'button', onclick: send}, t('play.send'))),
+-        c.state === 'wrong' ? h('small', {class: 'ph-wrong'}, t('play.wrong', it.attempts)) : null]));
++    const key = `${it.id}:${c.kind}`;
++    const labelled = c.kind === 'code' || c.kind === 'answer';
++    const inputId = `ph-entry-${it.id}-${c.kind}`;
++    const labelText = t(labelled ? `play.entry.label.${c.kind}` : `play.check.${c.kind}`);
++    const input = h('input', {type: 'text', id: inputId, class: labelled ? 'ph-check-entry' : '', 'data-key': key, value: kept[key] ?? '', autocomplete: 'off',
++      placeholder: t(labelled ? `play.entry.placeholder.${c.kind}` : `play.check.${c.kind}`), 'aria-label': labelText});
++    const send = () => { if (input.value.trim()) act({type: 'submit', node: it.id, kind: c.kind, value: input.value}); input.value = ''; };
++    input.addEventListener('keydown', e => { if (e.key === 'Enter') send(); });
++    parts.push(h('div', {class: `ph-check${done ? ' is-done' : ''}`},
++      done ? t('play.check.done') : [labelled ? h('label', {class: 'ph-input-label', for: inputId}, labelText) : null,
++        h('div', {class: 'ph-row'}, input, h('button', {type: 'button', class: 'button', onclick: send}, t('play.send'))),
++        c.state === 'wrong' ? h('small', {class: 'ph-wrong'}, t('play.wrong', it.attempts)) : null]));
+diff --git a/public/locales/ru.js b/public/locales/ru.js
+--- a/public/locales/ru.js
++++ b/public/locales/ru.js
+@@ -1859,1 +1859,5 @@
+-  'play.check.answer': 'Ваш ответ',
++  'play.check.answer': 'Ваш ответ',
++  'play.entry.label.code': 'Введите цифровой код',
++  'play.entry.placeholder.code': 'Введите код',
++  'play.entry.label.answer': 'Введите пароль или ответ',
++  'play.entry.placeholder.answer': 'Введите ответ',
