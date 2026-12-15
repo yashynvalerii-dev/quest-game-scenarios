@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-15",
-  "status": "D087-yard-test-prepared-local-mock-pass-awaiting-real-lab",
+  "status": "D087-yard-test-engine-build-pass-manual-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "S-015",
-  "nextStep": "Импорт d087-yard-test-v0.1.1.json в черновик владельца; сборка, ручная Лаборатория, затем безопасное поле. Forst-Zinna 0.4.3 неизменен.",
+  "nextStep": "D-087 v0.1.1: выполнить ручной прогон семи шагов, проверить F5, фон, повторную покупку; сохранить телеметрию; основной Forst-Zinna 0.4.3 неизменен.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -374,7 +374,7 @@
   "stage2Gate": {
     "decision": "D-087",
     "artifact": "d087-yard-test-v0.1.1.json",
-    "status": "owner geometry adapted; 30 mock sequences passed; engine lab and field pending",
+    "status": "engine build 0 errors, 3 warnings; robot capped at 601 states; manual and field pending",
     "durationSeconds": 60,
     "zoneIds": [
       "zone1",
@@ -386,6 +386,19 @@
     "order": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261215-1334-quest-game-to-quest-game-scenarios-stage2-yard-test.md",
     "freeze": "2026-12-18",
     "fallback": "stage 2 without breakage and purchase",
-    "draftId": "q-kmw2tnzdqr"
+    "draftId": "q-kmw2tnzdqr",
+    "build": {
+      "at": "2026-12-15T13:42:10.124Z",
+      "engine": "v0.99.8 b0171",
+      "errors": 0,
+      "warnings": 3,
+      "robotStates": 601,
+      "formalFinals": "0/0",
+      "warningDetails": [
+        "robot state limit",
+        "passed written only in JS; HUD reads it",
+        "replacement written only; diagnostic ID"
+      ]
+    }
   }
 }
