@@ -363,5 +363,13 @@
     },
     "ownerUpdate": "2026-12-15: Эхо периметра: четыре урока first presentation, single continuous tutorial; NPC2 later",
     "activeTutorial": "forst-zinna-tutorial 0.4.3"
+  },
+  "testerWorkflow": {
+    "policy": "owner requested 2026-12-15",
+    "registryRepo": "quest-game-scenarios-private",
+    "registryPath": "TESTERS/README.md",
+    "templatePath": "TESTERS/TEMPLATE.md",
+    "privacy": "Individual profiles only in private vault; no exact coordinates, GPS tracks, contacts or access links in any Git or dev-hub",
+    "requirement": "One durable profile per volunteer; validate scenario and lab before distributing"
   }
 }
