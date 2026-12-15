@@ -114,6 +114,14 @@
       "status": "owner approved",
       "source": "DECISIONS.md",
       "rule": "No dead buttons; visible feedback, disabled reason, stage-specific repeat NPC response; no duplicate rewards or spoilers."
+    },
+    "goalNavigation": {
+      "decision": "S-016",
+      "mandatory": true,
+      "status": "owner approved",
+      "source": "DECISIONS.md",
+      "rule": "Use native D-063 map-point goal navigation by default for all current known spatial goals; approximate search navigates only to disclosed search area; no hidden targets, false pointers or forced tab switching.",
+      "qa": "TESTS/README.md#s-016--проверка-целеуказателя"
     }
   },
   "communication": {
