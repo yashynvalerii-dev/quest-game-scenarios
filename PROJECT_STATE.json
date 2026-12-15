@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-15",
-  "status": "forst-zinna-tutorial-0.4.0-demo-draft-mock-pass",
+  "status": "forst-zinna-tutorial-0.4.0-two-lab-branches-pass",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "S-015",
-  "nextStep": "Импорт 0.4.0, сборка и ручной прогон в Лаборатории с подсказкой и без; проверить S-015, круг и отчёт. Затем NPC2 по поручению владельца.",
+  "nextStep": "По поручению владельца перейти к NPC2; отдельно проверить оставшиеся S-015, F5 и безопасную полевую приёмку NPC1.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -301,16 +301,18 @@
   "activeScenario": {
     "id": "forst-zinna-tutorial",
     "version": "0.4.0",
-    "engine": "target v0.99.8 or newer",
-    "status": "import generated from owner 0.3.2 geometry, mock only; laboratory pending",
+    "engine": "v0.99.8 b0171 observed",
+    "status": "two manual laboratory branches passed; field pending",
     "source": "SCENARIOS/FORST_ZINNA/prepare-forst-zinna-v0.4.0.mjs",
     "pending": [
-      "Editor build and robot",
-      "Manual lab pass with and without hint",
-      "S-015 and F5/Resume",
+      "Disabled pickup without receiver",
+      "Cancellation and repeat reward attempts",
+      "F5/Resume in 0.4.0",
+      "Visual hint circle and actual audio",
       "Safe accessible field routes and field QA",
-      "NPC2 deferred"
-    ]
+      "NPC2 deferred until owner instruction"
+    ],
+    "lab": "2026-12-15 reports 11-22 and 11-26; phase free, 100 points each; hint false/true; build 0 errors 0 warnings, robot 30 states"
   },
   "currentPriority": {
     "decision": "D-086",
