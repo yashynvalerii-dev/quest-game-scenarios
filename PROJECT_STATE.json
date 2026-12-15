@@ -482,5 +482,14 @@
       "no engine changes"
     ],
     "priority": "parallel separate test; D-087 and Forst-Zinna baseline unchanged"
+  },
+  "contextLinksYardTest": {
+    "version": "0.1.0",
+    "artifact": "yard-context-links-v0.1.0.json",
+    "sha256": "f7eb2608589f9282afacb7e3f8361716cc38c27c59bcbe6eaef694fc59b02caf",
+    "status": "import prepared; JS syntax and two mocked routes passed; engine build and manual laboratory pending",
+    "engineBaseline": "v0.99.11 b0174",
+    "scope": "S-018 native UI transitions; 4 existing private zones, 1 NPC, 5 activities, 8 tasks; hidden radio beacon; no general CLS or engine changes",
+    "privacy": "Exact geometry and contact only in local import; not committed"
   }
 }
