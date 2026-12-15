@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-12-14",
-  "status": "stalker-novice-0.1.0-lab-pass-field-to-safe",
+  "updated": "2026-12-15",
+  "status": "forst-zinna-tutorial-0.3.2-lab-pass-technical-pause",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "D-014",
-  "nextStep": "Продолжить полевой прогон 0.1.0 с этапа запчастей либо отдельно собрать ревизию с детектором v0.97.0 и проверить её в Лаборатории.",
+  "nextStep": "После команды владельца проверить карточку «Сейчас» на v0.99.4 b0167 и продолжить «Эхо периметра» по HANDOFF_CURRENT.md. Ворота 1 — отдельная полевая приёмка qa-hand-sensor.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -289,5 +289,16 @@
     "nextStep": "Продолжить полевой прогон 0.1.0 с этапа запчастей либо отдельно собрать ревизию с детектором v0.97.0 и проверить её в Лаборатории.",
     "developerReportedBuild": "v0.97.0",
     "scenarioVersion": "0.1.0"
+  },
+  "activeScenario": {
+    "id": "forst-zinna-tutorial",
+    "version": "0.3.2",
+    "engine": "v0.99.4 b0167",
+    "lab": "four lessons completed; free play; NPC2 unlocked; runtime names confirmed in zone entry log",
+    "pending": [
+      "Manual check of the Now card",
+      "Review raw zone names in report summaries and command diary entries",
+      "Separate Gate 1 field run evidence"
+    ]
   }
 }
