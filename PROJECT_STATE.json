@@ -135,6 +135,16 @@
       "mandatory": true,
       "status": "owner reaffirmed 2026-12-15",
       "rule": "Never modify Quest Game core, branches or deployment as scenario department. Send requests and proposed patches to lead developer through dev-hub."
+    },
+    "contextualLinks": {
+      "decision": "S-018",
+      "mandatory": true,
+      "status": "owner approved; native contextual transitions now; progressive CLS adoption after each verified release",
+      "rule": "По умолчанию максимально использовать уместные штатные контекстные переходы между заданиями, картой, объектами, диалогами, приборами и справкой. Если прямой переход недоступен — осмысленная подсказка вкладки tabHint и понятный текст. Не переключать вкладки принудительно, не раскрывать неизвестное игроку, не дублировать UI и не имитировать несуществующие ссылки. По мере выпуска CLS D-068 постепенно расширять применение после сверки документации и проверки в Лаборатории.",
+      "engineDecision": "D-068",
+      "baseline": "v0.99.11 b0174",
+      "source": "DECISIONS.md",
+      "qa": "TESTS/README.md#s-018--проверка-контекстных-переходов"
     }
   },
   "communication": {
