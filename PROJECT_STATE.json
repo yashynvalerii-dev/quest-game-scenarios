@@ -428,5 +428,27 @@
         "other random broken classes on real engine"
       ]
     }
+  },
+  "yardLocksTest": {
+    "id": "q-lockyard01",
+    "version": "0.1.0",
+    "artifact": "yard-five-locks-v0.1.0.json",
+    "status": "import created; 3 local mocked runs passed; real build, lab, field pending",
+    "zoneCount": 4,
+    "lockCount": 5,
+    "sha256": "1b398baf869071ebe164e9a4ceb001010704d5d7322f221cbccf13b84c9a92c8",
+    "mechanics": [
+      "native code + GPS",
+      "native answer + GPS",
+      "three cache notes + native code + GPS",
+      "ask choice",
+      "Net 3x3"
+    ],
+    "limitations": [
+      "fixed codes across runs",
+      "native code field not geographically gated; GPS confirmation is a separate required check",
+      "no new engine code"
+    ],
+    "priority": "parallel separate test; D-087 and Forst-Zinna baseline unchanged"
   }
 }
