@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-15",
-  "status": "D087-yard-test-engine-build-pass-manual-pending",
+  "status": "D087-yard-test-manual-lab-pass-field-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "S-015",
-  "nextStep": "D-087 v0.1.1: выполнить ручной прогон семи шагов, проверить F5, фон, повторную покупку; сохранить телеметрию; основной Forst-Zinna 0.4.3 неизменен.",
+  "nextStep": "D-087 v0.1.1: полевой тест с фоном и двойной покупкой; сообщить главному разработчику о 7/7 в Лаборатории и оставшихся проверках. Полный v0.5.0 после полевого решения владельца.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -374,7 +374,7 @@
   "stage2Gate": {
     "decision": "D-087",
     "artifact": "d087-yard-test-v0.1.1.json",
-    "status": "engine build 0 errors, 3 warnings; robot capped at 601 states; manual and field pending",
+    "status": "manual engine laboratory 7/7 PASS including F5; actual field, background, double click and disabled-button visual pending",
     "durationSeconds": 60,
     "zoneIds": [
       "zone1",
@@ -398,6 +398,34 @@
         "robot state limit",
         "passed written only in JS; HUD reads it",
         "replacement written only; diagnostic ID"
+      ]
+    },
+    "lab": {
+      "at": "2026-12-15T13:50:07.324Z",
+      "engine": "v0.99.8 b0171",
+      "run": "r-eit4392x",
+      "passed": 7,
+      "coins": 0,
+      "readyCount": 1,
+      "exitCount": 1,
+      "targetCount": 1,
+      "elapsedMs": 60356.300048828125,
+      "simulatedWalkM": 240,
+      "transfers": 2,
+      "f5": "restored during research; timer continued",
+      "signal": [
+        79,
+        87,
+        100,
+        0
+      ],
+      "phase": "free",
+      "pending": [
+        "actual outdoor GPS and audible signal",
+        "background resume across timer deadline",
+        "rapid double purchase click",
+        "disabled take reason visible (not-near rejection alone insufficient)",
+        "other random broken classes on real engine"
       ]
     }
   }
