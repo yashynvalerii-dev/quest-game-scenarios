@@ -36,8 +36,8 @@
     "QER-035: audit geography-only map and catalog, immutable IDs, programmatic authoring of other entities via blocks/JS; await lead developer assessment.",
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
-  "lastDecision": "D-014",
-  "nextStep": "Согласовать правило обратной связи для всех кнопок; по D-086 подготовить 3–4 самостоятельных учебных квеста, затем проверить «Чужой сигнал: первое поручение» 0.1.2. Отдельная пауза «Эха периметра» 0.3.2 сохраняется.",
+  "lastDecision": "S-015",
+  "nextStep": "Подготовить 3–4 самостоятельных учебных квеста по D-086; применять S-015, ручной лабораторный прогон и отчёт главному разработчику по каждому. Затем проверить «Чужой сигнал» 0.1.2.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -107,6 +107,13 @@
       "version": "1.4",
       "scope": "Every story, scenario, quest, mechanic and substantive design change; evaluate against industry practice before implementation, classify D-007, document deviations, oppose workarounds",
       "status": "Owner approved single-pass interaction, identical match of result and phase-based dossier record"
+    },
+    "buttonFeedback": {
+      "decision": "S-015",
+      "mandatory": true,
+      "status": "owner approved",
+      "source": "DECISIONS.md",
+      "rule": "No dead buttons; visible feedback, disabled reason, stage-specific repeat NPC response; no duplicate rewards or spoilers."
     }
   },
   "communication": {
@@ -270,12 +277,13 @@
       "D-045",
       "D-046",
       "D-047",
-      "D-048"
+      "D-048",
+      "D-086"
     ],
     "stage": "A",
     "gates": [
       "field test passed",
-      "first quest played with friends and lawyer response"
+      "quest played with friends (D-086; supersedes earlier Gate 2 wording)"
     ],
     "scenarioDecisionPrefix": "S-",
     "source": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js"
@@ -316,9 +324,22 @@
       "verification": "0.1.2 commit inspected; browser/field retest pending"
     },
     "buttonFeedbackRule": {
-      "status": "proposed, awaiting owner approval",
-      "scope": "all visible actionable controls; meaningful response, disabled reason or appropriate hiding; no mandatory popup for routine actions"
+      "status": "owner-approved 2026-12-15; mandatory",
+      "decision": "S-015",
+      "scope": "all visible actionable controls; meaningful visible response, disabled reason or appropriate hiding; no mandatory popup for routine actions",
+      "template": "SCENARIOS/README.md#s-015--никаких-мёртвых-кнопок",
+      "qa": "TESTS/README.md#s-015--проверка-обратной-связи-кнопок"
     },
-    "priorScenarioPause": "forst-zinna-tutorial 0.3.2 retained; separate QA pending"
+    "priorScenarioPause": "forst-zinna-tutorial 0.3.2 retained; separate QA pending",
+    "planVerification": {
+      "source": "https://github.com/yashynvalerii-dev/quest-game/blob/main/public/locales/ru-plan.js",
+      "guide": "https://github.com/yashynvalerii-dev/quest-game/blob/main/docs/STUDIO_GUIDE.md",
+      "fieldChecklist": "https://github.com/yashynvalerii-dev/quest-game/blob/main/docs/field/PRE_FIELD_CHECKLIST.md",
+      "stageB0": "after 19.12, by quest need",
+      "gate2": "quest played with friends",
+      "pocketPlay": "approach and open game; no required event while backgrounded",
+      "fieldCheck": "battery with screen on; device not in hand -> disabled command with reason",
+      "reports": "manual laboratory report for each quest; report defects to lead developer"
+    }
   }
 }
