@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "S-015",
-  "nextStep": "D-087: владелец расставляет четыре зоны, импорт/Лаборатория/полевые проверки стенда; основной Forst-Zinna 0.4.3 неизменен; v0.5.0 только после результатов.",
+  "nextStep": "Импорт d087-yard-test-v0.1.1.json в черновик владельца; сборка, ручная Лаборатория, затем безопасное поле. Forst-Zinna 0.4.3 неизменен.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -373,18 +373,19 @@
   },
   "stage2Gate": {
     "decision": "D-087",
-    "artifact": "d087-yard-test-v0.1.0.json",
-    "status": "prepared; 30 mock sequences passed; engine lab and field pending",
+    "artifact": "d087-yard-test-v0.1.1.json",
+    "status": "owner geometry adapted; 30 mock sequences passed; engine lab and field pending",
     "durationSeconds": 60,
     "zoneIds": [
-      "yard-cache",
-      "yard-bench",
-      "yard-anomaly",
-      "yard-target"
+      "zone1",
+      "zone2",
+      "zone3",
+      "zone4"
     ],
     "review": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261215-1329-quest-game-to-quest-game-scenarios-forst-zinna-stage2-review.md",
     "order": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261215-1334-quest-game-to-quest-game-scenarios-stage2-yard-test.md",
     "freeze": "2026-12-18",
-    "fallback": "stage 2 without breakage and purchase"
+    "fallback": "stage 2 without breakage and purchase",
+    "draftId": "q-kmw2tnzdqr"
   }
 }
