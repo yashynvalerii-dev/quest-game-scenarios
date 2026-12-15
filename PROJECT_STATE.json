@@ -431,12 +431,12 @@
   },
   "yardLocksTest": {
     "id": "q-lockyard01",
-    "version": "0.1.0",
-    "artifact": "yard-five-locks-v0.1.0.json",
-    "status": "import created; 3 local mocked runs passed; real build, lab, field pending",
+    "version": "0.1.1",
+    "artifact": "yard-five-locks-v0.1.1.json",
+    "status": "two-step consent implemented; 3 local mocked runs passed; real build and laboratory pending",
     "zoneCount": 4,
     "lockCount": 5,
-    "sha256": "1b398baf869071ebe164e9a4ceb001010704d5d7322f221cbccf13b84c9a92c8",
+    "sha256": "bd058b11267bc2d24abe47f2e7810c28c743e2e0f9b2f6ddbb97b8d0c786ac51",
     "mechanics": [
       "native code + GPS",
       "native answer + GPS",
@@ -445,9 +445,10 @@
       "Net 3x3"
     ],
     "limitations": [
-      "fixed codes across runs",
-      "native code field not geographically gated; GPS confirmation is a separate required check",
-      "no new engine code"
+      "native code/answer card, no standalone modal",
+      "three temporary repeatable activities; cancellation recorded as failed auxiliary activity",
+      "fixed codes",
+      "no engine changes"
     ],
     "priority": "parallel separate test; D-087 and Forst-Zinna baseline unchanged"
   }
