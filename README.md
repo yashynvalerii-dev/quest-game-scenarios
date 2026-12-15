@@ -1,5 +1,5 @@
-# Quest Game — актуальная точка 09.12.2026
-Начало работы и передача дел: [NEW_CHAT_START.md](NEW_CHAT_START.md) → [HANDOFF_CURRENT.md](HANDOFF_CURRENT.md) → [PROJECT_STATE.json](PROJECT_STATE.json). Текущий учебный сценарий: [TRADER_CURRENT](SCENARIOS/TRADER_CURRENT.md), [QA 09.12](TESTS/QA_JS_2026-12-09.md), [реестр требований](ENGINE_REQUIREMENTS.md), [решения](DECISIONS.md), [отраслевой регламент](GAME_INDUSTRY_GUIDELINES.md). Исторические записи ниже не заменяют актуальную точку. Основной движок read-only. 
+# Quest Game — актуальная точка 15.12.2026
+Начало работы: [NEW_CHAT_START.md](NEW_CHAT_START.md) → [HANDOFF_CURRENT.md](HANDOFF_CURRENT.md) → [PROJECT_STATE.json](PROJECT_STATE.json). Активный сценарий — [«Эхо периметра» 0.3.2](SCENARIOS/FORST_ZINNA/README.md). Техническая пауза до команды владельца. Основной движок ведёт главный разработчик.
 
 ---
 
