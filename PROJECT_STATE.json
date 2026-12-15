@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-15",
-  "status": "forst-zinna-tutorial-0.3.2-lab-pass-technical-pause",
+  "status": "demo-1912-preparation-d086",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "D-014",
-  "nextStep": "После команды владельца проверить карточку «Сейчас» на v0.99.4 b0167 и продолжить «Эхо периметра» по HANDOFF_CURRENT.md. Ворота 1 — отдельная полевая приёмка qa-hand-sensor.",
+  "nextStep": "Согласовать правило обратной связи для всех кнопок; по D-086 подготовить 3–4 самостоятельных учебных квеста, затем проверить «Чужой сигнал: первое поручение» 0.1.2. Отдельная пауза «Эха периметра» 0.3.2 сохраняется.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -300,5 +300,25 @@
       "Review raw zone names in report summaries and command diary entries",
       "Separate Gate 1 field run evidence"
     ]
+  },
+  "currentPriority": {
+    "decision": "D-086",
+    "source": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261215-1046-quest-game-to-quest-game-scenarios-show-1912-tutorials.md",
+    "developerReportedEngine": "v0.99.8",
+    "demoDate": "2026-12-19",
+    "tutorials": "15–16.12: NPC, тайник, прибор в руке и поиск сигнала, мини-игра",
+    "multiStep": "16–17.12: Чужой сигнал: первое поручение 0.1.2",
+    "freeze": "2026-12-18",
+    "foreignSignal": {
+      "version": "0.1.2",
+      "commit": "7824dd68107e3592eddf13e342ac478b9a0046bb",
+      "fieldEvidence": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261215-1003-quest-game-to-quest-game-scenarios-first-quest-field-1512.md",
+      "verification": "0.1.2 commit inspected; browser/field retest pending"
+    },
+    "buttonFeedbackRule": {
+      "status": "proposed, awaiting owner approval",
+      "scope": "all visible actionable controls; meaningful response, disabled reason or appropriate hiding; no mandatory popup for routine actions"
+    },
+    "priorScenarioPause": "forst-zinna-tutorial 0.3.2 retained; separate QA pending"
   }
 }
