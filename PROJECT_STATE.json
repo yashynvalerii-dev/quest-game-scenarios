@@ -491,5 +491,14 @@
     "engineBaseline": "v0.99.11 b0174",
     "scope": "S-018 native UI transitions; 4 existing private zones, 1 NPC, 5 activities, 8 tasks; hidden radio beacon; no general CLS or engine changes",
     "privacy": "Exact geometry and contact only in local import; not committed"
+  },
+  "crossroadsYardTest": {
+    "version": "0.1.0",
+    "artifact": "yard-crossroads-v0.1.0.json",
+    "sha256": "186be1b7218df05a9ef258c8341f3fdc2f10ef3b5054e2b7032759ef07e5c580",
+    "status": "import prepared; Node syntax check and two mocked routes 13/13 passed; real build, UX and manual lab pending",
+    "engineBaseline": "v0.99.11 b0174",
+    "scope": "S-015/S-016/S-017/S-018 integrated UX stress test; 4 existing private zones; 3 NPCs; 6 activities; 13 tasks; archive notes, native code, 20s diagnosis timer, Net repair, supply, hidden receiver source, dossier synthesis and report; no full CLS and no engine changes",
+    "privacy": "Exact geometry and contact only in local import; not committed"
   }
 }
