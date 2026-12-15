@@ -503,12 +503,17 @@
   },
   "threeVoicesStressTest": {
     "decision": "D-090",
-    "status": "brief received and read by scenario department; queued after 2026-12-19 demo tasks; not started; no import produced",
+    "status": "owner explicitly prioritized now; local import prepared and five mocked routes passed; real build, Ink compilation, robot and blind lab pending",
     "brief": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261215-2104-quest-game-to-quest-game-scenarios-stress-test-three-voices.md",
     "artifact": "three-voices-v0.1.0.json",
-    "scope": "Laboratory only; about 20 zones; v0.99.11 existing mechanisms; 12 confusion traps; no engine modifications or unsupported workarounds",
+    "scope": "Laboratory only; Forst-Zinna existing area; 20 zones, 3 NPCs, 7 activities including helper and optional bonus, 19 task nodes (17 main + code + bonus), 12 confusion traps; no full CLS and no engine changes",
     "acceptance": "Zero build errors, explain warnings, robot reaches finale, 3–5 restarts with differing layouts, S-015; report coverage, traps, boundaries; separate blind owner lab test x1",
-    "priority": "After demo tasks unless owner explicitly reprioritizes",
-    "blindTest": "Do not expose plot, trap solutions or developer brief to owner; give import and spoiler-free play instructions; separate author report."
+    "priority": "Owner explicitly requested immediate preparation on 2026-12-15; no changes to other demo deliverables",
+    "blindTest": "Give owner import and spoiler-free play instructions; keep author report unread until after blind run.",
+    "sha256": "1153525d4ffbfce6fbf2472b2544b4f5e0a9b2ef2e06e43460023c808add0aef",
+    "engineBaseline": "v0.99.11 b0174; source 9d00ce413f76d9f218d874b1559e9342ae844c5a",
+    "report": "SCENARIOS/TOOL_TESTS/D090-three-voices-author-report-v0.1.0.md",
+    "verification": "Node --check and local structural assertions; 5 mocked routes complete 17 main nodes + code; bonus 3 successes, 2 failures/cancellations. Ink selection, GPS, timing, Net solution, restart and native code are modeled, not actual engine execution. Git DNS failed; real build and robot not run.",
+    "privacy": "Exact geometry and contact only in local import; no Git coordinates"
   }
 }
