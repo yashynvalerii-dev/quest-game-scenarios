@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-15",
-  "status": "forst-zinna-0.4.2-owner-selected-working-baseline",
+  "status": "forst-zinna-0.4.3-owner-confirmed-working-baseline",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "S-015",
-  "nextStep": "Работать от forst-zinna-v0.4.2.json по следующему поручению владельца; сохранить 0.4.3 отдельно. Ожидать полевую обратную связь внешнего тестировщика.",
+  "nextStep": "Продолжать разработку от forst-zinna-v0.4.3.json по следующему поручению владельца; отдельно ожидать внешнюю полевую обратную связь.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -300,21 +300,21 @@
   },
   "activeScenario": {
     "id": "forst-zinna-tutorial",
-    "version": "0.4.2",
+    "version": "0.4.3",
     "engine": "v0.99.8 b0171 observed",
-    "status": "owner selected working baseline; real lab pending",
-    "source": "SCENARIOS/FORST_ZINNA/prepare-forst-zinna-v0.4.2.mjs",
+    "status": "owner confirmed latest working baseline; Forst-Zinna actual lab pending",
+    "source": "SCENARIOS/FORST_ZINNA/prepare-forst-zinna-v0.4.3.mjs",
     "pending": [
       "Await owner next scenario task",
-      "Real build and manual lab 0.4.2",
+      "Real build and manual lab Forst-Zinna 0.4.3",
       "S-015 and safe field route checks",
       "NPC2 deferred"
     ],
-    "lab": "0.4.0 passed both branches; Forst-Zinna 0.4.2 real lab not confirmed",
+    "lab": "Forst-Zinna 0.4.0 passed both branches; personalized 0.4.3 passed assisted branch; Forst-Zinna 0.4.3 real lab not confirmed",
     "pools": {
-      "cache": 89,
-      "camp": 89,
-      "beacon": 89,
+      "cache": 91,
+      "camp": 91,
+      "beacon": 91,
       "zoneCount": 100,
       "originalGeometry": 96,
       "gpsBufferM": 10,
@@ -324,8 +324,7 @@
         "Anomaly2",
         "Anomaly3",
         "Dangerous",
-        "Dangerous2",
-        "ordinary circles in 0.4.2"
+        "Dangerous2"
       ]
     }
   },
@@ -362,7 +361,7 @@
       "reports": "manual laboratory report for each quest; report defects to lead developer"
     },
     "ownerUpdate": "2026-12-15: Эхо периметра: четыре урока first presentation, single continuous tutorial; NPC2 later",
-    "activeTutorial": "forst-zinna-tutorial 0.4.2"
+    "activeTutorial": "forst-zinna-tutorial 0.4.3"
   },
   "testerWorkflow": {
     "policy": "owner requested 2026-12-15",
