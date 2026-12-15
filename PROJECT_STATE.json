@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-15",
-  "status": "forst-zinna-tutorial-0.4.1-expanded-pools-mock-pass",
+  "status": "forst-zinna-tutorial-0.4.2-polygon-pools-mock-pass",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "S-015",
-  "nextStep": "Импорт 0.4.1 в Лабораторию, проверка тайника в контуре здания и углового маяка, подсказок и S-015. NPC2 позже.",
+  "nextStep": "Импорт 0.4.2, реальная сборка и Лаборатория: NPC, тайник и маяк у стены, один источник сигнала, общий район подсказки, S-015. NPC2 позже.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -300,24 +300,28 @@
   },
   "activeScenario": {
     "id": "forst-zinna-tutorial",
-    "version": "0.4.1",
+    "version": "0.4.2",
     "engine": "v0.99.8 b0171 observed",
     "status": "1000 mock passes; actual lab pending",
-    "source": "SCENARIOS/FORST_ZINNA/prepare-forst-zinna-v0.4.1.mjs",
+    "source": "SCENARIOS/FORST_ZINNA/prepare-forst-zinna-v0.4.2.mjs",
     "pending": [
       "Real build and robot",
-      "Manual polygon-cache and corner-beacon run, with hint and without",
+      "NPC near disabled visible camp",
+      "Manual polygon-cache and polygon-beacon run, with hint and without",
+      "Single active signal source and GPS-buffer interaction",
       "S-015 and F5/Resume",
       "Safe accessible field routes and field QA",
       "NPC2 deferred"
     ],
-    "lab": "0.4.0 passed both branches; 0.4.1 not yet tested on engine",
+    "lab": "0.4.0 passed both branches; 0.4.2 not yet tested on engine",
     "pools": {
-      "cache": 91,
+      "cache": 89,
       "camp": 89,
-      "beaconCorners": 2,
+      "beacon": 89,
       "zoneCount": 100,
-      "originalGeometry": 96
+      "originalGeometry": 96,
+      "gpsBufferM": 10,
+      "hintRegions": 4
     }
   },
   "currentPriority": {
@@ -353,6 +357,6 @@
       "reports": "manual laboratory report for each quest; report defects to lead developer"
     },
     "ownerUpdate": "2026-12-15: Эхо периметра: четыре урока first presentation, single continuous tutorial; NPC2 later",
-    "activeTutorial": "forst-zinna-tutorial 0.4.1"
+    "activeTutorial": "forst-zinna-tutorial 0.4.2"
   }
 }
