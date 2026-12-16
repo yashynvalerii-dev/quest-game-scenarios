@@ -536,6 +536,54 @@
     "blockCategories": 20,
     "referenceRows": 212,
     "refresh": "every working session after release/mail/news and QA; no background sync",
-    "status": "initial catalog; detailed UX and combinations verification ongoing"
+    "status": "initial catalog; detailed UX and combinations verification ongoing",
+    "examples": {
+      "mandatory": true,
+      "path": "TOOL_CATALOG/EXAMPLES/README.md",
+      "template": "TOOL_CATALOG/EXAMPLES/TEMPLATE.md",
+      "ownerDecision": "2026-12-16",
+      "grouping": "thematic shared runnable import examples; no per-tool duplicate",
+      "initialUniqueImports": 11,
+      "groups": [
+        {
+          "id": "NAVIGATION",
+          "path": "TOOL_CATALOG/EXAMPLES/NAVIGATION.md",
+          "linkedImports": 3
+        },
+        {
+          "id": "ARRIVAL",
+          "path": "TOOL_CATALOG/EXAMPLES/ARRIVAL.md",
+          "linkedImports": 3
+        },
+        {
+          "id": "GOALS_CONTEXT",
+          "path": "TOOL_CATALOG/EXAMPLES/GOALS_CONTEXT.md",
+          "linkedImports": 3
+        },
+        {
+          "id": "ITEMS_NPC",
+          "path": "TOOL_CATALOG/EXAMPLES/ITEMS_NPC.md",
+          "linkedImports": 4
+        },
+        {
+          "id": "LOCKS_MINIGAMES",
+          "path": "TOOL_CATALOG/EXAMPLES/LOCKS_MINIGAMES.md",
+          "linkedImports": 2
+        },
+        {
+          "id": "WORLD_LOGIC",
+          "path": "TOOL_CATALOG/EXAMPLES/WORLD_LOGIC.md",
+          "linkedImports": 3
+        },
+        {
+          "id": "TEAM_MAP",
+          "path": "TOOL_CATALOG/EXAMPLES/TEAM_MAP.md",
+          "linkedImports": 0
+        }
+      ],
+      "releaseMaintenance": "every engine release: compare, flag affected, validate available, revise if needed, preserve old imports, update catalog links and QA; no background sync",
+      "status": "initial index of existing examples, new thematic coverage and retests pending",
+      "privacy": "private geometry only in private imports"
+    }
   }
 }
