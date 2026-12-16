@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "status": "D087-yard-test-manual-lab-pass-field-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
@@ -144,7 +144,17 @@
       "engineDecision": "D-068",
       "baseline": "v0.99.11 b0174",
       "source": "DECISIONS.md",
-      "qa": "TESTS/README.md#s-018--проверка-контекстных-переходов"
+      "qa": "TESTS/README.md#s-018--проверка-контекстных-переходов",
+      "visualLineMarkers": {
+        "status": "Owner preference recorded 2026-12-16; custom map-point label and inheritance requested; engine implementation pending",
+        "rule": "Use a consistent emoji or small agreed set as a recognizable marker of a narrative line across available native interface text; combine markers at disclosed intersections; preserve readable text and avoid spoilers or fake links.",
+        "examples": [
+          "⚡ Свет",
+          "🔬 Замер",
+          "📡 Чужая волна"
+        ],
+        "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261216-1148-quest-game-scenarios-to-quest-game-cls-link-line-icons.md"
+      }
     }
   },
   "communication": {
