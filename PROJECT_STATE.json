@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-16",
-  "status": "D087-yard-test-manual-lab-pass-field-pending",
+  "status": "technical-pause-scenarist-6-synchronized",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "S-015",
-  "nextStep": "D-087 v0.1.1: полевой тест с фоном и двойной покупкой; сообщить главному разработчику о 7/7 в Лаборатории и оставшихся проверках. Полный v0.5.0 после полевого решения владельца.",
+  "nextStep": "Await owner resume; complete D-090 cloud evidence and final developer report, then AC-BUG-001 revision if requested; maintain demo dates and prior pending gates.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -161,12 +161,12 @@
     "corporateHub": "yashynvalerii-dev/dev-hub",
     "senderId": "quest-game-scenarios",
     "sentMessage": "20261121-1058-quest-game-scenarios-to-quest-game-scenario-editor-coordination",
-    "response": "Corporate messages exchanged; inspect dev-hub inbox for latest, not a permanently pending flag",
+    "response": "Inbox and NEWS reviewed 16.12; no confirmed replies to today's UX/RPG proposals; _problems clear; full CLI check not run",
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
     "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1450-quest-game-scenarios-to-quest-game-free-play-gps-freeze.md",
     "delivery": "11.12 read five incoming letters 15:39, 16:32, 16:49, 16:54, 17:11 UTC; developer reports QER-023 fixed, rules synchronized, QA pending; plan audit D-046/047 and newer D-048 read from main.",
-    "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1430-quest-game-scenarios-to-quest-game-action-feedback.md",
+    "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261216-1701-quest-game-scenarios-to-quest-game-rpg-libraries-and-recipes-review.md",
     "latestAuditLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1455-quest-game-scenarios-to-quest-game-world-lifecycle-audit.md",
     "latestStrategyLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md",
     "latestOfflineArchitectureLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1731-quest-game-scenarios-to-quest-game-offline-world-conflicts.md",
@@ -399,7 +399,7 @@
       "gate2": "quest played with friends",
       "pocketPlay": "approach and open game; no required event while backgrounded",
       "fieldCheck": "battery with screen on; device not in hand -> disabled command with reason",
-      "reports": "manual laboratory report for each quest; report defects to lead developer"
+      "reports": "D-089 cloud analysis plus manual QA where necessary; report defects to lead developer"
     },
     "ownerUpdate": "2026-12-15: Эхо периметра: четыре урока first presentation, single continuous tutorial; NPC2 later",
     "activeTutorial": "forst-zinna-tutorial 0.4.3"
@@ -513,9 +513,9 @@
   },
   "threeVoicesStressTest": {
     "decision": "D-090",
-    "status": "owner explicitly prioritized now; local import prepared and five mocked routes passed; real build, Ink compilation, robot and blind lab pending",
+    "status": "one real virtual owner run completed 7/7 activities, 50 points; full D-090 criteria and final report pending",
     "brief": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261215-2104-quest-game-to-quest-game-scenarios-stress-test-three-voices.md",
-    "artifact": "three-voices-v0.1.0.json",
+    "artifact": "Private TRAINING/THREE_VOICES/IMPORTS, version 0.1.0; canonical pointer in private catalog",
     "scope": "Laboratory only; Forst-Zinna existing area; 20 zones, 3 NPCs, 7 activities including helper and optional bonus, 19 task nodes (17 main + code + bonus), 12 confusion traps; no full CLS and no engine changes",
     "acceptance": "Zero build errors, explain warnings, robot reaches finale, 3–5 restarts with differing layouts, S-015; report coverage, traps, boundaries; separate blind owner lab test x1",
     "priority": "Owner explicitly requested immediate preparation on 2026-12-15; no changes to other demo deliverables",
@@ -523,8 +523,8 @@
     "sha256": "1153525d4ffbfce6fbf2472b2544b4f5e0a9b2ef2e06e43460023c808add0aef",
     "engineBaseline": "v0.99.11 b0174; source 9d00ce413f76d9f218d874b1559e9342ae844c5a",
     "report": "SCENARIOS/TOOL_TESTS/D090-three-voices-author-report-v0.1.0.md",
-    "verification": "Node --check and local structural assertions; 5 mocked routes complete 17 main nodes + code; bonus 3 successes, 2 failures/cancellations. Ink selection, GPS, timing, Net solution, restart and native code are modeled, not actual engine execution. Git DNS failed; real build and robot not run.",
-    "privacy": "Exact geometry and contact only in local import; no Git coordinates"
+    "verification": "Node --check and local structural assertions; 5 mocked routes complete 17 main nodes + code; bonus 3 successes, 2 failures/cancellations. Ink selection, GPS, timing, Net solution, restart and native code are modeled, not actual engine execution. Git DNS failed; real build and robot not run.; cloud report on v0.99.13 b0176 confirms 7/7, 50 points, open world; not field or STABLE",
+    "privacy": "Game geometry only in authorized private imports; raw reports exclusively private D-089 archive; no public coordinates or spoilers"
   },
   "toolCatalog": {
     "path": "TOOL_CATALOG/README.md",
@@ -595,5 +595,31 @@
     "source": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261216-1701-quest-game-scenarios-to-quest-game-rpg-libraries-and-recipes-review.md",
     "rule": "prefer verified native mechanisms and industry patterns; challenge owner and own workaround proposals constructively; record risks, alternatives and decisions; no unapproved integrations or engine edits",
     "status": "corporate research archived; developer review pending; external candidates not independently revalidated"
+  },
+  "cloudReports": {
+    "decision": "D-089",
+    "repo": "yashynvalerii-dev/quest-game-reports",
+    "index": "reports/INDEX.md",
+    "readerStatus": "read verified, 6 reports, three successful runs; formal developer READER_PASS pending",
+    "sourceCommit": "6fe478f6b95e766244703f5c50009a363cc37bc2",
+    "perQuestSummary": "CURRENT_ANALYSIS.md in private training folders",
+    "refresh": "working sessions, no background AI analysis"
+  },
+  "arrivalCheck": {
+    "version": "0.2.0",
+    "status": "virtual 5/5 and 50 points; separate timeout 0/5; AC-BUG-001 repeated summary; no stable approval",
+    "pending": [
+      "one-shot summary guard in next requested revision",
+      "verify all target switching, F5, combined navigation"
+    ]
+  },
+  "handoffCheckpoint": {
+    "date": "2026-12-16",
+    "role": "scenarist-6",
+    "privateCommit": "ea17c68a88554a9e47eff1375be177c150022056",
+    "privatePath": "HANDOFF/2026-12-16-SCENARIST-6.md",
+    "engineCommit": "16c9d15fd78ae53fc5900474426e1609a338c748",
+    "resume": "owner instruction only",
+    "archive": "7 folders / 14 JSON / complete version cards; 7 dynamic analysis documents"
   }
 }
