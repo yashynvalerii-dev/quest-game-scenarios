@@ -525,5 +525,17 @@
     "report": "SCENARIOS/TOOL_TESTS/D090-three-voices-author-report-v0.1.0.md",
     "verification": "Node --check and local structural assertions; 5 mocked routes complete 17 main nodes + code; bonus 3 successes, 2 failures/cancellations. Ink selection, GPS, timing, Net solution, restart and native code are modeled, not actual engine execution. Git DNS failed; real build and robot not run.",
     "privacy": "Exact geometry and contact only in local import; no Git coordinates"
+  },
+  "toolCatalog": {
+    "path": "TOOL_CATALOG/README.md",
+    "maintenance": "TOOL_CATALOG/MAINTENANCE.md",
+    "mandatory": true,
+    "ownerDecision": "2026-12-16",
+    "engine": "0.99.13 b0176",
+    "engineCommit": "16c9d15fd78ae53fc5900474426e1609a338c748",
+    "blockCategories": 20,
+    "referenceRows": 212,
+    "refresh": "every working session after release/mail/news and QA; no background sync",
+    "status": "initial catalog; detailed UX and combinations verification ongoing"
   }
 }
