@@ -54,3 +54,7 @@
 **Доступно** — подтверждено документацией или кодом. **Проверено** — имеется конкретный отчёт лаборатории или поля. **Ожидается** — предложение либо план, не рабочая функция. **Ограничение** — известная граница. В списках кубиков по умолчанию статус «доступно по справочнику», а не «прошло полевую проверку».
 
 [Первичный справочник разработчика](https://github.com/yashynvalerii-dev/quest-game/blob/16c9d15fd78ae53fc5900474426e1609a338c748/docs/BLOCKS.md) · [Руководство](https://github.com/yashynvalerii-dev/quest-game/blob/16c9d15fd78ae53fc5900474426e1609a338c748/docs/STUDIO_GUIDE.md) · [План](https://github.com/yashynvalerii-dev/quest-game/blob/16c9d15fd78ae53fc5900474426e1609a338c748/public/locales/ru-plan.js).
+
+## Опыт игровой индустрии и повторное использование
+
+[База отраслевых практик](../RESEARCH/INDUSTRY_PRACTICES/README.md) · [Типовые RPG-паттерны](../RESEARCH/INDUSTRY_PRACTICES/PATTERNS.md) · [Стандарт проектирования](../RESEARCH/INDUSTRY_PRACTICES/DESIGN_STANDARD.md).

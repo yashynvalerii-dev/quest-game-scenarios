@@ -585,5 +585,15 @@
       "status": "initial index of existing examples, new thematic coverage and retests pending",
       "privacy": "private geometry only in private imports"
     }
+  },
+  "industryPractices": {
+    "mandatory": true,
+    "ownerDecision": "2026-12-16",
+    "path": "RESEARCH/INDUSTRY_PRACTICES/README.md",
+    "designStandard": "RESEARCH/INDUSTRY_PRACTICES/DESIGN_STANDARD.md",
+    "patterns": "RESEARCH/INDUSTRY_PRACTICES/PATTERNS.md",
+    "source": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261216-1701-quest-game-scenarios-to-quest-game-rpg-libraries-and-recipes-review.md",
+    "rule": "prefer verified native mechanisms and industry patterns; challenge owner and own workaround proposals constructively; record risks, alternatives and decisions; no unapproved integrations or engine edits",
+    "status": "corporate research archived; developer review pending; external candidates not independently revalidated"
   }
 }
