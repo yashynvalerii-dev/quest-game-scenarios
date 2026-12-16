@@ -621,5 +621,12 @@
     "engineCommit": "16c9d15fd78ae53fc5900474426e1609a338c748",
     "resume": "owner instruction only",
     "archive": "7 folders / 14 JSON / complete version cards; 7 dynamic analysis documents"
+  },
+  "visualPrototype": {
+    "mandatory": true,
+    "approved": "2026-12-16",
+    "reference": "NPC2 HTML v0.2.0",
+    "standard": "RESEARCH/INDUSTRY_PRACTICES/DESIGN_STANDARD.md",
+    "gate": "owner walkthrough and logic review before game JSON; engine acceptance separate"
   }
 }
