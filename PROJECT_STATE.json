@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-17",
-  "status": "arrival-events-v0.2.0-owner-retest-pending",
+  "status": "navigation-tutorial-v0.1.0-owner-retest-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "R-24",
-  "nextStep": "Await owner phone retest of cache UX v0.1.5 immediate per-cache cleanup; Echo Perimeter 2 intake paused.",
+  "nextStep": "Await navigation tutorial v0.1.0 phone/stand feedback; ARRIVAL_EVENTS v0.2.0 and CACHE_GOALS v0.2.0 still pending; Echo Perimeter 2 paused.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -327,9 +327,9 @@
     "next": "Resume only on owner instruction; Validate, Check compile, Playtest 4.3.2."
   },
   "currentDiscussion": {
-    "track": "Cache UX 0.1.5",
-    "status": "owner phone retest pending",
-    "source": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.5/RELEASE.md"
+    "track": "Navigation tutorial v0.1.0",
+    "status": "owner visual retest pending",
+    "source": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/NAVIGATION_TUTORIAL/VERSIONS/v0.1.0/RELEASE.md"
   },
   "planAudit": {
     "engineDecisions": [
@@ -713,5 +713,15 @@
     "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/ARRIVAL_EVENTS/VERSIONS/v0.2.0/RELEASE.md",
     "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/ARRIVAL_EVENTS/IMPRESSIONS.md",
     "limitation": "GPS requires manual confirm; A1 scripted auto, char-near/far internal only"
+  },
+  "navigationTutorial": {
+    "version": "0.1.0",
+    "status": "owner-retest-pending",
+    "path": "TRAINING/NAVIGATION_TUTORIAL/IMPORTS/navigation-tutorial-v0.1.0.json",
+    "repo": "yashynvalerii-dev/quest-game-scenarios-private",
+    "commit": "a5696264dd234cad63bc4e6be9df448a42e7c23c",
+    "verified": "8/8 lessons done, 16 cancel/replay loops and direct switch 2→7 plus replay complete, validate and Ink zero",
+    "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/NAVIGATION_TUTORIAL/VERSIONS/v0.1.0/RELEASE.md",
+    "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/NAVIGATION_TUTORIAL/IMPRESSIONS.md"
   }
 }
