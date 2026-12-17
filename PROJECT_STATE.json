@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-17",
-  "status": "technical-pause-scenarist-7-synchronized",
+  "status": "echo-perimeter-2-intake-first-round",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "R-19",
-  "nextStep": "Await owner instruction to resume. Last topic: R-19 layered iterative scenario production; apply R-00/R-18 before any new work. Pending QA and earlier roadmap remain recorded, not automatic next tasks.",
+  "nextStep": "Await owner answers to Echo Perimeter 2 first-round design questions; then current engine review and second technical questions per R-18; no production before explicit approval.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -322,9 +322,9 @@
     "next": "Resume only on owner instruction; Validate, Check compile, Playtest 4.3.2."
   },
   "currentDiscussion": {
-    "track": "R-19 layered scenario production workflow",
-    "status": "documented; technical pause",
-    "source": "SCENARIO_RULES.md"
+    "track": "Echo Perimeter 2",
+    "status": "R-18 first-round design questions, awaiting owner",
+    "source": "SCENARIOS/ECHO_PERIMETER_2/BRIEF.md"
   },
   "planAudit": {
     "engineDecisions": [
@@ -417,7 +417,7 @@
     },
     "ownerUpdate": "2026-12-15: Эхо периметра: четыре урока first presentation, single continuous tutorial; NPC2 later",
     "activeTutorial": "forst-zinna-tutorial 0.4.3",
-    "pause": "17.12 owner technical pause; resume only on instruction; demo/freeze unchanged"
+    "pause": "Technical pause lifted for Echo Perimeter 2 design intake only; earlier deadlines and QA unchanged."
   },
   "testerWorkflow": {
     "policy": "owner requested 2026-12-15",
