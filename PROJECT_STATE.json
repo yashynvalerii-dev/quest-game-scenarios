@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-17",
-  "status": "cache-ux-v0.1.4-owner-retest-pending",
+  "status": "cache-ux-v0.1.5-owner-retest-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -37,7 +37,7 @@
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
   "lastDecision": "R-19",
-  "nextStep": "Await owner phone retest of cache UX v0.1.4; Echo Perimeter 2 intake paused, preserve choices.",
+  "nextStep": "Await owner phone retest of cache UX v0.1.5 immediate per-cache cleanup; Echo Perimeter 2 intake paused.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -161,7 +161,7 @@
       "source": "SCENARIO_RULES.md",
       "mandatory": true,
       "rule": "Read entire living register before creating or revising any scenario, record applicable IDs and regression results in RELEASE.md; consolidate cross-test lessons after research, separate approved rules from open proposals.",
-      "mapCleanup": "R-06: remove completed quest gameplay labels and markers, retain base geographic outlines; preserve history and other active objectives.",
+      "mapCleanup": "R-06: immediately after each finished point, remove game labels, result marks and invitations, retain neutral geographic outlines if base objects layer loaded/enabled; not wait for NPC submission.",
       "firstPrinciple": "R-00: feasibility filter first, no workarounds",
       "preferredArrival": "R-14 contextual invitation at arrival",
       "insightLadder": "R-15 LQM",
@@ -322,9 +322,9 @@
     "next": "Resume only on owner instruction; Validate, Check compile, Playtest 4.3.2."
   },
   "currentDiscussion": {
-    "track": "Cache UX 0.1.4",
-    "status": "retest pending; Echo Perimeter 2 intake paused",
-    "source": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.4/RELEASE.md"
+    "track": "Cache UX 0.1.5",
+    "status": "owner phone retest pending",
+    "source": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.5/RELEASE.md"
   },
   "planAudit": {
     "engineDecisions": [
@@ -649,11 +649,11 @@
     "gate": "owner walkthrough and logic review before game JSON; engine acceptance separate"
   },
   "cacheUX": {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "status": "OWNER_VISUAL_RETEST_PENDING",
-    "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.4/RELEASE.md",
+    "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.5/RELEASE.md",
     "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/IMPRESSIONS.md",
-    "tested": "50/50 reducer, 10/10 submissions/cleanup, HUD PASS; owner phone and true UI focus pending",
+    "tested": "50/50 immediate per-cache cleanup, 10/10 submissions, HUD PASS; neutral base geography visible only if enabled/loaded, phone retest pending",
     "ownerFeedback": "Reviewed nine NPC, preferred contextual answer, no duplicate; new Slесарь three alternative paths.",
     "limitation": "Manual re-open and pinned-goal PIN focus require engine UX clarification; letter sent"
   },
