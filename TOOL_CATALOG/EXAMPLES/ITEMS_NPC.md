@@ -43,7 +43,13 @@
 - Доступ: публичный пример. Совместимость с v0.99.13 b0176 не считать подтверждённой автоматически.
 
 
-### Охотники за тайниками — актуальная v0.1.4
+### Охотники за тайниками — актуальная v0.1.5
+
+[JSON для импорта](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/IMPORTS/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%B8%20%D0%B7%D0%B0%20%D1%82%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%20v0.1.5%20-%20ValeriiYashyn2.json) · [Релиз](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.5/RELEASE.md) · blob `f1031294a8843afc2c54f0b5e03d8717fe6a8595`.
+
+- 10 NPC, 50 тайников, 50/50 немедленных очисток игровых меток после обыска отдельной точки, результаты в сводке; 10/10 сдач, HUD PASS. Геоконтур — независимый слой объектов карты при включении. Телефонная проверка ожидается.
+
+### Охотники за тайниками — история v0.1.4
 
 [JSON для импорта](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/IMPORTS/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%B8%20%D0%B7%D0%B0%20%D1%82%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%20v0.1.4%20-%20ValeriiYashyn2.json) · [Описание и версия](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.4/RELEASE.md)
 
