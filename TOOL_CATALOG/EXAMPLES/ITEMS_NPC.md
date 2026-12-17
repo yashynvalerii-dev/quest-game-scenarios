@@ -43,7 +43,16 @@
 - Доступ: публичный пример. Совместимость с v0.99.13 b0176 не считать подтверждённой автоматически.
 
 
-### Охотники за тайниками — 9 способов обыска
+### Охотники за тайниками — актуальная v0.1.4
+
+[JSON для импорта](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/IMPORTS/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%B8%20%D0%B7%D0%B0%20%D1%82%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%20v0.1.4%20-%20ValeriiYashyn2.json) · [Описание и версия](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.4/RELEASE.md)
+
+- Файл: Охотники за тайниками v0.1.4 - ValeriiYashyn2.json · blob `e9ab72fe0c8131ad4b44290405db48fa717a05d3`.
+- 10 NPC, 50 тайников; отдельные поручения, контекстное приглашение без второй активной команды для пяти NPC, PIN, головоломка или электронный ключ как альтернативы у Слесаря.
+- Движок v0.99.13 b0176: validateQuest OK, reducer 50/50, 10/10 сдач и очисток, HUD PASS; телефонная проверка ожидается. Ручной повтор и фокус PIN при закреплённой другой цели — ограничения ядра.
+- Закрытый лабораторный пример; предыдущая v0.1.3 сохранена ниже.
+
+### Охотники за тайниками — 9 способов обыска (история v0.1.3)
 
 [JSON для импорта](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/8c0e8c03938551e7c0defa0ee82a58b8408d1d65/TRAINING/CACHE_UX/IMPORTS/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%B8%20%D0%B7%D0%B0%20%D1%82%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%20v0.1.3%20-%20ValeriiYashyn2.json) · [Описание и версия](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.3/RELEASE.md)
 
