@@ -1,3 +1,5 @@
+## 17.12.2026 — CACHE_GOALS v0.1.0: пять NPC, 25 тайников, общая реакция ask(near); пять способов организации целей (независимые, parallel, ручной выбор, ближайший, последовательный). [Импорт](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_GOALS/IMPORTS/cache-goals-v0.1.0.json) · [Релиз/тест](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_GOALS/VERSIONS/v0.1.0/RELEASE.md). validate 0 ошибок, reducer 25/25, сдача 5/5; ожидается визуальный прогон. Нативный D-057 оставляет серые завершённые map-point (1/2/5), сценарные зоны 3/4 скрываются полностью; фильтр по фокусу отложен. Ядро не изменено; CACHE_UX v0.1.5 сохранён.
+
 ## 17.12.2026 — CACHE_UX v0.1.5
 
 [Новая ревизия](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.5/RELEASE.md) исправляет очистку сразу после каждой обысканной точки; 50/50 reducer, 10/10 сдач, HUD PASS. R-06 уточнён. Нейтральная география сохраняется при включённом слое объектов; телефонная проверка ожидается. Эхо периметра 2 на паузе.
