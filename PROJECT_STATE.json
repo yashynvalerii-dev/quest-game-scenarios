@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-17",
-  "status": "technical-pause-scenarist-6-synchronized",
+  "status": "technical-pause-scenarist-7-synchronized",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -36,8 +36,8 @@
     "QER-035: audit geography-only map and catalog, immutable IDs, programmatic authoring of other entities via blocks/JS; await lead developer assessment.",
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
-  "lastDecision": "S-015",
-  "nextStep": "Await owner resume; complete D-090 cloud evidence and final developer report, then AC-BUG-001 revision if requested; maintain demo dates and prior pending gates.",
+  "lastDecision": "R-19",
+  "nextStep": "Await owner instruction to resume. Last topic: R-19 layered iterative scenario production; apply R-00/R-18 before any new work. Pending QA and earlier roadmap remain recorded, not automatic next tasks.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
     "developmentCompatibility": "backward compatibility of old scenario versions not required during design/development; old test scenarios may be deleted",
@@ -161,19 +161,26 @@
       "source": "SCENARIO_RULES.md",
       "mandatory": true,
       "rule": "Read entire living register before creating or revising any scenario, record applicable IDs and regression results in RELEASE.md; consolidate cross-test lessons after research, separate approved rules from open proposals.",
-      "mapCleanup": "R-06: remove completed quest gameplay labels and markers, retain base geographic outlines; preserve history and other active objectives."
+      "mapCleanup": "R-06: remove completed quest gameplay labels and markers, retain base geographic outlines; preserve history and other active objectives.",
+      "firstPrinciple": "R-00: feasibility filter first, no workarounds",
+      "preferredArrival": "R-14 contextual invitation at arrival",
+      "insightLadder": "R-15 LQM",
+      "naming": "R-16 historical/fiction/mixed scale gradation, preserve original street numbers",
+      "preEdit": "R-17 fresh lead developer documents before each rule edit",
+      "commission": "R-18 two rounds: canonical design questions then engine questions, explicit approval before production",
+      "production": "R-19 geography/PRP, layered IQP/QFL variants and owner selection, native vertical slice, increments, integration/regression"
     }
   },
   "communication": {
     "corporateHub": "yashynvalerii-dev/dev-hub",
     "senderId": "quest-game-scenarios",
     "sentMessage": "20261121-1058-quest-game-scenarios-to-quest-game-scenario-editor-coordination",
-    "response": "Inbox and NEWS reviewed 16.12; no confirmed replies to today's UX/RPG proposals; _problems clear; full CLI check not run",
+    "response": "17.12 inbox/NEWS reviewed; last incoming 16.12 04:18 UTC; script-budget metadata corrected, present in lead inbox, generated _problems clear; checklist feature implementation unconfirmed; CLI check not run",
     "documentFirstReceived": "20261128-1206-stalker-gps-scenarios-to-quest-game-scenarios-document-first-workflow",
     "engineRegistry": "ENGINE_REQUIREMENTS.md",
     "latestQALetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1450-quest-game-scenarios-to-quest-game-free-play-gps-freeze.md",
     "delivery": "11.12 read five incoming letters 15:39, 16:32, 16:49, 16:54, 17:11 UTC; developer reports QER-023 fixed, rules synchronized, QA pending; plan audit D-046/047 and newer D-048 read from main.",
-    "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261216-1701-quest-game-scenarios-to-quest-game-rpg-libraries-and-recipes-review.md",
+    "latestRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261217-1340-quest-game-scenarios-to-quest-game-checklist-story-results.md",
     "latestAuditLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1455-quest-game-scenarios-to-quest-game-world-lifecycle-audit.md",
     "latestStrategyLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1534-quest-game-scenarios-to-quest-game-rpg-real-world-strategy.md",
     "latestOfflineArchitectureLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-1731-quest-game-scenarios-to-quest-game-offline-world-conflicts.md",
@@ -315,9 +322,9 @@
     "next": "Resume only on owner instruction; Validate, Check compile, Playtest 4.3.2."
   },
   "currentDiscussion": {
-    "track": "Native Quest Game stage A",
-    "status": "Audit accepted D-046/047/048; continue existing QA before vertical slice; no stage B/C implementation ahead of gates",
-    "source": "HANDOFF_CURRENT.md"
+    "track": "R-19 layered scenario production workflow",
+    "status": "documented; technical pause",
+    "source": "SCENARIO_RULES.md"
   },
   "planAudit": {
     "engineDecisions": [
@@ -409,7 +416,8 @@
       "reports": "D-089 cloud analysis plus manual QA where necessary; report defects to lead developer"
     },
     "ownerUpdate": "2026-12-15: Эхо периметра: четыре урока first presentation, single continuous tutorial; NPC2 later",
-    "activeTutorial": "forst-zinna-tutorial 0.4.3"
+    "activeTutorial": "forst-zinna-tutorial 0.4.3",
+    "pause": "17.12 owner technical pause; resume only on instruction; demo/freeze unchanged"
   },
   "testerWorkflow": {
     "policy": "owner requested 2026-12-15",
@@ -417,7 +425,8 @@
     "registryPath": "TESTERS/README.md",
     "templatePath": "TESTERS/TEMPLATE.md",
     "privacy": "Individual profiles only in private vault; no exact coordinates, GPS tracks, contacts or access links in any Git or dev-hub",
-    "requirement": "One durable profile per volunteer; validate scenario and lab before distributing"
+    "requirement": "One durable profile per volunteer; validate scenario and lab before distributing",
+    "latestStatus": "new tester card and v0.4.3 adaptation private; 132/132 model combinations; real import/lab/field pending"
   },
   "stage2Gate": {
     "decision": "D-087",
@@ -610,7 +619,8 @@
     "readerStatus": "read verified, 6 reports, three successful runs; formal developer READER_PASS pending",
     "sourceCommit": "6fe478f6b95e766244703f5c50009a363cc37bc2",
     "perQuestSummary": "CURRENT_ANALYSIS.md in private training folders",
-    "refresh": "working sessions, no background AI analysis"
+    "refresh": "working sessions, no background AI analysis",
+    "latestIndexObservation": "17.12: 26 entries, latest 09:14 UTC, no newer cache UX or new tester report; formal READER_PASS pending"
   },
   "arrivalCheck": {
     "version": "0.2.0",
@@ -621,13 +631,15 @@
     ]
   },
   "handoffCheckpoint": {
-    "date": "2026-12-16",
-    "role": "scenarist-6",
-    "privateCommit": "ea17c68a88554a9e47eff1375be177c150022056",
-    "privatePath": "HANDOFF/2026-12-16-SCENARIST-6.md",
+    "date": "2026-12-17",
+    "role": "scenarist-7",
+    "privateCommit": "14529ec18d59a74a64173ca835235882c57aef98",
+    "privatePath": "HANDOFF/2026-12-17-SCENARIST-7.md",
+    "publicPath": "HANDOFF/2026-12-17-SCENARIST-7.md",
     "engineCommit": "16c9d15fd78ae53fc5900474426e1609a338c748",
     "resume": "owner instruction only",
-    "archive": "7 folders / 14 JSON / complete version cards; 7 dynamic analysis documents"
+    "archive": "see version indexes and dated handoff",
+    "actionLog": "ACTION_LOG.md"
   },
   "visualPrototype": {
     "mandatory": true,
@@ -641,6 +653,30 @@
     "status": "OWNER_VISUAL_TEST_PENDING",
     "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.3/RELEASE.md",
     "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/IMPRESSIONS.md",
-    "tested": "Reducer cache 45/45, submission 9/9, map cleanup 9/9, HUD PASS; manual phone verification pending."
+    "tested": "Reducer cache 45/45, submission 9/9, map cleanup 9/9, HUD PASS; manual phone verification pending.",
+    "ownerFeedback": "Archaeologist result list approved; eight other NPCs, HUD and map cleanup on phone pending"
+  },
+  "previousHandoffCheckpoint": {
+    "date": "2026-12-16",
+    "role": "scenarist-6",
+    "privateCommit": "ea17c68a88554a9e47eff1375be177c150022056",
+    "privatePath": "HANDOFF/2026-12-16-SCENARIST-6.md",
+    "engineCommit": "16c9d15fd78ae53fc5900474426e1609a338c748",
+    "resume": "owner instruction only",
+    "archive": "7 folders / 14 JSON / complete version cards; 7 dynamic analysis documents"
+  },
+  "echoLatestCandidate": {
+    "version": "0.6.5",
+    "status": "partial virtual run confirmed, full acceptance pending",
+    "reportRevision": "r9xh3f0",
+    "scriptMatch": true,
+    "previousWorkingBaseline": "0.4.3",
+    "privateRelease": "TRAINING/ECHO_PERIMETER/VERSIONS/v0.6.5/RELEASE.md"
+  },
+  "gameGIS": {
+    "version": "0.6.0",
+    "tests": "15/15",
+    "reference": "https://gamegis-tester-area.gleamingbatch16.chatgpt.site/reference.html",
+    "status": "published reference; live GitHub transport not confirmed, fallback snapshot checked"
   }
 }
