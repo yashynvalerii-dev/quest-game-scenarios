@@ -45,11 +45,11 @@
 
 ### Охотники за тайниками — 9 способов обыска
 
-[JSON для импорта](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/5996213778d36a2a0aa57571ec07392858344922/TRAINING/CACHE_UX/IMPORTS/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%B8%20%D0%B7%D0%B0%20%D1%82%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%20v0.1.0%20-%20ValeriiYashyn2.json) · [Описание и версия](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.0/RELEASE.md)
+[JSON для импорта](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/aa8e80713070b1e89f29057472fff205002e3f8b/TRAINING/CACHE_UX/IMPORTS/%D0%9E%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%B8%20%D0%B7%D0%B0%20%D1%82%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%20v0.1.1%20-%20ValeriiYashyn2.json) · [Описание и версия](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.1/RELEASE.md)
 
-- Файл: Охотники за тайниками v0.1.0 - ValeriiYashyn2.json · blob `2e8393753c6ce38e44cd9a972b1b15b07f8c3f54`.
+- Файл: Охотники за тайниками v0.1.1 - ValeriiYashyn2.json · blob `6786a0c93f5575d455ef1e144472dce41033d1c8`.
 - 9 NPC, 45 тайников (2 полных и 3 пустых на NPC; случайно), независимые поручения. Автообыск, скрытая добыча, команда, контекстный вопрос при входе и по кнопке, таймер, предмет в руке, код, мини-игра. Штатный чек-лист отмечает обыск, ✅/❌ результат в названии зоны и списке у NPC.
-- Движок 0.99.13 b0176: проверка формата OK (контакт не задан); reducer 45/45, 9/9, три мок-прогона. Мини-игра проверена событием, не ручным решением. Визуальный UX и полная приёмка владельца ожидаются; только Лаборатория. Закрытый репозиторий.
+- Движок 0.99.13 b0176: v0.1.1: проверка формата OK, 0 предупреждений; контакт организатора заполнен в закрытом импорте; reducer 45/45, 9/9, три мок-прогона. Мини-игра проверена событием, не ручным решением. Визуальный UX и полная приёмка владельца ожидаются; только Лаборатория. Закрытый репозиторий.
 
 ## Следующее расширение и проверка
 
