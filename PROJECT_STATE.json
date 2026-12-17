@@ -36,7 +36,7 @@
     "QER-035: audit geography-only map and catalog, immutable IDs, programmatic authoring of other entities via blocks/JS; await lead developer assessment.",
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
-  "lastDecision": "R-19",
+  "lastDecision": "R-20",
   "nextStep": "Await owner phone retest of cache UX v0.1.5 immediate per-cache cleanup; Echo Perimeter 2 intake paused.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
@@ -168,7 +168,8 @@
       "naming": "R-16 historical/fiction/mixed scale gradation, preserve original street numbers",
       "preEdit": "R-17 fresh lead developer documents before each rule edit",
       "commission": "R-18 two rounds: canonical design questions then engine questions, explicit approval before production",
-      "production": "R-19 geography/PRP, layered IQP/QFL variants and owner selection, native vertical slice, increments, integration/regression"
+      "production": "R-19 geography/PRP, layered IQP/QFL variants and owner selection, native vertical slice, increments, integration/regression",
+      "preferredUnlock": "R-20 Тройной доступ — альтернативные головоломка / PIN / подходящий ключ в руке; одобрено владельцем на Слесаре 17.12.2026"
     }
   },
   "communication": {
@@ -654,7 +655,7 @@
     "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.5/RELEASE.md",
     "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/IMPRESSIONS.md",
     "tested": "50/50 immediate per-cache cleanup, 10/10 submissions, HUD PASS; neutral base geography visible only if enabled/loaded, phone retest pending",
-    "ownerFeedback": "Reviewed nine NPC, preferred contextual answer, no duplicate; new Slесарь three alternative paths.",
+    "ownerFeedback": "Reviewed nine NPC, preferred contextual answer, no duplicate; new Slесарь three alternative paths. Слесарь испытан владельцем и оценён положительно; «Тройной доступ» принят как R-20. Индивидуальные ключи — ещё не испытанный кандидат.",
     "limitation": "Manual re-open and pinned-goal PIN focus require engine UX clarification; letter sent"
   },
   "previousHandoffCheckpoint": {
