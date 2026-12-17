@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-17",
-  "status": "cache-goals-v0.2.0-owner-retest-pending",
+  "status": "arrival-events-v0.1.0-owner-retest-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -699,5 +699,16 @@
       "scout": "cumbersome for same-activity points"
     },
     "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_GOALS/VERSIONS/v0.2.0/RELEASE.md"
+  },
+  "arrivalEvents": {
+    "version": "0.1.0",
+    "path": "TRAINING/ARRIVAL_EVENTS/IMPORTS/arrival-six-v0.1.0.json",
+    "repo": "yashynvalerii-dev/quest-game-scenarios-private",
+    "commit": "3d6a6ef98f61d7b2e6d7806af5152d2e218cc8d9",
+    "status": "owner-retest-pending",
+    "verified": "6 events × 2 cycles, validate zero, NPC bound ask withdrawal, A repeat",
+    "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/ARRIVAL_EVENTS/VERSIONS/v0.1.0/RELEASE.md",
+    "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/ARRIVAL_EVENTS/IMPRESSIONS.md",
+    "limitation": "char-near/far internal only; onAnswer(left) is indirect"
   }
 }
