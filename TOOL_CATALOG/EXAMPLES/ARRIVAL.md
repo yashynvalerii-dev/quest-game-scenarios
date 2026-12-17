@@ -44,3 +44,5 @@
 Проверять границы GPS, отказ и повтор, просрочку, восстановление и отсутствие двойного зачёта.
 
 Не создавать новый файл для каждого отдельного инструмента: расширять общий тематический стенд, если это не мешает наглядности и диагностике.
+
+## 17.12.2026 — ARRIVAL_EVENTS v0.1.0: три объекта, шесть базовых событий прибытия/убытия (onArrive/onLeave, onEnter/onExit, внутренние char-near/char-far). Четыре прямых JS popup, настоящий NPC демонстрирует нативное появление/закрытие карточки и связанного вопроса; onAnswer(left) — косвенная реакция, не char-far. 6/6 ×2 reducer, validate 0, контакт сверён. Все три станции повторяемы; ручной прогон ожидается. [Импорт](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/ARRIVAL_EVENTS/IMPORTS/arrival-six-v0.1.0.json) · [Релиз/тест](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/ARRIVAL_EVENTS/VERSIONS/v0.1.0/RELEASE.md) · [Журнал](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/ARRIVAL_EVENTS/IMPRESSIONS.md). Ядро не изменено; CACHE_GOALS v0.2.0 также ожидает визуальных отзывов.
