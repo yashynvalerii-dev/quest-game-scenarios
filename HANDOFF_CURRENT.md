@@ -1,3 +1,7 @@
+## 17.12.2026 — CACHE_UX v0.1.5
+
+[Новая ревизия](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.5/RELEASE.md) исправляет очистку сразу после каждой обысканной точки; 50/50 reducer, 10/10 сдач, HUD PASS. R-06 уточнён. Нейтральная география сохраняется при включённом слое объектов; телефонная проверка ожидается. Эхо периметра 2 на паузе.
+
 ## 17.12.2026 — CACHE_UX v0.1.4
 
 Новая контрольная точка: [релиз](https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.4/RELEASE.md), 10 NPC, 50/50 reducer, 10/10 сдач, HUD PASS; ждём телефонный ретест владельца. Ручной повтор и фокус PIN при закреплённой цели требуют решения UI движка, письмо отправлено. Эхо периметра 2 — обсуждение приостановлено, выбранные механики сохранены; не запускать производство без согласования R-18.
