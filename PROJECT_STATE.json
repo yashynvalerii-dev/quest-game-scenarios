@@ -36,7 +36,7 @@
     "QER-035: audit geography-only map and catalog, immutable IDs, programmatic authoring of other entities via blocks/JS; await lead developer assessment.",
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
-  "lastDecision": "R-21",
+  "lastDecision": "R-23",
   "nextStep": "Await owner phone retest of cache UX v0.1.5 immediate per-cache cleanup; Echo Perimeter 2 intake paused.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
@@ -170,7 +170,9 @@
       "commission": "R-18 two rounds: canonical design questions then engine questions, explicit approval before production",
       "production": "R-19 geography/PRP, layered IQP/QFL variants and owner selection, native vertical slice, increments, integration/regression",
       "preferredUnlock": "R-20 Тройной доступ — альтернативные головоломка / PIN / подходящий ключ в руке; одобрено владельцем на Слесаре 17.12.2026",
-      "multiGoalOrganization": "R-21: sequential one-active goal or free recommended route preferred; group same-order goals in one activity, conditional D-057; no inventory selector for normal navigation."
+      "multiGoalOrganization": "R-21: sequential one-active goal or free recommended route preferred; group same-order goals in one activity, conditional D-057; no inventory selector for normal navigation.",
+      "architecture": "R-22: A objectives/progress (place optional), B zones/world mechanics, C real NPC story and quest ownership; issuer accepts and closes, readiness is not submission; no duplicate geometry or state.",
+      "npcDialogue": "R-23: Ink standard for story dialogue of real NPC C; JS/Blockly for mechanics and simple technical interactions; D-059 boundary and pending audit respected."
     }
   },
   "communication": {
