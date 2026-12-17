@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "status": "technical-pause-scenarist-6-synchronized",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
@@ -155,6 +155,13 @@
         ],
         "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261216-1148-quest-game-scenarios-to-quest-game-cls-link-line-icons.md"
       }
+    },
+    "scenarioRules": {
+      "date": "2026-12-17",
+      "source": "SCENARIO_RULES.md",
+      "mandatory": true,
+      "rule": "Read entire living register before creating or revising any scenario, record applicable IDs and regression results in RELEASE.md; consolidate cross-test lessons after research, separate approved rules from open proposals.",
+      "mapCleanup": "R-06: remove completed quest gameplay labels and markers, retain base geographic outlines; preserve history and other active objectives."
     }
   },
   "communication": {
@@ -628,5 +635,12 @@
     "reference": "NPC2 HTML v0.2.0",
     "standard": "RESEARCH/INDUSTRY_PRACTICES/DESIGN_STANDARD.md",
     "gate": "owner walkthrough and logic review before game JSON; engine acceptance separate"
+  },
+  "cacheUX": {
+    "version": "0.1.3",
+    "status": "OWNER_VISUAL_TEST_PENDING",
+    "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/VERSIONS/v0.1.3/RELEASE.md",
+    "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_UX/IMPRESSIONS.md",
+    "tested": "Reducer cache 45/45, submission 9/9, map cleanup 9/9, HUD PASS; manual phone verification pending."
   }
 }
