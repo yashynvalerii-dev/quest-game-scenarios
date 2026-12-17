@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-17",
-  "status": "cache-goals-v0.1.0-owner-retest-pending",
+  "status": "cache-goals-v0.1.0-owner-reviews-received-ui-improvements-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -36,7 +36,7 @@
     "QER-035: audit geography-only map and catalog, immutable IDs, programmatic authoring of other entities via blocks/JS; await lead developer assessment.",
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
-  "lastDecision": "R-20",
+  "lastDecision": "R-21",
   "nextStep": "Await owner phone retest of cache UX v0.1.5 immediate per-cache cleanup; Echo Perimeter 2 intake paused.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
@@ -169,7 +169,8 @@
       "preEdit": "R-17 fresh lead developer documents before each rule edit",
       "commission": "R-18 two rounds: canonical design questions then engine questions, explicit approval before production",
       "production": "R-19 geography/PRP, layered IQP/QFL variants and owner selection, native vertical slice, increments, integration/regression",
-      "preferredUnlock": "R-20 Тройной доступ — альтернативные головоломка / PIN / подходящий ключ в руке; одобрено владельцем на Слесаре 17.12.2026"
+      "preferredUnlock": "R-20 Тройной доступ — альтернативные головоломка / PIN / подходящий ключ в руке; одобрено владельцем на Слесаре 17.12.2026",
+      "multiGoalOrganization": "R-21: sequential one-active goal or free recommended route preferred; group same-order goals in one activity, conditional D-057; no inventory selector for normal navigation."
     }
   },
   "communication": {
@@ -686,8 +687,16 @@
     "path": "TRAINING/CACHE_GOALS/IMPORTS/cache-goals-v0.1.0.json",
     "repo": "yashynvalerii-dev/quest-game-scenarios-private",
     "commit": "e4770750d2c60d7819935db9eec5bc096db979a8",
-    "status": "owner-retest-pending",
+    "status": "owner-reviews-received-ui-improvements-pending",
     "verified": "validate 0; reducer 25/25; 5/5 hand-in",
-    "limitation": "D-057 completed map-point grey footprint; focused-only map deferred"
+    "limitation": "D-057 completed map-point grey footprint; focused-only map deferred",
+    "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_GOALS/IMPRESSIONS.md",
+    "ownerReview": {
+      "engineer": "positive",
+      "pathfinder": "positive",
+      "signalman": "conditional: D-057 selector and map",
+      "detective": "not recommended",
+      "scout": "cumbersome for same-activity points"
+    }
   }
 }
