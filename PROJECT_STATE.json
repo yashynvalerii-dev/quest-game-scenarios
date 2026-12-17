@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Quest Game — Scenario Department",
   "updated": "2026-12-17",
-  "status": "cache-goals-v0.1.0-owner-reviews-received-ui-improvements-pending",
+  "status": "cache-goals-v0.2.0-owner-retest-pending",
   "repos": {
     "public": "yashynvalerii-dev/quest-game-scenarios",
     "private": "yashynvalerii-dev/quest-game-scenarios-private"
@@ -683,13 +683,13 @@
     "status": "published reference; live GitHub transport not confirmed, fallback snapshot checked"
   },
   "cacheGoals": {
-    "version": "0.1.0",
-    "path": "TRAINING/CACHE_GOALS/IMPORTS/cache-goals-v0.1.0.json",
+    "version": "0.2.0",
+    "path": "TRAINING/CACHE_GOALS/IMPORTS/cache-goals-v0.2.0.json",
     "repo": "yashynvalerii-dev/quest-game-scenarios-private",
-    "commit": "e4770750d2c60d7819935db9eec5bc096db979a8",
-    "status": "owner-reviews-received-ui-improvements-pending",
-    "verified": "validate 0; reducer 25/25; 5/5 hand-in",
-    "limitation": "D-057 completed map-point grey footprint; focused-only map deferred",
+    "commit": "4739ab96a748d04d17a84f3f63f5af20c80c6c59",
+    "status": "owner-retest-pending",
+    "verified": "15 named keys; 5/5 locks consumed sets; 5/5 hand-in; validate zero",
+    "limitation": "grey completed map-point accepted by owner; focused-only map deferred; static NPC as zones accepted; phone retest pending",
     "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_GOALS/IMPRESSIONS.md",
     "ownerReview": {
       "engineer": "positive",
@@ -697,6 +697,7 @@
       "signalman": "conditional: D-057 selector and map",
       "detective": "not recommended",
       "scout": "cumbersome for same-activity points"
-    }
+    },
+    "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/CACHE_GOALS/VERSIONS/v0.2.0/RELEASE.md"
   }
 }
