@@ -742,6 +742,7 @@
     "future": "D-052 derived geographic candidates; focus switching pending D-057",
     "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0716-quest-game-scenarios-to-quest-game-d052-search-sector-candidates.md",
     "integration": "Echo Perimeter NPC 3 unlocked after Scientist NPC 2 submission; separate acceptance and budget review before merging",
-    "warning": "R-26 first warning: prior Echo Perimeter versions use 100 zones, verify total budget and reuse before integration; no workaround"
+    "warning": "R-26 first warning: prior Echo Perimeter versions use 100 zones, verify total budget and reuse before integration; no workaround",
+    "budgetPolicy": "Owner-approved Forst Zinna authoring: prioritize identified/named OSM candidates, numbered candidates reserve; recalculate static import zone budget before build and integration, include five region zones plus necessary targets, preserve required existing roles and meet 100 declared zone limit. Reuse compatible places where valid; no runtime dynamic zone creation."
   }
 }
