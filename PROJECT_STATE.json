@@ -36,7 +36,7 @@
     "QER-035: audit geography-only map and catalog, immutable IDs, programmatic authoring of other entities via blocks/JS; await lead developer assessment.",
     "QER-036: configurable optional remote interaction JS toolkit; lead developer assessment pending."
   ],
-  "lastDecision": "R-25",
+  "lastDecision": "R-26",
   "nextStep": "Await navigation tutorial v0.1.0 phone/stand feedback; ARRIVAL_EVENTS v0.2.0 and CACHE_GOALS v0.2.0 still pending; Echo Perimeter 2 paused.",
   "ownerDecisions": {
     "mobileEditor": "simple scenarios for non-programmers; create and modify quests in field on phone, including during game",
@@ -174,7 +174,9 @@
       "architecture": "R-22: A objectives/progress (place optional), B zones/world mechanics, C real NPC story and quest ownership; issuer accepts and closes, readiness is not submission; no duplicate geometry or state.",
       "npcDialogue": "R-23: Ink standard for story dialogue of real NPC C; JS/Blockly for mechanics and simple technical interactions; D-059 boundary and pending audit respected.",
       "navigationChoice": "R-24: edge goal indicator default for known A map-point selected by player; scenario compass arrow for recommendations, search and scripted directions; independent channels, avoid conflicts, no auto-sync promise, navOff on completion; actual disclosure limited by story.",
-      "navigationEquipment": "R-25: built-in PDA GPS tracker and edge focus indicator; separate fictional Bluetooth thermal/sound modules in backpack gated by applicable active task; automatically select highest compatible supported generation via scenario logic. Native hand-held receiver separate (D-079/D-085). Existing detector combines hotcold and sound; independent channels/configurable LED scale pending lead assessment. No engine changes."
+      "navigationEquipment": "R-25: built-in PDA GPS tracker and edge focus indicator; separate fictional Bluetooth thermal/sound modules in backpack gated by applicable active task; automatically select highest compatible supported generation via scenario logic. Native hand-held receiver separate (D-079/D-085). Existing detector combines hotcold and sound; independent channels/configurable LED scale pending lead assessment. No engine changes.",
+      "detectorRange": "R-26: validate maximum distance from all accessible search-area points to actual hidden goal, all allowed seeding/generation combinations; hotcold project maximum 150m, combined detector 200m (beep saturation ~229m); other profiles independently verified. Do not equate area radius with maximum distance. Block invalid layouts. D-082 signal not disabled outside sector.",
+      "doubleWarning": "R-00/R-26: on any proposed canonical-rule violation warn when first identified with alternatives; if owner insists warn again after technical review before implementation/release, require explicit separate approval for permissible documented exception; no bypass of engine/safety/no-workaround limits."
     }
   },
   "communication": {
