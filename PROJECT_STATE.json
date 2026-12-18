@@ -730,7 +730,7 @@
     "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/NAVIGATION_TUTORIAL/IMPRESSIONS.md"
   },
   "operationDetector": {
-    "status": "R-18 first design clarification; separate stand before integration",
+    "status": "story draft variant B agreed, IQP/QFL pending",
     "map": "Forst Zinna; suitability audit pending",
     "sectorReserve": 5,
     "selection": "one static region per new run, unselected hidden/disabled; separate target zone budget",
@@ -745,6 +745,8 @@
     "integration": "Echo Perimeter NPC 3 unlocked after Scientist NPC 2 submission; separate acceptance and budget review before merging",
     "warning": "R-26 first warning: prior Echo Perimeter versions use 100 zones, verify total budget and reuse before integration; no workaround",
     "budgetPolicy": "Owner-approved Forst Zinna authoring: prioritize identified/named OSM candidates, numbered candidates reserve; recalculate static import zone budget before build and integration, include five region zones plus necessary targets, preserve required existing roles and meet 100 declared zone limit. Reuse compatible places where valid; no runtime dynamic zone creation.",
-    "activityPolicy": "one active storyline activity (R-21) until D-057 dynamic focus map"
+    "activityPolicy": "one active storyline activity (R-21) until D-057 dynamic focus map",
+    "story": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/OPERATION_DETECTOR/SCENARIO.md",
+    "storyVariant": "Five GPS-guided caches with map fragments, Engineer assembles map at submission; separate survey task, first arrival without module, insight, return to Engineer, module granted after dialogue, artifact search and submission, reward at Curator."
   }
 }
