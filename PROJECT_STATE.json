@@ -631,7 +631,7 @@
     "sourceCommit": "6fe478f6b95e766244703f5c50009a363cc37bc2",
     "perQuestSummary": "CURRENT_ANALYSIS.md in private training folders",
     "refresh": "working sessions, no background AI analysis",
-    "latestIndexObservation": "17.12: 26 entries, latest 09:14 UTC, no newer cache UX or new tester report; formal READER_PASS pending"
+    "latestIndexObservation": "18.12: 60 entries; manual read-only refresh success; latest integrated mobile virtual run reviewed, see private CURRENT_ANALYSIS.md."
   },
   "arrivalCheck": {
     "version": "0.2.0",
@@ -782,5 +782,17 @@
     },
     "integrationPlan": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/OPERATION_DETECTOR/INTEGRATION_PLAN.md",
     "navigationArchitectureRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0950-quest-game-scenarios-to-quest-game-dynamic-task-target.md"
+  },
+  "echoClosedCycles": {
+    "version": "0.1.0",
+    "status": "mobile virtual main-chain PASS; final reward acknowledgement not captured; field/STABLE pending",
+    "storyCheckpoints": "34/34",
+    "budget": {
+      "activities": 18,
+      "zones": 79
+    },
+    "verification": "All three story activities completed, empty mission inventory, 300 points and 60 coins; 15 reuse navigation visits across three definitions. User-modified startup text lacks safety warning; restore before field.",
+    "next": "Verify final acknowledgement and visual UX, repeat layouts/branches; no engine or import changes.",
+    "analysis": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/ECHO_PERIMETER/CURRENT_ANALYSIS.md"
   }
 }
