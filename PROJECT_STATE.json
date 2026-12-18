@@ -729,7 +729,7 @@
     "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/NAVIGATION_TUTORIAL/IMPRESSIONS.md"
   },
   "operationDetector": {
-    "status": "design discussion; no import produced",
+    "status": "R-18 first design clarification; separate stand before integration",
     "map": "Forst Zinna; suitability audit pending",
     "sectorReserve": 5,
     "selection": "one static region per new run, unselected hidden/disabled; separate target zone budget",
@@ -740,6 +740,8 @@
       "R-26"
     ],
     "future": "D-052 derived geographic candidates; focus switching pending D-057",
-    "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0716-quest-game-scenarios-to-quest-game-d052-search-sector-candidates.md"
+    "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0716-quest-game-scenarios-to-quest-game-d052-search-sector-candidates.md",
+    "integration": "Echo Perimeter NPC 3 unlocked after Scientist NPC 2 submission; separate acceptance and budget review before merging",
+    "warning": "R-26 first warning: prior Echo Perimeter versions use 100 zones, verify total budget and reuse before integration; no workaround"
   }
 }
