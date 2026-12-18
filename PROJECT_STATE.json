@@ -727,5 +727,19 @@
     "verified": "8/8 lessons done, 16 cancel/replay loops and direct switch 2→7 plus replay complete, validate and Ink zero",
     "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/NAVIGATION_TUTORIAL/VERSIONS/v0.1.0/RELEASE.md",
     "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/NAVIGATION_TUTORIAL/IMPRESSIONS.md"
+  },
+  "operationDetector": {
+    "status": "design discussion; no import produced",
+    "map": "Forst Zinna; suitability audit pending",
+    "sectorReserve": 5,
+    "selection": "one static region per new run, unselected hidden/disabled; separate target zone budget",
+    "rules": [
+      "R-00",
+      "R-18",
+      "R-25",
+      "R-26"
+    ],
+    "future": "D-052 derived geographic candidates; focus switching pending D-057",
+    "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0716-quest-game-scenarios-to-quest-game-d052-search-sector-candidates.md"
   }
 }
