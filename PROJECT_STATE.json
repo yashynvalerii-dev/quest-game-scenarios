@@ -730,7 +730,7 @@
     "impressions": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/NAVIGATION_TUTORIAL/IMPRESSIONS.md"
   },
   "operationDetector": {
-    "status": "owner accepted lab v0.1.0; integration budget discussion, no merge yet",
+    "status": "owner accepted lab v0.1.0; integrated geography budget approved; story/logic discussion next",
     "map": "Forst Zinna virtual suitability checked for selected geographic candidates; physical access not approved",
     "sectorReserve": 5,
     "selection": "one static region per new run, unselected hidden/disabled; separate target zone budget",
@@ -753,7 +753,7 @@
     "qflValidation": "owner report stage 9, 5/5, empty bag, reward 1; accepted 18.12.2026",
     "zoneBudget": "15 B + 2 C validated; all 5 layouts within 200 m",
     "finalInventory": "Engineer takes artifact, assembled map and detector; Curator symbolic reward once; approved 18.12.2026",
-    "next": "Owner chooses integration baseline and budget strategy, then technical questions and regression/QFL before new integrated version.",
+    "next": "Confirm baseline v0.6.5 and sequence of old storyline + NPC3, then technical activity/navigation budget and QFL acceptance before integrated JSON.",
     "version": "0.1.0",
     "path": "TRAINING/OPERATION_DETECTOR/IMPORTS/operation-detector-v0.1.0.json",
     "import": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/OPERATION_DETECTOR/IMPORTS/operation-detector-v0.1.0.json",
@@ -761,6 +761,24 @@
     "verified": "validateQuest zero; 2 Ink dialogs zero errors/warnings; 5/5 seeded reducer complete, cancel/reentry, abandon/reaccept, save roundtrip and cleanup, final inventory empty/reward 1",
     "release": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/OPERATION_DETECTOR/VERSIONS/v0.1.0/RELEASE.md",
     "ownerAcceptance": "18.12.2026: owner reported tested, all satisfactory; details of lab run not attached in this turn",
-    "integrationBudgetAudit": "Echo v0.6.5 has 100 B: 35 named, 58 numbered (31 in active draw pool, 27 outside), 3 anomalies, 4 hint regions. Detector 10 matching existing named locations + 5 new regions; 100+5-5=100 if reuse confirmed; 78 if all 27 inactive numbered removed. Activities already 50/50; choose 3 numbered nav slots if 3 new sequential activities. Existing v0.6.5 not fully accepted; confirm baseline. No imports changed."
+    "integrationBudgetAudit": "Echo v0.6.5 has 100 B: 35 named, 58 numbered (31 in active draw pool, 27 outside), 3 anomalies, 4 hint regions. Detector 10 matching existing named locations + 5 new regions; 100+5-5=100 if reuse confirmed; 78 if all 27 inactive numbered removed. Activities already 50/50; choose 3 numbered nav slots if 3 new sequential activities. Existing v0.6.5 not fully accepted; confirm baseline. No imports changed.",
+    "approvedBudget": {
+      "total": 79,
+      "free": 21,
+      "named": 35,
+      "numberedCommon": 21,
+      "numberedTargets": 10,
+      "anomalies": 3,
+      "searchRegions": 10,
+      "regionSizeM": [
+        200,
+        200
+      ],
+      "npcNamedPercent": 100,
+      "commonNamedPercent": 75,
+      "engineerFragmentsNumberedPercent": 100,
+      "oldHintRegions": "replace four; regression and actual geometry verification pending"
+    },
+    "integrationPlan": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/OPERATION_DETECTOR/INTEGRATION_PLAN.md"
   }
 }
