@@ -209,7 +209,8 @@
     "latestChangeValidationSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2004-quest-game-scenarios-to-quest-game-editor-change-validation.md",
     "latestInboundResearch": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261209-2241-trip-group-assistant-to-quest-game-scenarios-wherigo-research-handoff.md",
     "latestMapCatalogLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1100-quest-game-scenarios-to-quest-game-map-catalog-editor.md",
-    "latestMapCatalogSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1117-quest-game-scenarios-to-quest-game-map-catalog-layers-identity.md"
+    "latestMapCatalogSupplement": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261210-1117-quest-game-scenarios-to-quest-game-map-catalog-layers-identity.md",
+    "latestDynamicTaskTargetLetter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0950-quest-game-scenarios-to-quest-game-dynamic-task-target.md"
   },
   "legacyNodeRed": {
     "prototype": {
@@ -779,6 +780,7 @@
       "engineerFragmentsNumberedPercent": 100,
       "oldHintRegions": "replace four; regression and actual geometry verification pending"
     },
-    "integrationPlan": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/OPERATION_DETECTOR/INTEGRATION_PLAN.md"
+    "integrationPlan": "https://github.com/yashynvalerii-dev/quest-game-scenarios-private/blob/main/TRAINING/OPERATION_DETECTOR/INTEGRATION_PLAN.md",
+    "navigationArchitectureRequest": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0950-quest-game-scenarios-to-quest-game-dynamic-task-target.md"
   }
 }
