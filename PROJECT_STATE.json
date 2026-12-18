@@ -177,7 +177,8 @@
       "navigationEquipment": "R-25: built-in PDA GPS tracker and edge focus indicator; separate fictional Bluetooth thermal/sound modules in backpack gated by applicable active task; automatically select highest compatible supported generation via scenario logic. Native hand-held receiver separate (D-079/D-085). Existing detector combines hotcold and sound; independent channels/configurable LED scale pending lead assessment. No engine changes.",
       "detectorRange": "R-26: validate maximum distance from all accessible search-area points to actual hidden goal, all allowed seeding/generation combinations; hotcold project maximum 150m, combined detector 200m (beep saturation ~229m); other profiles independently verified. Do not equate area radius with maximum distance. Block invalid layouts. D-082 signal not disabled outside sector.",
       "doubleWarning": "R-00/R-26: on any proposed canonical-rule violation warn when first identified with alternatives; if owner insists warn again after technical review before implementation/release, require explicit separate approval for permissible documented exception; no bypass of engine/safety/no-workaround limits.",
-      "navigationPrototypeStage": "R-25 clarification 2026-12-18: current fixed hotcold and combined detector are experimental prototypes in lore. Generational product lines only after flexible native profiles exist; R-26 remains mandatory. Mail: https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0636-quest-game-scenarios-to-quest-game-prototype-detector-generations.md"
+      "navigationPrototypeStage": "R-25 clarification 2026-12-18: current fixed hotcold and combined detector are experimental prototypes in lore. Generational product lines only after flexible native profiles exist; R-26 remains mandatory. Mail: https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0636-quest-game-scenarios-to-quest-game-prototype-detector-generations.md",
+      "singleActiveStoryActivity": "R-21 clarification 2026-12-18: temporary one active storyline activity for Echo Perimeter and standalone episodes including Operation Detector, until native D-057 focus map accepted and owner reconsiders. Next after explicit submission; refusal cleans up, not success. No global ban on parallel activities."
     }
   },
   "communication": {
@@ -743,6 +744,7 @@
     "letter": "https://github.com/yashynvalerii-dev/dev-hub/blob/main/messages/20261218-0716-quest-game-scenarios-to-quest-game-d052-search-sector-candidates.md",
     "integration": "Echo Perimeter NPC 3 unlocked after Scientist NPC 2 submission; separate acceptance and budget review before merging",
     "warning": "R-26 first warning: prior Echo Perimeter versions use 100 zones, verify total budget and reuse before integration; no workaround",
-    "budgetPolicy": "Owner-approved Forst Zinna authoring: prioritize identified/named OSM candidates, numbered candidates reserve; recalculate static import zone budget before build and integration, include five region zones plus necessary targets, preserve required existing roles and meet 100 declared zone limit. Reuse compatible places where valid; no runtime dynamic zone creation."
+    "budgetPolicy": "Owner-approved Forst Zinna authoring: prioritize identified/named OSM candidates, numbered candidates reserve; recalculate static import zone budget before build and integration, include five region zones plus necessary targets, preserve required existing roles and meet 100 declared zone limit. Reuse compatible places where valid; no runtime dynamic zone creation.",
+    "activityPolicy": "one active storyline activity (R-21) until D-057 dynamic focus map"
   }
 }
