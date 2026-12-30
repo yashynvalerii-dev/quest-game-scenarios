@@ -27,12 +27,12 @@
    "area": "Аэродром Brand",
    "author": "claude",
    "status": "lab",
-   "version": "0.99.29 · 2",
+   "version": "0.99.29 · 3",
    "updated": "2026-12-30",
    "questId": "q-whats-new-2-brand",
-   "questTitle": "Что нового · v0.99.26–29 · аэродром Brand · деревня",
+   "questTitle": "Что нового · v0.99.26–29 · аэродром Brand · деревня (испр.)",
    "file": "items/whats-new-2-brand/quest.json",
-   "bytes": 16468
+   "bytes": 16730
   },
   {
    "slug": "echo-cycles-brand",
