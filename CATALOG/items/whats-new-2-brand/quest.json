@@ -2,7 +2,7 @@
  "format": "quest-game/scenario",
  "formatVersion": 2,
  "id": "q-whats-new-2-brand",
- "title": "Что нового · v0.99.26–29 · аэродром Brand",
+ "title": "Что нового · v0.99.26–29 · аэродром Brand · деревня",
  "status": "draft",
  "settings": {
   "scoring": "none",
@@ -18,7 +18,7 @@
   {
    "id": "main",
    "title": "Что нового",
-   "start": "t1",
+   "start": "t0",
    "main": true
   },
   {
@@ -30,10 +30,29 @@
  ],
  "nodes": [
   {
+   "id": "t0",
+   "type": "task",
+   "title": "Найти деревню",
+   "text": "Стоянка куратора где-то в деревне. Иди по стрелке.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
    "id": "t1",
    "type": "task",
-   "title": "Дойти: {zone:camp}",
-   "text": "Название места в карточке — сюжетное: сценарий назвал зону, карточка взяла имя сама. Раньше здесь было бы «Участок 1».",
+   "title": "Найти дом Куратора",
+   "text": "Куратор живёт в деревне, но где — не сказано. Подсказка: у дороги, северо-западнее школы. Можно наткнуться самому или спросить жителя.",
    "revision": 1,
    "activity": "main",
    "checks": {
@@ -158,6 +177,10 @@
  ],
  "edges": [
   {
+   "from": "t0",
+   "to": "t1"
+  },
+  {
    "from": "t1",
    "to": "t2"
   },
@@ -183,6 +206,20 @@
   }
  ],
  "zones": [
+  {
+   "id": "village",
+   "title": "Деревня",
+   "visible": false,
+   "invite": false,
+   "place": {
+    "kind": "circle",
+    "lat": 52.02604035,
+    "lon": 13.75835307,
+    "radiusM": 110,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   }
+  },
   {
    "id": "camp",
    "title": "Участок 1",
@@ -489,9 +526,53 @@
      ]
     }
    },
-   "visible": true,
+   "visible": false,
    "invite": false,
-   "dialog": "Я Куратор. Посмотри на карту: моё имя и название стоянки теперь одна метка в две строки, а не две подписи друг на друге.\n-> END"
+   "dialog": "Нашёл меня? Посмотри на карту: моё имя и название стоянки теперь одна метка в две строки, а не две подписи друг на друге.\n-> END"
+  },
+  {
+   "id": "local",
+   "title": "Житель",
+   "icon": "🧑‍🌾",
+   "place": {
+    "kind": "object",
+    "lat": 52.02615915,
+    "lon": 13.75733475,
+    "osm": "way/138623097",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0263748,
+        13.7571062
+       ],
+       [
+        52.0264153,
+        13.7573767
+       ],
+       [
+        52.0259435,
+        13.7575633
+       ],
+       [
+        52.025903,
+        13.7572928
+       ],
+       [
+        52.0263748,
+        13.7571062
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": true,
+   "dialog": "Куратора ищешь? Его стоянка у дороги, в сборном доме северо-западнее школы. Сейчас покажу.\n~ act(\"tell\")\n-> END"
   }
  ],
  "items": [
@@ -516,6 +597,6 @@
   }
  ],
  "script": {
-  "code": "\nvar CACHES = [{z: \"cache1\", t: \"k1\", name: \"Тайник «Ржавый»\", loot: false}, {z: \"cache2\", t: \"k2\", name: \"Тайник «Кварц-Север»\", loot: true}, {z: \"cache3\", t: \"k3\", name: \"Тайник «Сухой»\", loot: false}];\nfunction message(t, body, insight) { var o = {title: t, diary: true}; if (insight) o.insight = insight; popup(\"wn-msg\", body, o); }\nfunction step(n, t) { ask(\"s\" + n, t, [\"Готово\"]); }\nonStart(function () {\n  zoneTitle(\"camp\", \"Стоянка куратора «Перевал-Ветер»\"); showZone(\"camp\"); enableZone(\"camp\");\n  zoneTitle(\"beacon\", \"Сцена «Эхо»\"); hideZone(\"beacon\"); enableZone(\"beacon\");\n  CACHES.forEach(function (c) { zoneTitle(c.z, c.name); hideZone(c.z); disableZone(c.z); });\n  message(\"Что нового · v0.99.26–29\", \"Обзор исправлений после испытаний. 1) Панель режима разработчика теперь полоса под картой — карта не закрыта. 2) На карте у Куратора одна метка в две строки (имя и стоянка). 3) Карточка задания показывает сюжетное имя места. Дойди до стоянки.\", \"Дойти до стоянки куратора.\");\n});\nonEnter(\"camp\", function () {\n  if (!taskOpen(\"t1\")) return;\n  completeTask(\"t1\");\n  give(\"rcv\");\n  message(\"Приёмник у тебя\", \"Смотри на карточку задания: пока приёмник в рюкзаке, там «Возьми приёмник в руку». Возьми — и текст сам сменится (setTaskText). Убери — снова подскажет.\", \"Взять приёмник в руку.\");\n});\nonHand(\"rcv\", function () {\n  if (!taskOpen(\"t2\")) return;\n  if (inHand(\"rcv\")) setTaskText(\"t2\", \"Ориентируйся по уровню сигнала — маяк рядом, место — {zone:beacon}.\");\n  else setTaskText(\"t2\", \"Убрал приёмник? Возьми его снова, чтобы продолжить поиск.\");\n});\nonEnter(\"beacon\", function () {\n  if (!taskOpen(\"t2\") || !inHand(\"rcv\")) return;\n  completeTask(\"t2\");\n  startActivity(\"caches\");\n  CACHES.forEach(function (c) { showZone(c.z); enableZone(c.z); });\n  message(\"Маяк найден\", \"Теперь чек-лист: три тайника. У каждого внизу «Сейчас» кнопка «Обыскать» — вопрос сам прокрутится на экран. Пустой тайник отметится ❌ (пусто), полный — ✅ (найдено), но оба засчитаны.\", \"Обыскать три тайника.\");\n});\nCACHES.forEach(function (c) {\n  onEnter(c.z, function () { if (taskOpen(c.t)) setCommand(c.z, \"search\", {enabled: true}); });\n  onExit(c.z, function () { setCommand(c.z, \"search\", {enabled: false}); unask(\"ask-\" + c.z); });\n  onCommand(c.z, \"search\", function () { if (taskOpen(c.t)) ask(\"ask-\" + c.z, c.name + \": обыскать?\", [\"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: c.z}); });\n  onAnswer(\"ask-\" + c.z, function (a) {\n    if (a !== \"yes\" || !taskOpen(c.t)) return;\n    setStepResult(c.t, c.loot ? \"✅\" : \"❌\", c.loot ? \"найдено\" : \"пусто\");\n    setCommand(c.z, \"search\", {hidden: true}); hideZone(c.z);\n    completeTask(c.t);\n  });\n});\nonFinish(\"cEnd\", function () {\n  message(\"onFinish(«cEnd»)\", \"Это сообщение пришло из обработчика конкретного финала активности — раньше такой код давал ошибку.\", \"\");\n  step(1, \"Жест вниз: потяни экран сверху вниз — страница больше не перезагружается.\");\n});\nonAnswer(\"s1\", function () { step(2, \"Без связи: включи режим полёта и перезагрузи страницу — игра откроется из памяти телефона за пару секунд (после первого открытия v0.99.27 со связью). Выключи режим полёта.\"); });\nonAnswer(\"s2\", function () { step(3, \"Сетка на мелком масштабе: включи сетку Geohash в ⚙️ и сильно отдали карту — страница не зависает, сетка просто прячется.\"); });\nonAnswer(\"s3\", function () { completeTask(\"t3\"); });\n"
+  "code": "\nvar CACHES = [{z: \"cache1\", t: \"k1\", name: \"Тайник «Ржавый»\", loot: false}, {z: \"cache2\", t: \"k2\", name: \"Тайник «Кварц-Север»\", loot: true}, {z: \"cache3\", t: \"k3\", name: \"Тайник «Сухой»\", loot: false}];\nfunction message(t, body, insight) { var o = {title: t, diary: true}; if (insight) o.insight = insight; popup(\"wn-msg\", body, o); }\nfunction step(n, t) { ask(\"s\" + n, t, [\"Готово\"]); }\nonStart(function () {\n  showZone(\"village\"); enableZone(\"village\"); navigate(\"village\", \"arrow\", \"area\");\n  zoneTitle(\"camp\", \"Стоянка куратора «Перевал-Ветер»\"); hideZone(\"camp\"); enableZone(\"camp\");\n  zoneTitle(\"beacon\", \"Сцена «Эхо»\"); hideZone(\"beacon\"); enableZone(\"beacon\");\n  CACHES.forEach(function (c) { zoneTitle(c.z, c.name); hideZone(c.z); disableZone(c.z); });\n  message(\"Что нового · v0.99.26–29\", \"Обзор исправлений после испытаний. Панель режима разработчика — полоса под картой, карта не закрыта. Сначала найди деревню: Куратор живёт где-то в ней.\", \"Найти деревню.\");\n});\n// nested locations (STUDIO_GUIDE 3.11): the village first, the curator hidden in it — by chance, by the clue, or the local's word\nfunction found(how) {\n  if (get(\"found\")) return; set(\"found\", true);\n  show(\"NPC1\"); showZone(\"camp\"); navOff();\n  if (taskOpen(\"t1\")) setTaskText(\"t1\", \"Дом найден — {zone:camp}. Подойди к нему.\");\n  message(\"Дом найден\", how + \" На карте у Куратора теперь одна метка в две строки: имя и название стоянки (раньше они наезжали друг на друга).\", \"Дойти до стоянки.\");\n}\nonEnter(\"village\", function () {\n  if (!taskOpen(\"t0\")) return;\n  completeTask(\"t0\"); zoneTitle(\"village\", \"Деревня «Перевал»\"); show(\"local\"); navOff();\n  timer(\"lost\", 120);\n  message(\"Деревня «Перевал»\", \"Ты в деревне. Куратор живёт где-то здесь — осмотрись или расспроси жителя у школы. Смотри: карточка задания называет место сюжетным именем.\", \"Найти дом Куратора.\");\n});\nonTimer(\"lost\", function () { if (!get(\"found\")) message(\"Озарение\", \"Я хожу кругами. Надо спросить жителя — он у школы.\", \"Поговорить с жителем.\"); });\nfunction act(a) { if (a === \"tell\") found(\"Житель показал, где стоянка.\"); }\nonEnter(\"camp\", function () {\n  found(\"Ты сам наткнулся на нужный дом.\");\n  if (!taskOpen(\"t1\")) return;\n  completeTask(\"t1\");\n  give(\"rcv\");\n  message(\"Приёмник у тебя\", \"Смотри на карточку задания: пока приёмник в рюкзаке, там «Возьми приёмник в руку». Возьми — и текст сам сменится (setTaskText). Убери — снова подскажет.\", \"Взять приёмник в руку.\");\n});\nonHand(\"rcv\", function () {\n  if (!taskOpen(\"t2\")) return;\n  if (inHand(\"rcv\")) setTaskText(\"t2\", \"Ориентируйся по уровню сигнала — маяк рядом, место — {zone:beacon}.\");\n  else setTaskText(\"t2\", \"Убрал приёмник? Возьми его снова, чтобы продолжить поиск.\");\n});\nonEnter(\"beacon\", function () {\n  if (!taskOpen(\"t2\") || !inHand(\"rcv\")) return;\n  completeTask(\"t2\");\n  startActivity(\"caches\");\n  CACHES.forEach(function (c) { showZone(c.z); enableZone(c.z); });\n  message(\"Маяк найден\", \"Теперь чек-лист: три тайника. У каждого внизу «Сейчас» кнопка «Обыскать» — вопрос сам прокрутится на экран. Пустой тайник отметится ❌ (пусто), полный — ✅ (найдено), но оба засчитаны.\", \"Обыскать три тайника.\");\n});\nCACHES.forEach(function (c) {\n  onEnter(c.z, function () { if (taskOpen(c.t)) setCommand(c.z, \"search\", {enabled: true}); });\n  onExit(c.z, function () { setCommand(c.z, \"search\", {enabled: false}); unask(\"ask-\" + c.z); });\n  onCommand(c.z, \"search\", function () { if (taskOpen(c.t)) ask(\"ask-\" + c.z, c.name + \": обыскать?\", [\"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: c.z}); });\n  onAnswer(\"ask-\" + c.z, function (a) {\n    if (a !== \"yes\" || !taskOpen(c.t)) return;\n    setStepResult(c.t, c.loot ? \"✅\" : \"❌\", c.loot ? \"найдено\" : \"пусто\");\n    setCommand(c.z, \"search\", {hidden: true}); hideZone(c.z);\n    completeTask(c.t);\n  });\n});\nonFinish(\"cEnd\", function () {\n  message(\"onFinish(«cEnd»)\", \"Это сообщение пришло из обработчика конкретного финала активности — раньше такой код давал ошибку.\", \"\");\n  step(1, \"Жест вниз: потяни экран сверху вниз — страница больше не перезагружается.\");\n});\nonAnswer(\"s1\", function () { step(2, \"Без связи: включи режим полёта и перезагрузи страницу — игра откроется из памяти телефона за пару секунд (после первого открытия v0.99.27 со связью). Выключи режим полёта.\"); });\nonAnswer(\"s2\", function () { step(3, \"Сетка на мелком масштабе: включи сетку Geohash в ⚙️ и сильно отдали карту — страница не зависает, сетка просто прячется.\"); });\nonAnswer(\"s3\", function () { completeTask(\"t3\"); });\n"
  }
 }
