@@ -1,0 +1,521 @@
+{
+ "format": "quest-game/scenario",
+ "formatVersion": 2,
+ "id": "q-whats-new-2-brand",
+ "title": "Что нового · v0.99.26–29 · аэродром Brand",
+ "status": "draft",
+ "settings": {
+  "scoring": "none",
+  "mode": "self",
+  "contact": "https://t.me/ValeriiYashyn2",
+  "areas": [
+   "area-1_02km2"
+  ]
+ },
+ "vars": [],
+ "participants": [],
+ "activities": [
+  {
+   "id": "main",
+   "title": "Что нового",
+   "start": "t1",
+   "main": true
+  },
+  {
+   "id": "caches",
+   "title": "Три тайника",
+   "start": "k1",
+   "launch": "block"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "t1",
+   "type": "task",
+   "title": "Дойти: {zone:camp}",
+   "text": "Название места в карточке — сюжетное: сценарий назвал зону, карточка взяла имя сама. Раньше здесь было бы «Участок 1».",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t2",
+   "type": "task",
+   "title": "Маяк: {zone:beacon}",
+   "text": "Возьми приёмник из рюкзака в руку.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t3",
+   "type": "task",
+   "title": "Последние мелочи",
+   "text": "Вопросы с кнопкой «Готово».",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "mEnd",
+   "type": "finish",
+   "text": "Обзор v0.99.26–29 пройден.",
+   "activity": "main"
+  },
+  {
+   "id": "k1",
+   "type": "task",
+   "title": "{zone:cache1}",
+   "text": "Подойди и нажми «Обыскать».",
+   "revision": 1,
+   "activity": "caches",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "k2",
+   "type": "task",
+   "title": "{zone:cache2}",
+   "text": "Подойди и нажми «Обыскать».",
+   "revision": 1,
+   "activity": "caches",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "k3",
+   "type": "task",
+   "title": "{zone:cache3}",
+   "text": "Подойди и нажми «Обыскать».",
+   "revision": 1,
+   "activity": "caches",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "cEnd",
+   "type": "finish",
+   "text": "Все три тайника обысканы.",
+   "activity": "caches"
+  }
+ ],
+ "edges": [
+  {
+   "from": "t1",
+   "to": "t2"
+  },
+  {
+   "from": "t2",
+   "to": "t3"
+  },
+  {
+   "from": "t3",
+   "to": "mEnd"
+  },
+  {
+   "from": "k1",
+   "to": "k2"
+  },
+  {
+   "from": "k2",
+   "to": "k3"
+  },
+  {
+   "from": "k3",
+   "to": "cEnd"
+  }
+ ],
+ "zones": [
+  {
+   "id": "camp",
+   "title": "Участок 1",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644035,
+    "lon": 13.75815307,
+    "osm": "way/1324107102",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264857,
+        13.7580642
+       ],
+       [
+        52.0265058,
+        13.7581981
+       ],
+       [
+        52.026395,
+        13.758242
+       ],
+       [
+        52.0263749,
+        13.758108
+       ],
+       [
+        52.0264857,
+        13.7580642
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "beacon",
+   "title": "Участок 45",
+   "place": {
+    "kind": "object",
+    "lat": 52.02751315,
+    "lon": 13.7554221,
+    "osm": "way/165958129",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0273637,
+        13.7550048
+       ],
+       [
+        52.0275251,
+        13.7549396
+       ],
+       [
+        52.0276626,
+        13.7558394
+       ],
+       [
+        52.0275012,
+        13.7559046
+       ],
+       [
+        52.0273637,
+        13.7550048
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "demo-radio"
+  },
+  {
+   "id": "cache1",
+   "title": "Объект 31",
+   "place": {
+    "kind": "object",
+    "lat": 52.02579122,
+    "lon": 13.7565557,
+    "osm": "way/865263612",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0260476,
+        13.7565578
+       ],
+       [
+        52.0255682,
+        13.7567612
+       ],
+       [
+        52.0255348,
+        13.7565535
+       ],
+       [
+        52.0260143,
+        13.7563503
+       ],
+       [
+        52.0260476,
+        13.7565578
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "search",
+     "title": "Обыскать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "cache2",
+   "title": "Объект 42",
+   "place": {
+    "kind": "object",
+    "lat": 52.02764417,
+    "lon": 13.75847884,
+    "osm": "way/138621939",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0276098,
+        13.7579797
+       ],
+       [
+        52.0276317,
+        13.7581039
+       ],
+       [
+        52.0276728,
+        13.758337
+       ],
+       [
+        52.0277157,
+        13.7585805
+       ],
+       [
+        52.0277562,
+        13.7588099
+       ],
+       [
+        52.0277766,
+        13.7589258
+       ],
+       [
+        52.0276774,
+        13.758972
+       ],
+       [
+        52.0276577,
+        13.7588598
+       ],
+       [
+        52.0276155,
+        13.7586205
+       ],
+       [
+        52.0275736,
+        13.7583823
+       ],
+       [
+        52.0275324,
+        13.7581489
+       ],
+       [
+        52.0275107,
+        13.7580258
+       ],
+       [
+        52.0276098,
+        13.7579797
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "search",
+     "title": "Обыскать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "cache3",
+   "title": "Объект 33",
+   "place": {
+    "kind": "object",
+    "lat": 52.0277065,
+    "lon": 13.7576263,
+    "osm": "way/138621930",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0274655,
+        13.7576574
+       ],
+       [
+        52.0279223,
+        13.7574494
+       ],
+       [
+        52.0279475,
+        13.7575951
+       ],
+       [
+        52.0274907,
+        13.7578033
+       ],
+       [
+        52.0274655,
+        13.7576574
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "search",
+     "title": "Обыскать",
+     "on": false
+    }
+   ]
+  }
+ ],
+ "characters": [
+  {
+   "id": "NPC1",
+   "title": "Куратор",
+   "icon": "🧭",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644035,
+    "lon": 13.75815307,
+    "osm": "way/1324107102",
+    "radiusM": 12,
+    "playerRadiusM": 10,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264857,
+        13.7580642
+       ],
+       [
+        52.0265058,
+        13.7581981
+       ],
+       [
+        52.026395,
+        13.758242
+       ],
+       [
+        52.0263749,
+        13.758108
+       ],
+       [
+        52.0264857,
+        13.7580642
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": true,
+   "invite": false,
+   "dialog": "Я Куратор. Посмотри на карту: моё имя и название стоянки теперь одна метка в две строки, а не две подписи друг на друге.\n-> END"
+  }
+ ],
+ "items": [
+  {
+   "id": "receiver",
+   "title": "Приёмник",
+   "icon": "📟",
+   "wear": "hand",
+   "sensor": {
+    "tag": "demo-radio",
+    "range": 300,
+    "label": "сигнал"
+   },
+   "text": "Возьми в руку: сигнал включается сам."
+  },
+  {
+   "id": "rcv",
+   "of": "receiver",
+   "start": {
+    "where": "nowhere"
+   }
+  }
+ ],
+ "script": {
+  "code": "\nvar CACHES = [{z: \"cache1\", t: \"k1\", name: \"Тайник «Ржавый»\", loot: false}, {z: \"cache2\", t: \"k2\", name: \"Тайник «Кварц-Север»\", loot: true}, {z: \"cache3\", t: \"k3\", name: \"Тайник «Сухой»\", loot: false}];\nfunction message(t, body, insight) { var o = {title: t, diary: true}; if (insight) o.insight = insight; popup(\"wn-msg\", body, o); }\nfunction step(n, t) { ask(\"s\" + n, t, [\"Готово\"]); }\nonStart(function () {\n  zoneTitle(\"camp\", \"Стоянка куратора «Перевал-Ветер»\"); showZone(\"camp\"); enableZone(\"camp\");\n  zoneTitle(\"beacon\", \"Сцена «Эхо»\"); hideZone(\"beacon\"); enableZone(\"beacon\");\n  CACHES.forEach(function (c) { zoneTitle(c.z, c.name); hideZone(c.z); disableZone(c.z); });\n  message(\"Что нового · v0.99.26–29\", \"Обзор исправлений после испытаний. 1) Панель режима разработчика теперь полоса под картой — карта не закрыта. 2) На карте у Куратора одна метка в две строки (имя и стоянка). 3) Карточка задания показывает сюжетное имя места. Дойди до стоянки.\", \"Дойти до стоянки куратора.\");\n});\nonEnter(\"camp\", function () {\n  if (!taskOpen(\"t1\")) return;\n  completeTask(\"t1\");\n  give(\"rcv\");\n  message(\"Приёмник у тебя\", \"Смотри на карточку задания: пока приёмник в рюкзаке, там «Возьми приёмник в руку». Возьми — и текст сам сменится (setTaskText). Убери — снова подскажет.\", \"Взять приёмник в руку.\");\n});\nonHand(\"rcv\", function () {\n  if (!taskOpen(\"t2\")) return;\n  if (inHand(\"rcv\")) setTaskText(\"t2\", \"Ориентируйся по уровню сигнала — маяк рядом, место — {zone:beacon}.\");\n  else setTaskText(\"t2\", \"Убрал приёмник? Возьми его снова, чтобы продолжить поиск.\");\n});\nonEnter(\"beacon\", function () {\n  if (!taskOpen(\"t2\") || !inHand(\"rcv\")) return;\n  completeTask(\"t2\");\n  startActivity(\"caches\");\n  CACHES.forEach(function (c) { showZone(c.z); enableZone(c.z); });\n  message(\"Маяк найден\", \"Теперь чек-лист: три тайника. У каждого внизу «Сейчас» кнопка «Обыскать» — вопрос сам прокрутится на экран. Пустой тайник отметится ❌ (пусто), полный — ✅ (найдено), но оба засчитаны.\", \"Обыскать три тайника.\");\n});\nCACHES.forEach(function (c) {\n  onEnter(c.z, function () { if (taskOpen(c.t)) setCommand(c.z, \"search\", {enabled: true}); });\n  onExit(c.z, function () { setCommand(c.z, \"search\", {enabled: false}); unask(\"ask-\" + c.z); });\n  onCommand(c.z, \"search\", function () { if (taskOpen(c.t)) ask(\"ask-\" + c.z, c.name + \": обыскать?\", [\"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: c.z}); });\n  onAnswer(\"ask-\" + c.z, function (a) {\n    if (a !== \"yes\" || !taskOpen(c.t)) return;\n    setStepResult(c.t, c.loot ? \"✅\" : \"❌\", c.loot ? \"найдено\" : \"пусто\");\n    setCommand(c.z, \"search\", {hidden: true}); hideZone(c.z);\n    completeTask(c.t);\n  });\n});\nonFinish(\"cEnd\", function () {\n  message(\"onFinish(«cEnd»)\", \"Это сообщение пришло из обработчика конкретного финала активности — раньше такой код давал ошибку.\", \"\");\n  step(1, \"Жест вниз: потяни экран сверху вниз — страница больше не перезагружается.\");\n});\nonAnswer(\"s1\", function () { step(2, \"Без связи: включи режим полёта и перезагрузи страницу — игра откроется из памяти телефона за пару секунд (после первого открытия v0.99.27 со связью). Выключи режим полёта.\"); });\nonAnswer(\"s2\", function () { step(3, \"Сетка на мелком масштабе: включи сетку Geohash в ⚙️ и сильно отдали карту — страница не зависает, сетка просто прячется.\"); });\nonAnswer(\"s3\", function () { completeTask(\"t3\"); });\n"
+ }
+}

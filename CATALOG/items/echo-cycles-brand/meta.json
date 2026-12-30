@@ -1,0 +1,12 @@
+{
+ "slug": "echo-cycles-brand",
+ "title": "Эхо периметра · замкнутые циклы",
+ "icon": "📡",
+ "description": "Куратор, Учёный и Инженер: маяк по приёмнику, сборка прибора, детектор аномалий. Подсказки по сетке Geohash в два уровня.",
+ "section": "quest",
+ "area": "Аэродром Brand",
+ "author": "claude",
+ "status": "field",
+ "version": "0.2.0",
+ "updated": "2026-12-27"
+}

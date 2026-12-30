@@ -1,0 +1,6236 @@
+{
+ "format": "quest-game/scenario",
+ "formatVersion": 2,
+ "id": "q-echo-cycle01-brand",
+ "title": "Эхо периметра · замкнутые циклы · аэродром Brand v0.2.0",
+ "status": "draft",
+ "settings": {
+  "scoring": "fixed",
+  "contact": "https://t.me/ValeriiYashyn2",
+  "mode": "self",
+  "random": "run",
+  "areas": [
+   "area-1_02km2"
+  ]
+ },
+ "vars": [
+  {
+   "id": "interference",
+   "kind": "number",
+   "initial": 0
+  },
+  {
+   "id": "coins",
+   "kind": "number",
+   "initial": 0
+  }
+ ],
+ "participants": [],
+ "nodes": [
+  {
+   "id": "nav0-0-goal",
+   "activity": "nav0-0",
+   "type": "task",
+   "title": "Найти Куратора",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135246352"
+   }
+  },
+  {
+   "id": "nav0-0-end",
+   "type": "finish",
+   "activity": "nav0-0",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav0-1-goal",
+   "activity": "nav0-1",
+   "type": "task",
+   "title": "Найти Куратора",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135246355"
+   }
+  },
+  {
+   "id": "nav0-1-end",
+   "type": "finish",
+   "activity": "nav0-1",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav0-2-goal",
+   "activity": "nav0-2",
+   "type": "task",
+   "title": "Найти Куратора",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135246359"
+   }
+  },
+  {
+   "id": "nav0-2-end",
+   "type": "finish",
+   "activity": "nav0-2",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav0-3-goal",
+   "activity": "nav0-3",
+   "type": "task",
+   "title": "Найти Куратора",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135246376"
+   }
+  },
+  {
+   "id": "nav0-3-end",
+   "type": "finish",
+   "activity": "nav0-3",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav0-4-goal",
+   "activity": "nav0-4",
+   "type": "task",
+   "title": "Найти Куратора",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135246402"
+   }
+  },
+  {
+   "id": "nav0-4-end",
+   "type": "finish",
+   "activity": "nav0-4",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav1-0-goal",
+   "activity": "nav1-0",
+   "type": "task",
+   "title": "Найти Учёного",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135246410"
+   }
+  },
+  {
+   "id": "nav1-0-end",
+   "type": "finish",
+   "activity": "nav1-0",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav1-1-goal",
+   "activity": "nav1-1",
+   "type": "task",
+   "title": "Найти Учёного",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135247863"
+   }
+  },
+  {
+   "id": "nav1-1-end",
+   "type": "finish",
+   "activity": "nav1-1",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav1-2-goal",
+   "activity": "nav1-2",
+   "type": "task",
+   "title": "Найти Учёного",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135247870"
+   }
+  },
+  {
+   "id": "nav1-2-end",
+   "type": "finish",
+   "activity": "nav1-2",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav1-3-goal",
+   "activity": "nav1-3",
+   "type": "task",
+   "title": "Найти Учёного",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-233102003"
+   }
+  },
+  {
+   "id": "nav1-3-end",
+   "type": "finish",
+   "activity": "nav1-3",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav1-4-goal",
+   "activity": "nav1-4",
+   "type": "task",
+   "title": "Найти Учёного",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-233102025"
+   }
+  },
+  {
+   "id": "nav1-4-end",
+   "type": "finish",
+   "activity": "nav1-4",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav2-0-goal",
+   "activity": "nav2-0",
+   "type": "task",
+   "title": "Найти Инженера",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-233102029"
+   }
+  },
+  {
+   "id": "nav2-0-end",
+   "type": "finish",
+   "activity": "nav2-0",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav2-1-goal",
+   "activity": "nav2-1",
+   "type": "task",
+   "title": "Найти Инженера",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-233102070"
+   }
+  },
+  {
+   "id": "nav2-1-end",
+   "type": "finish",
+   "activity": "nav2-1",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav2-2-goal",
+   "activity": "nav2-2",
+   "type": "task",
+   "title": "Найти Инженера",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135246384"
+   }
+  },
+  {
+   "id": "nav2-2-end",
+   "type": "finish",
+   "activity": "nav2-2",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav2-3-goal",
+   "activity": "nav2-3",
+   "type": "task",
+   "title": "Найти Инженера",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-135246385"
+   }
+  },
+  {
+   "id": "nav2-3-end",
+   "type": "finish",
+   "activity": "nav2-3",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "nav2-4-goal",
+   "activity": "nav2-4",
+   "type": "task",
+   "title": "Найти Инженера",
+   "text": "Подойди к персонажу.",
+   "revision": 1,
+   "show": {
+    "mode": "map-point"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "gps",
+      "confirm": "Я на месте"
+     }
+    ]
+   },
+   "place": {
+    "kind": "zone",
+    "zone": "hist-way-294195009"
+   }
+  },
+  {
+   "id": "nav2-4-end",
+   "type": "finish",
+   "activity": "nav2-4",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "c-find",
+   "activity": "story-c",
+   "type": "task",
+   "title": "Найти тайник",
+   "text": "Тайник отмечен на карте.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c-lock",
+   "activity": "story-c",
+   "type": "task",
+   "title": "Взломать тайник",
+   "text": "Реши головоломку.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c-take",
+   "activity": "story-c",
+   "type": "task",
+   "title": "Забрать приёмник",
+   "text": "Забери содержимое.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c-hand",
+   "activity": "story-c",
+   "type": "task",
+   "title": "Взять приёмник в руку",
+   "text": "Открой рюкзак и возьми приёмник в руку.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c-hunt",
+   "activity": "story-c",
+   "type": "task",
+   "title": "Найти маяк по сигналу",
+   "text": "Следи за сигналом. Если не получается, обратись к Куратору.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c-beacon",
+   "activity": "story-c",
+   "type": "task",
+   "title": "Забрать маяк",
+   "text": "Подтверди взятие.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c-back",
+   "activity": "story-c",
+   "type": "task",
+   "title": "Вернуться к Куратору",
+   "text": "Следуй к Куратору.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c-submit",
+   "activity": "story-c",
+   "type": "task",
+   "title": "Сдать маяк и приёмник",
+   "text": "Поговори с Куратором.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "story-c-end",
+   "type": "finish",
+   "activity": "story-c",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "s-cache",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Обыскать пять объектов",
+   "text": "Любой порядок. GPS-трекер рекомендует одну из оставшихся целей.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-check",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Проверить находки у Учёного",
+   "text": "Вернись к Учёному.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-return",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Вернуть чужие вещи",
+   "text": "Верни два предмета в исходный тайник.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-report",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Доложить Учёному",
+   "text": "Вернись к Учёному.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-buy",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Купить исправную деталь",
+   "text": "Куратор продаст её за 40 монет.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-assemble",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Собрать прибор",
+   "text": "Вернись к Учёному.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-deploy",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Установить прибор",
+   "text": "Отмечена аномалия.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-wait",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Дождаться окончания исследования",
+   "text": "Исследование длится 180 секунд.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-retrieve",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Забрать прибор",
+   "text": "Вернись к месту исследования.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-vanish",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Доложить об исчезновении",
+   "text": "Вернись к Учёному.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-tune",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Настроить приёмник",
+   "text": "Настрой по листу через рюкзак.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-hunt",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Найти прибор по сигналу",
+   "text": "Возьми приёмник в руку.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-take",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Забрать прибор",
+   "text": "Подойди с приёмником в руке.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s-submit",
+   "activity": "story-s",
+   "type": "task",
+   "title": "Сдать результаты Учёному",
+   "text": "Сдай прибор, лист и приёмник.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "story-s-end",
+   "type": "finish",
+   "activity": "story-s",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  },
+  {
+   "id": "e1",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Найти фрагмент карты №1",
+   "text": "Следуй GPS-трекеру. Обыщи тайник.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Найти фрагмент карты №2",
+   "text": "Следуй GPS-трекеру. Обыщи тайник.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Найти фрагмент карты №3",
+   "text": "Следуй GPS-трекеру. Обыщи тайник.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Найти фрагмент карты №4",
+   "text": "Следуй GPS-трекеру. Обыщи тайник.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Найти фрагмент карты №5",
+   "text": "Следуй GPS-трекеру. Обыщи тайник.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e-map",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Собрать карту у Инженера",
+   "text": "Сдай пять фрагментов.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e-survey",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Обследовать район",
+   "text": "Район отмечен на карте.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e-report",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Доложить Инженеру",
+   "text": "Расскажи о помехах.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e-detector",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Получить детектор",
+   "text": "Взять у Инженера.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e-hunt",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Найти источник",
+   "text": "Держи карту и детектор в рюкзаке.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e-take",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Забрать неизвестный объект",
+   "text": "Подтверди взятие.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e-submit",
+   "activity": "story-e",
+   "type": "task",
+   "title": "Сдать результаты Инженеру",
+   "text": "Передай объект, карту и детектор.",
+   "revision": 1,
+   "show": {
+    "mode": "text"
+   },
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   }
+  },
+  {
+   "id": "story-e-end",
+   "type": "finish",
+   "activity": "story-e",
+   "result": "done",
+   "ends": false,
+   "text": "Выполнено."
+  }
+ ],
+ "edges": [
+  {
+   "from": "nav0-0-goal",
+   "to": "nav0-0-end"
+  },
+  {
+   "from": "nav0-1-goal",
+   "to": "nav0-1-end"
+  },
+  {
+   "from": "nav0-2-goal",
+   "to": "nav0-2-end"
+  },
+  {
+   "from": "nav0-3-goal",
+   "to": "nav0-3-end"
+  },
+  {
+   "from": "nav0-4-goal",
+   "to": "nav0-4-end"
+  },
+  {
+   "from": "nav1-0-goal",
+   "to": "nav1-0-end"
+  },
+  {
+   "from": "nav1-1-goal",
+   "to": "nav1-1-end"
+  },
+  {
+   "from": "nav1-2-goal",
+   "to": "nav1-2-end"
+  },
+  {
+   "from": "nav1-3-goal",
+   "to": "nav1-3-end"
+  },
+  {
+   "from": "nav1-4-goal",
+   "to": "nav1-4-end"
+  },
+  {
+   "from": "nav2-0-goal",
+   "to": "nav2-0-end"
+  },
+  {
+   "from": "nav2-1-goal",
+   "to": "nav2-1-end"
+  },
+  {
+   "from": "nav2-2-goal",
+   "to": "nav2-2-end"
+  },
+  {
+   "from": "nav2-3-goal",
+   "to": "nav2-3-end"
+  },
+  {
+   "from": "nav2-4-goal",
+   "to": "nav2-4-end"
+  },
+  {
+   "from": "c-find",
+   "to": "c-lock"
+  },
+  {
+   "from": "c-lock",
+   "to": "c-take"
+  },
+  {
+   "from": "c-take",
+   "to": "c-hand"
+  },
+  {
+   "from": "c-hand",
+   "to": "c-hunt"
+  },
+  {
+   "from": "c-hunt",
+   "to": "c-beacon"
+  },
+  {
+   "from": "c-beacon",
+   "to": "c-back"
+  },
+  {
+   "from": "c-back",
+   "to": "c-submit"
+  },
+  {
+   "from": "c-submit",
+   "to": "story-c-end"
+  },
+  {
+   "from": "s-cache",
+   "to": "s-check"
+  },
+  {
+   "from": "s-check",
+   "to": "s-return"
+  },
+  {
+   "from": "s-return",
+   "to": "s-report"
+  },
+  {
+   "from": "s-report",
+   "to": "s-buy"
+  },
+  {
+   "from": "s-buy",
+   "to": "s-assemble"
+  },
+  {
+   "from": "s-assemble",
+   "to": "s-deploy"
+  },
+  {
+   "from": "s-deploy",
+   "to": "s-wait"
+  },
+  {
+   "from": "s-wait",
+   "to": "s-retrieve"
+  },
+  {
+   "from": "s-retrieve",
+   "to": "s-vanish"
+  },
+  {
+   "from": "s-vanish",
+   "to": "s-tune"
+  },
+  {
+   "from": "s-tune",
+   "to": "s-hunt"
+  },
+  {
+   "from": "s-hunt",
+   "to": "s-take"
+  },
+  {
+   "from": "s-take",
+   "to": "s-submit"
+  },
+  {
+   "from": "s-submit",
+   "to": "story-s-end"
+  },
+  {
+   "from": "e1",
+   "to": "e2"
+  },
+  {
+   "from": "e2",
+   "to": "e3"
+  },
+  {
+   "from": "e3",
+   "to": "e4"
+  },
+  {
+   "from": "e4",
+   "to": "e5"
+  },
+  {
+   "from": "e5",
+   "to": "e-map"
+  },
+  {
+   "from": "e-map",
+   "to": "e-survey"
+  },
+  {
+   "from": "e-survey",
+   "to": "e-report"
+  },
+  {
+   "from": "e-report",
+   "to": "e-detector"
+  },
+  {
+   "from": "e-detector",
+   "to": "e-hunt"
+  },
+  {
+   "from": "e-hunt",
+   "to": "e-take"
+  },
+  {
+   "from": "e-take",
+   "to": "e-submit"
+  },
+  {
+   "from": "e-submit",
+   "to": "story-e-end"
+  }
+ ],
+ "zones": [
+  {
+   "id": "hist-node-2414434111",
+   "title": "Башня",
+   "place": {
+    "kind": "circle",
+    "lat": 52.0280531,
+    "lon": 13.7598173,
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-node-4771566489",
+   "title": "Дымовая труба №1",
+   "place": {
+    "kind": "circle",
+    "lat": 52.0278522,
+    "lon": 13.7607349,
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-node-8643005634",
+   "title": "Мачта №1",
+   "place": {
+    "kind": "circle",
+    "lat": 52.0304951,
+    "lon": 13.7555117,
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-node-8643005635",
+   "title": "Мачта №2",
+   "place": {
+    "kind": "circle",
+    "lat": 52.0305821,
+    "lon": 13.7557812,
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246352",
+   "title": "Однокомнатное панельное здание №1",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644035,
+    "lon": 13.75815307,
+    "osm": "way/1324107102",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264857,
+        13.7580642
+       ],
+       [
+        52.0265058,
+        13.7581981
+       ],
+       [
+        52.026395,
+        13.758242
+       ],
+       [
+        52.0263749,
+        13.758108
+       ],
+       [
+        52.0264857,
+        13.7580642
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246355",
+   "title": "Раздвижной сборный павильон №1",
+   "place": {
+    "kind": "object",
+    "lat": 52.02629525,
+    "lon": 13.7578803,
+    "osm": "way/1324107101",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264246,
+        13.7577541
+       ],
+       [
+        52.0264461,
+        13.7578855
+       ],
+       [
+        52.0261659,
+        13.7580066
+       ],
+       [
+        52.0261444,
+        13.757875
+       ],
+       [
+        52.0264246,
+        13.7577541
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246359",
+   "title": "Раздвижной сборный павильон №2",
+   "place": {
+    "kind": "object",
+    "lat": 52.02707003,
+    "lon": 13.7574773,
+    "osm": "way/165958104",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0269563,
+        13.7572035
+       ],
+       [
+        52.0270861,
+        13.757148
+       ],
+       [
+        52.0271838,
+        13.7577511
+       ],
+       [
+        52.0270539,
+        13.7578066
+       ],
+       [
+        52.0269563,
+        13.7572035
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246376",
+   "title": "Однокомнатное панельное здание №2",
+   "place": {
+    "kind": "object",
+    "lat": 52.0275547,
+    "lon": 13.7570669,
+    "osm": "way/223572277",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0277319,
+        13.756883
+       ],
+       [
+        52.0273453,
+        13.7570369
+       ],
+       [
+        52.0273775,
+        13.7572508
+       ],
+       [
+        52.0277641,
+        13.7570969
+       ],
+       [
+        52.0277319,
+        13.756883
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246384",
+   "title": "Водопроводная станция №1",
+   "place": {
+    "kind": "object",
+    "lat": 52.02830793,
+    "lon": 13.75160113,
+    "osm": "way/865263618",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0284532,
+        13.7520169
+       ],
+       [
+        52.0283079,
+        13.7520812
+       ],
+       [
+        52.0281627,
+        13.7511961
+       ],
+       [
+        52.0283079,
+        13.7511103
+       ],
+       [
+        52.0284532,
+        13.7520169
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246385",
+   "title": "Водопроводная станция №2",
+   "place": {
+    "kind": "object",
+    "lat": 52.0289275,
+    "lon": 13.75265955,
+    "osm": "way/165958091",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0287753,
+        13.752249
+       ],
+       [
+        52.0289287,
+        13.7521803
+       ],
+       [
+        52.0290797,
+        13.7530701
+       ],
+       [
+        52.0289263,
+        13.7531388
+       ],
+       [
+        52.0287753,
+        13.752249
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246396",
+   "title": "Котельная",
+   "place": {
+    "kind": "object",
+    "lat": 52.0296969,
+    "lon": 13.7532402,
+    "osm": "way/165958086",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0294345,
+        13.7534355
+       ],
+       [
+        52.02941,
+        13.7532912
+       ],
+       [
+        52.0299593,
+        13.7530449
+       ],
+       [
+        52.0299838,
+        13.7531892
+       ],
+       [
+        52.0294345,
+        13.7534355
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246402",
+   "title": "Душевые",
+   "place": {
+    "kind": "object",
+    "lat": 52.02919821,
+    "lon": 13.75568307,
+    "osm": "way/138623101",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0294068,
+        13.75544
+       ],
+       [
+        52.0294477,
+        13.7556896
+       ],
+       [
+        52.0292872,
+        13.7557591
+       ],
+       [
+        52.0291497,
+        13.7558187
+       ],
+       [
+        52.0289816,
+        13.7558914
+       ],
+       [
+        52.0289407,
+        13.7556418
+       ],
+       [
+        52.0291738,
+        13.7555409
+       ],
+       [
+        52.0294068,
+        13.75544
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246410",
+   "title": "Театр / кинотеатр",
+   "place": {
+    "kind": "object",
+    "lat": 52.02865425,
+    "lon": 13.75701185,
+    "osm": "way/1377271827",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0286249,
+        13.7569891
+       ],
+       [
+        52.0286356,
+        13.7570552
+       ],
+       [
+        52.0286836,
+        13.7570346
+       ],
+       [
+        52.0286729,
+        13.7569685
+       ],
+       [
+        52.0286249,
+        13.7569891
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247863",
+   "title": "Кухня",
+   "place": {
+    "kind": "object",
+    "lat": 52.02579122,
+    "lon": 13.7565557,
+    "osm": "way/865263612",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0260476,
+        13.7565578
+       ],
+       [
+        52.0255682,
+        13.7567612
+       ],
+       [
+        52.0255348,
+        13.7565535
+       ],
+       [
+        52.0260143,
+        13.7563503
+       ],
+       [
+        52.0260476,
+        13.7565578
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247870",
+   "title": "Столовая",
+   "place": {
+    "kind": "object",
+    "lat": 52.02630698,
+    "lon": 13.75562235,
+    "osm": "way/865263614",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264479,
+        13.7556453
+       ],
+       [
+        52.0261891,
+        13.75575
+       ],
+       [
+        52.026166,
+        13.7555994
+       ],
+       [
+        52.0264249,
+        13.7554947
+       ],
+       [
+        52.0264479,
+        13.7556453
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135248672",
+   "title": "Бассейн №1",
+   "place": {
+    "kind": "object",
+    "lat": 52.02917232,
+    "lon": 13.75830902,
+    "osm": "way/138621926",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0290646,
+        13.7580249
+       ],
+       [
+        52.0291794,
+        13.7579754
+       ],
+       [
+        52.0292801,
+        13.7585932
+       ],
+       [
+        52.0291652,
+        13.7586426
+       ],
+       [
+        52.0290646,
+        13.7580249
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-213894350",
+   "title": "Бассейн №2",
+   "place": {
+    "kind": "object",
+    "lat": 52.02864518,
+    "lon": 13.75662825,
+    "osm": "way/223572283",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0288108,
+        13.7564387
+       ],
+       [
+        52.0284437,
+        13.756594
+       ],
+       [
+        52.0284796,
+        13.7568178
+       ],
+       [
+        52.0288466,
+        13.7566625
+       ],
+       [
+        52.0288108,
+        13.7564387
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-233102003",
+   "title": "Проекторная открытого кинотеатра",
+   "place": {
+    "kind": "object",
+    "lat": 52.02785558,
+    "lon": 13.75520632,
+    "osm": "way/165958123",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027707,
+        13.7548662
+       ],
+       [
+        52.0278587,
+        13.754805
+       ],
+       [
+        52.0278716,
+        13.7548896
+       ],
+       [
+        52.0279961,
+        13.7557048
+       ],
+       [
+        52.0278445,
+        13.755766
+       ],
+       [
+        52.027707,
+        13.7548662
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-233102025",
+   "title": "Сцена / экран открытого кинотеатра",
+   "place": {
+    "kind": "object",
+    "lat": 52.02751315,
+    "lon": 13.7554221,
+    "osm": "way/165958129",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0273637,
+        13.7550048
+       ],
+       [
+        52.0275251,
+        13.7549396
+       ],
+       [
+        52.0276626,
+        13.7558394
+       ],
+       [
+        52.0275012,
+        13.7559046
+       ],
+       [
+        52.0273637,
+        13.7550048
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-233102029",
+   "title": "Теплица",
+   "place": {
+    "kind": "object",
+    "lat": 52.02729125,
+    "lon": 13.75415277,
+    "osm": "way/165958087",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0272953,
+        13.7546348
+       ],
+       [
+        52.0271466,
+        13.7537319
+       ],
+       [
+        52.0272873,
+        13.7536707
+       ],
+       [
+        52.0274358,
+        13.7545737
+       ],
+       [
+        52.0272953,
+        13.7546348
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-233102070",
+   "title": "Детская школа",
+   "place": {
+    "kind": "object",
+    "lat": 52.02615915,
+    "lon": 13.75733475,
+    "osm": "way/138623097",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0263748,
+        13.7571062
+       ],
+       [
+        52.0264153,
+        13.7573767
+       ],
+       [
+        52.0259435,
+        13.7575633
+       ],
+       [
+        52.025903,
+        13.7572928
+       ],
+       [
+        52.0263748,
+        13.7571062
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-233102295",
+   "title": "Дымовая труба №2",
+   "place": {
+    "kind": "object",
+    "lat": 52.0267019,
+    "lon": 13.752044,
+    "osm": "way/138623191",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.026606,
+        13.7520168
+       ],
+       [
+        52.0267433,
+        13.7519008
+       ],
+       [
+        52.0267978,
+        13.7520712
+       ],
+       [
+        52.0266605,
+        13.7521872
+       ],
+       [
+        52.026606,
+        13.7520168
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-294194972",
+   "title": "Дамба №1",
+   "place": {
+    "kind": "circle",
+    "lat": 52.030395,
+    "lon": 13.7578898,
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-294194974",
+   "title": "Дамба №2",
+   "place": {
+    "kind": "circle",
+    "lat": 52.0304718,
+    "lon": 13.7581508,
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-294194977",
+   "title": "Дамба №3",
+   "place": {
+    "kind": "circle",
+    "lat": 52.0303265,
+    "lon": 13.757791,
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-294194979",
+   "title": "Дамба №4",
+   "place": {
+    "kind": "circle",
+    "lat": 52.0305754,
+    "lon": 13.7577499,
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-294194989",
+   "title": "Бывшее полицейское помещение",
+   "place": {
+    "kind": "object",
+    "lat": 52.02900082,
+    "lon": 13.75730585,
+    "osm": "way/138621931",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0290081,
+        13.7569761
+       ],
+       [
+        52.0291081,
+        13.7575861
+       ],
+       [
+        52.0289935,
+        13.7576356
+       ],
+       [
+        52.0288936,
+        13.7570256
+       ],
+       [
+        52.0290081,
+        13.7569761
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-294194990",
+   "title": "Бывшее помещение заключения",
+   "place": {
+    "kind": "object",
+    "lat": 52.02874078,
+    "lon": 13.75739395,
+    "osm": "way/138621937",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.028738,
+        13.7570996
+       ],
+       [
+        52.0288333,
+        13.757647
+       ],
+       [
+        52.0287436,
+        13.7576883
+       ],
+       [
+        52.0286482,
+        13.7571409
+       ],
+       [
+        52.028738,
+        13.7570996
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-294195009",
+   "title": "Сауна",
+   "place": {
+    "kind": "object",
+    "lat": 52.02873892,
+    "lon": 13.7588937,
+    "osm": "way/138621928",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0289765,
+        13.7587038
+       ],
+       [
+        52.0290031,
+        13.7588641
+       ],
+       [
+        52.0285013,
+        13.7590835
+       ],
+       [
+        52.0284748,
+        13.7589234
+       ],
+       [
+        52.0289765,
+        13.7587038
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-332858819",
+   "title": "Резервуар воды №1",
+   "place": {
+    "kind": "object",
+    "lat": 52.02959082,
+    "lon": 13.75272102,
+    "osm": "way/165958088",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0293355,
+        13.752958
+       ],
+       [
+        52.0292968,
+        13.7527303
+       ],
+       [
+        52.0298462,
+        13.7524841
+       ],
+       [
+        52.0298848,
+        13.7527117
+       ],
+       [
+        52.0293355,
+        13.752958
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-332858820",
+   "title": "Резервуар воды №2",
+   "place": {
+    "kind": "object",
+    "lat": 52.03009329,
+    "lon": 13.75213536,
+    "osm": "way/149174862",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0301512,
+        13.7519376
+       ],
+       [
+        52.0300212,
+        13.7519975
+       ],
+       [
+        52.0300756,
+        13.7523101
+       ],
+       [
+        52.0302057,
+        13.7522502
+       ],
+       [
+        52.0302398,
+        13.7524462
+       ],
+       [
+        52.0300277,
+        13.7525437
+       ],
+       [
+        52.0299065,
+        13.7518476
+       ],
+       [
+        52.0301186,
+        13.75175
+       ],
+       [
+        52.0301512,
+        13.7519376
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-460870035",
+   "title": "Руины — место обитания летучих мышей",
+   "place": {
+    "kind": "object",
+    "lat": 52.02634243,
+    "lon": 13.75164725,
+    "osm": "way/138623193",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0261131,
+        13.7517232
+       ],
+       [
+        52.0265344,
+        13.7514297
+       ],
+       [
+        52.0265718,
+        13.7515713
+       ],
+       [
+        52.0261504,
+        13.7518648
+       ],
+       [
+        52.0261131,
+        13.7517232
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-932355553",
+   "title": "Одноместное бомбоубежище",
+   "place": {
+    "kind": "object",
+    "lat": 52.02925842,
+    "lon": 13.7560148,
+    "osm": "way/165958126",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0293668,
+        13.7562086
+       ],
+       [
+        52.02923,
+        13.7562728
+       ],
+       [
+        52.0291497,
+        13.7558187
+       ],
+       [
+        52.0292872,
+        13.7557591
+       ],
+       [
+        52.0293668,
+        13.7562086
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-932409201",
+   "title": "Дымовая труба №3",
+   "place": {
+    "kind": "object",
+    "lat": 52.02618195,
+    "lon": 13.7536182,
+    "osm": "way/165958114",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0259456,
+        13.7538108
+       ],
+       [
+        52.0259176,
+        13.7536277
+       ],
+       [
+        52.0264183,
+        13.7534256
+       ],
+       [
+        52.0264463,
+        13.7536087
+       ],
+       [
+        52.0259456,
+        13.7538108
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-1372700249",
+   "title": "Мост",
+   "place": {
+    "kind": "object",
+    "lat": 52.02948455,
+    "lon": 13.75206205,
+    "osm": "way/165958101",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0297409,
+        13.751831
+       ],
+       [
+        52.0297775,
+        13.7520468
+       ],
+       [
+        52.0292282,
+        13.7522931
+       ],
+       [
+        52.0291916,
+        13.7520773
+       ],
+       [
+        52.0297409,
+        13.751831
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246362",
+   "title": "6",
+   "place": {
+    "kind": "object",
+    "lat": 52.0303848,
+    "lon": 13.75485369,
+    "osm": "way/217656911",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0304066,
+        13.7547969
+       ],
+       [
+        52.0304113,
+        13.7549025
+       ],
+       [
+        52.0303966,
+        13.7549037
+       ],
+       [
+        52.0303938,
+        13.7548812
+       ],
+       [
+        52.0303491,
+        13.7548908
+       ],
+       [
+        52.0303424,
+        13.7548277
+       ],
+       [
+        52.0303905,
+        13.7548257
+       ],
+       [
+        52.0303881,
+        13.754801
+       ],
+       [
+        52.0304066,
+        13.7547969
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246366",
+   "title": "9",
+   "place": {
+    "kind": "object",
+    "lat": 52.02713612,
+    "lon": 13.75656662,
+    "osm": "way/165958138",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0274003,
+        13.7563194
+       ],
+       [
+        52.0274407,
+        13.7565466
+       ],
+       [
+        52.0268719,
+        13.7568137
+       ],
+       [
+        52.0268316,
+        13.7565868
+       ],
+       [
+        52.0274003,
+        13.7563194
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246368",
+   "title": "10",
+   "place": {
+    "kind": "object",
+    "lat": 52.0269641,
+    "lon": 13.75264397,
+    "osm": "way/138623192",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0270385,
+        13.7524514
+       ],
+       [
+        52.027104,
+        13.7526424
+       ],
+       [
+        52.0268897,
+        13.7528366
+       ],
+       [
+        52.0268242,
+        13.7526455
+       ],
+       [
+        52.0270385,
+        13.7524514
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246371",
+   "title": "12",
+   "place": {
+    "kind": "object",
+    "lat": 52.0280882,
+    "lon": 13.75685518,
+    "osm": "way/223572269",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0282553,
+        13.7566727
+       ],
+       [
+        52.0278884,
+        13.7568161
+       ],
+       [
+        52.0279211,
+        13.7570376
+       ],
+       [
+        52.028288,
+        13.7568943
+       ],
+       [
+        52.0282553,
+        13.7566727
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246374",
+   "title": "14",
+   "place": {
+    "kind": "object",
+    "lat": 52.02681365,
+    "lon": 13.75341175,
+    "osm": "way/165958081",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0266363,
+        13.7533861
+       ],
+       [
+        52.026963,
+        13.7532543
+       ],
+       [
+        52.026991,
+        13.7534374
+       ],
+       [
+        52.0266643,
+        13.7535692
+       ],
+       [
+        52.0266363,
+        13.7533861
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246378",
+   "title": "15",
+   "place": {
+    "kind": "object",
+    "lat": 52.0287114,
+    "lon": 13.7513888,
+    "osm": "way/165958119",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0285599,
+        13.7509824
+       ],
+       [
+        52.0287133,
+        13.7509137
+       ],
+       [
+        52.0288629,
+        13.7517952
+       ],
+       [
+        52.0287095,
+        13.7518639
+       ],
+       [
+        52.0285599,
+        13.7509824
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246380",
+   "title": "17",
+   "place": {
+    "kind": "object",
+    "lat": 52.02808485,
+    "lon": 13.75851768,
+    "osm": "way/165958133",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0282928,
+        13.7583494
+       ],
+       [
+        52.0283168,
+        13.7584979
+       ],
+       [
+        52.0278769,
+        13.7586859
+       ],
+       [
+        52.0278529,
+        13.7585375
+       ],
+       [
+        52.0282928,
+        13.7583494
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246388",
+   "title": "19",
+   "place": {
+    "kind": "object",
+    "lat": 52.0293965,
+    "lon": 13.7514701,
+    "osm": "way/165958085",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0296576,
+        13.7512672
+       ],
+       [
+        52.0296847,
+        13.7514267
+       ],
+       [
+        52.0291354,
+        13.751673
+       ],
+       [
+        52.0291083,
+        13.7515135
+       ],
+       [
+        52.0296576,
+        13.7512672
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246390",
+   "title": "21",
+   "place": {
+    "kind": "object",
+    "lat": 52.02902477,
+    "lon": 13.7546182,
+    "osm": "way/165958120",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0292624,
+        13.7543837
+       ],
+       [
+        52.0293001,
+        13.7546305
+       ],
+       [
+        52.0287921,
+        13.7548527
+       ],
+       [
+        52.0287445,
+        13.7546059
+       ],
+       [
+        52.0292624,
+        13.7543837
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246395",
+   "title": "22",
+   "place": {
+    "kind": "object",
+    "lat": 52.02851107,
+    "lon": 13.7528544,
+    "osm": "way/865263617",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0286566,
+        13.7532529
+       ],
+       [
+        52.0285118,
+        13.7523909
+       ],
+       [
+        52.0283655,
+        13.7524559
+       ],
+       [
+        52.0285104,
+        13.7533179
+       ],
+       [
+        52.0286566,
+        13.7532529
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246397",
+   "title": "23",
+   "place": {
+    "kind": "object",
+    "lat": 52.02847523,
+    "lon": 13.7575058,
+    "osm": "way/138621938",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0284764,
+        13.7572043
+       ],
+       [
+        52.0285711,
+        13.757764
+       ],
+       [
+        52.028474,
+        13.7578073
+       ],
+       [
+        52.0283794,
+        13.7572476
+       ],
+       [
+        52.0284764,
+        13.7572043
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246406",
+   "title": "29",
+   "place": {
+    "kind": "object",
+    "lat": 52.0288633,
+    "lon": 13.75814757,
+    "osm": "way/138621934",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0287731,
+        13.7578863
+       ],
+       [
+        52.0288631,
+        13.757848
+       ],
+       [
+        52.0289535,
+        13.7584088
+       ],
+       [
+        52.0288635,
+        13.7584472
+       ],
+       [
+        52.0287731,
+        13.7578863
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246407",
+   "title": "30",
+   "place": {
+    "kind": "object",
+    "lat": 52.03015733,
+    "lon": 13.75494765,
+    "osm": "way/165958089",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0302039,
+        13.754849
+       ],
+       [
+        52.0302093,
+        13.7550388
+       ],
+       [
+        52.0301108,
+        13.7550463
+       ],
+       [
+        52.0301053,
+        13.7548565
+       ],
+       [
+        52.0302039,
+        13.754849
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135246408",
+   "title": "31",
+   "place": {
+    "kind": "object",
+    "lat": 52.03029273,
+    "lon": 13.7553613,
+    "osm": "way/217656883",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0303531,
+        13.7553002
+       ],
+       [
+        52.0303568,
+        13.7554117
+       ],
+       [
+        52.0302323,
+        13.7554224
+       ],
+       [
+        52.0302287,
+        13.7553109
+       ],
+       [
+        52.0303531,
+        13.7553002
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247829",
+   "title": "32",
+   "place": {
+    "kind": "object",
+    "lat": 52.02852668,
+    "lon": 13.7559615,
+    "osm": "way/138623096",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0287845,
+        13.7557162
+       ],
+       [
+        52.0288254,
+        13.7559658
+       ],
+       [
+        52.0282689,
+        13.7562068
+       ],
+       [
+        52.0282279,
+        13.7559572
+       ],
+       [
+        52.0287845,
+        13.7557162
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247839",
+   "title": "33",
+   "place": {
+    "kind": "object",
+    "lat": 52.0277065,
+    "lon": 13.7576263,
+    "osm": "way/138621930",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0274655,
+        13.7576574
+       ],
+       [
+        52.0279223,
+        13.7574494
+       ],
+       [
+        52.0279475,
+        13.7575951
+       ],
+       [
+        52.0274907,
+        13.7578033
+       ],
+       [
+        52.0274655,
+        13.7576574
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247846",
+   "title": "35",
+   "place": {
+    "kind": "object",
+    "lat": 52.0282142,
+    "lon": 13.75513915,
+    "osm": "way/165958080",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0280747,
+        13.7547178
+       ],
+       [
+        52.0282162,
+        13.7546607
+       ],
+       [
+        52.0283537,
+        13.7555605
+       ],
+       [
+        52.0282122,
+        13.7556176
+       ],
+       [
+        52.0280747,
+        13.7547178
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247853",
+   "title": "38",
+   "place": {
+    "kind": "object",
+    "lat": 52.02633298,
+    "lon": 13.75475255,
+    "osm": "way/165958117",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.026568,
+        13.7545513
+       ],
+       [
+        52.0265987,
+        13.7547517
+       ],
+       [
+        52.0260979,
+        13.7549538
+       ],
+       [
+        52.0260673,
+        13.7547534
+       ],
+       [
+        52.026568,
+        13.7545513
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247858",
+   "title": "39",
+   "place": {
+    "kind": "object",
+    "lat": 52.02722875,
+    "lon": 13.7583562,
+    "osm": "way/138621925",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0271178,
+        13.7580868
+       ],
+       [
+        52.027245,
+        13.7580331
+       ],
+       [
+        52.0273397,
+        13.7586256
+       ],
+       [
+        52.0272125,
+        13.7586793
+       ],
+       [
+        52.0271178,
+        13.7580868
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247880",
+   "title": "42",
+   "place": {
+    "kind": "object",
+    "lat": 52.02764417,
+    "lon": 13.75847884,
+    "osm": "way/138621939",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0276098,
+        13.7579797
+       ],
+       [
+        52.0276317,
+        13.7581039
+       ],
+       [
+        52.0276728,
+        13.758337
+       ],
+       [
+        52.0277157,
+        13.7585805
+       ],
+       [
+        52.0277562,
+        13.7588099
+       ],
+       [
+        52.0277766,
+        13.7589258
+       ],
+       [
+        52.0276774,
+        13.758972
+       ],
+       [
+        52.0276577,
+        13.7588598
+       ],
+       [
+        52.0276155,
+        13.7586205
+       ],
+       [
+        52.0275736,
+        13.7583823
+       ],
+       [
+        52.0275324,
+        13.7581489
+       ],
+       [
+        52.0275107,
+        13.7580258
+       ],
+       [
+        52.0276098,
+        13.7579797
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247889",
+   "title": "43",
+   "place": {
+    "kind": "object",
+    "lat": 52.02784015,
+    "lon": 13.7562643,
+    "osm": "way/165958109",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0280893,
+        13.7560225
+       ],
+       [
+        52.0281303,
+        13.7562721
+       ],
+       [
+        52.027591,
+        13.7565061
+       ],
+       [
+        52.02755,
+        13.7562565
+       ],
+       [
+        52.0280893,
+        13.7560225
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135247891",
+   "title": "45",
+   "place": {
+    "kind": "object",
+    "lat": 52.0257378,
+    "lon": 13.75587978,
+    "osm": "way/865263613",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0260011,
+        13.7558731
+       ],
+       [
+        52.0255125,
+        13.7560876
+       ],
+       [
+        52.0254795,
+        13.7558838
+       ],
+       [
+        52.0259581,
+        13.7556746
+       ],
+       [
+        52.0260011,
+        13.7558731
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135248668",
+   "title": "47",
+   "place": {
+    "kind": "object",
+    "lat": 52.02859623,
+    "lon": 13.7582636,
+    "osm": "way/138621935",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0285979,
+        13.7579662
+       ],
+       [
+        52.0286865,
+        13.7585223
+       ],
+       [
+        52.0285945,
+        13.758561
+       ],
+       [
+        52.028506,
+        13.7580049
+       ],
+       [
+        52.0285979,
+        13.7579662
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135251189",
+   "title": "48",
+   "place": {
+    "kind": "object",
+    "lat": 52.02693763,
+    "lon": 13.75534195,
+    "osm": "way/865263615",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0272355,
+        13.7553205
+       ],
+       [
+        52.027186,
+        13.7551059
+       ],
+       [
+        52.0266381,
+        13.7553688
+       ],
+       [
+        52.0266909,
+        13.7555726
+       ],
+       [
+        52.0272355,
+        13.7553205
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-135251190",
+   "title": "49",
+   "place": {
+    "kind": "object",
+    "lat": 52.02639055,
+    "lon": 13.7562888,
+    "osm": "way/865263611",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0265589,
+        13.756329
+       ],
+       [
+        52.0262585,
+        13.7564578
+       ],
+       [
+        52.0262189,
+        13.7562593
+       ],
+       [
+        52.0265259,
+        13.7561091
+       ],
+       [
+        52.0265589,
+        13.756329
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-213894390",
+   "title": "52",
+   "place": {
+    "kind": "object",
+    "lat": 52.02814447,
+    "lon": 13.75774797,
+    "osm": "way/138621924",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0282488,
+        13.7580815
+       ],
+       [
+        52.028161,
+        13.7581211
+       ],
+       [
+        52.0280401,
+        13.7574145
+       ],
+       [
+        52.028128,
+        13.7573748
+       ],
+       [
+        52.0282488,
+        13.7580815
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-213894421",
+   "title": "53",
+   "place": {
+    "kind": "object",
+    "lat": 52.02622645,
+    "lon": 13.75695763,
+    "osm": "way/865263616",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0263981,
+        13.7569751
+       ],
+       [
+        52.0260875,
+        13.7571224
+       ],
+       [
+        52.0260548,
+        13.7569401
+       ],
+       [
+        52.0263654,
+        13.7567929
+       ],
+       [
+        52.0263981,
+        13.7569751
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-233102005",
+   "title": "59",
+   "place": {
+    "kind": "object",
+    "lat": 52.02712727,
+    "lon": 13.75598998,
+    "osm": "way/865263610",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0273084,
+        13.7560171
+       ],
+       [
+        52.0269806,
+        13.7561649
+       ],
+       [
+        52.0269461,
+        13.7559628
+       ],
+       [
+        52.027274,
+        13.7558151
+       ],
+       [
+        52.0273084,
+        13.7560171
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-233102008",
+   "title": "61",
+   "place": {
+    "kind": "object",
+    "lat": 52.0277625,
+    "lon": 13.75296255,
+    "osm": "way/166002450",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0278749,
+        13.7530108
+       ],
+       [
+        52.0276811,
+        13.7530975
+       ],
+       [
+        52.0276501,
+        13.7529143
+       ],
+       [
+        52.0278439,
+        13.7528276
+       ],
+       [
+        52.0278749,
+        13.7530108
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-233102010",
+   "title": "62",
+   "place": {
+    "kind": "object",
+    "lat": 52.0301642,
+    "lon": 13.75289348,
+    "osm": "way/149174851",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0300662,
+        13.7527595
+       ],
+       [
+        52.03021,
+        13.7526991
+       ],
+       [
+        52.0302622,
+        13.7530274
+       ],
+       [
+        52.0301184,
+        13.7530879
+       ],
+       [
+        52.0300662,
+        13.7527595
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hist-way-233102016",
+   "title": "65",
+   "place": {
+    "kind": "object",
+    "lat": 52.0298458,
+    "lon": 13.75423775,
+    "osm": "way/165958100",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0301139,
+        13.7540012
+       ],
+       [
+        52.0301509,
+        13.7542382
+       ],
+       [
+        52.0295777,
+        13.7544743
+       ],
+       [
+        52.0295407,
+        13.7542373
+       ],
+       [
+        52.0301139,
+        13.7540012
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "fz-radio",
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "zone1",
+   "title": "Волна",
+   "place": {
+    "radiusM": 50,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "kind": "object",
+    "lat": 52.0280458,
+    "lon": 13.7551116,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0279005,
+        13.7545509
+       ],
+       [
+        52.0283655,
+        13.7557282
+       ],
+       [
+        52.0282985,
+        13.7557971
+       ],
+       [
+        52.0282435,
+        13.7558551
+       ],
+       [
+        52.0277785,
+        13.7546778
+       ],
+       [
+        52.0278335,
+        13.7546209
+       ],
+       [
+        52.0279005,
+        13.7545509
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "zone2",
+   "title": "Кварц",
+   "place": {
+    "radiusM": 50,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "kind": "object",
+    "lat": 52.0286869,
+    "lon": 13.7537092,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0288208,
+        13.7533745
+       ],
+       [
+        52.0291598,
+        13.7536344
+       ],
+       [
+        52.0291858,
+        13.7538602
+       ],
+       [
+        52.0292548,
+        13.7540201
+       ],
+       [
+        52.0291088,
+        13.754204
+       ],
+       [
+        52.0289848,
+        13.7543159
+       ],
+       [
+        52.0288568,
+        13.7543719
+       ],
+       [
+        52.0280948,
+        13.7539092
+       ],
+       [
+        52.0281388,
+        13.7536644
+       ],
+       [
+        52.0282088,
+        13.7535814
+       ],
+       [
+        52.0282118,
+        13.7533326
+       ],
+       [
+        52.0282888,
+        13.7531017
+       ],
+       [
+        52.0284818,
+        13.7531847
+       ],
+       [
+        52.0288208,
+        13.7533745
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "zone3",
+   "title": "Иней",
+   "place": {
+    "radiusM": 50,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "kind": "object",
+    "lat": 52.0270083,
+    "lon": 13.754715,
+    "shape": {
+     "type": "line",
+     "path": [
+      [
+       52.0267553,
+       13.7543412
+      ],
+      [
+       52.0269323,
+       13.7541514
+      ],
+      [
+       52.0273883,
+       13.7552756
+      ],
+      [
+       52.0272103,
+       13.7554655
+      ],
+      [
+       52.0267553,
+       13.7543412
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "interact",
+     "title": "Взаимодействовать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "sector1",
+   "title": "Район поиска 1",
+   "place": {
+    "kind": "object",
+    "lat": 52.027130126953125,
+    "lon": 13.756256103515625,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0257568359375,
+        13.7548828125
+       ],
+       [
+        52.0257568359375,
+        13.75762939453125
+       ],
+       [
+        52.02850341796875,
+        13.75762939453125
+       ],
+       [
+        52.02850341796875,
+        13.7548828125
+       ],
+       [
+        52.0257568359375,
+        13.7548828125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "sector2",
+   "title": "Район поиска 2",
+   "place": {
+    "kind": "object",
+    "lat": 52.02919006347656,
+    "lon": 13.75762939453125,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.02850341796875,
+        13.756256103515625
+       ],
+       [
+        52.02850341796875,
+        13.759002685546875
+       ],
+       [
+        52.029876708984375,
+        13.759002685546875
+       ],
+       [
+        52.029876708984375,
+        13.756256103515625
+       ],
+       [
+        52.02850341796875,
+        13.756256103515625
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "sector3",
+   "title": "Район поиска 3",
+   "place": {
+    "kind": "object",
+    "lat": 52.02850341796875,
+    "lon": 13.753509521484375,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027130126953125,
+        13.75213623046875
+       ],
+       [
+        52.027130126953125,
+        13.7548828125
+       ],
+       [
+        52.029876708984375,
+        13.7548828125
+       ],
+       [
+        52.029876708984375,
+        13.75213623046875
+       ],
+       [
+        52.027130126953125,
+        13.75213623046875
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "sector4",
+   "title": "Район поиска 4",
+   "place": {
+    "kind": "object",
+    "lat": 52.027130126953125,
+    "lon": 13.759002685546875,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0257568359375,
+        13.75762939453125
+       ],
+       [
+        52.0257568359375,
+        13.7603759765625
+       ],
+       [
+        52.02850341796875,
+        13.7603759765625
+       ],
+       [
+        52.02850341796875,
+        13.75762939453125
+       ],
+       [
+        52.0257568359375,
+        13.75762939453125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "sector5",
+   "title": "Район поиска 5",
+   "place": {
+    "kind": "object",
+    "lat": 52.02781677246094,
+    "lon": 13.756256103515625,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027130126953125,
+        13.7548828125
+       ],
+       [
+        52.027130126953125,
+        13.75762939453125
+       ],
+       [
+        52.02850341796875,
+        13.75762939453125
+       ],
+       [
+        52.02850341796875,
+        13.7548828125
+       ],
+       [
+        52.027130126953125,
+        13.7548828125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "sector6",
+   "title": "Район поиска 6",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644348144531,
+    "lon": 13.75762939453125,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0257568359375,
+        13.756256103515625
+       ],
+       [
+        52.0257568359375,
+        13.759002685546875
+       ],
+       [
+        52.027130126953125,
+        13.759002685546875
+       ],
+       [
+        52.027130126953125,
+        13.756256103515625
+       ],
+       [
+        52.0257568359375,
+        13.756256103515625
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "sector7",
+   "title": "Район поиска 7",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644348144531,
+    "lon": 13.75213623046875,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0257568359375,
+        13.750762939453125
+       ],
+       [
+        52.0257568359375,
+        13.753509521484375
+       ],
+       [
+        52.027130126953125,
+        13.753509521484375
+       ],
+       [
+        52.027130126953125,
+        13.750762939453125
+       ],
+       [
+        52.0257568359375,
+        13.750762939453125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "sector8",
+   "title": "Район поиска 8",
+   "place": {
+    "kind": "object",
+    "lat": 52.03056335449219,
+    "lon": 13.7548828125,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.029876708984375,
+        13.753509521484375
+       ],
+       [
+        52.029876708984375,
+        13.756256103515625
+       ],
+       [
+        52.03125,
+        13.756256103515625
+       ],
+       [
+        52.03125,
+        13.753509521484375
+       ],
+       [
+        52.029876708984375,
+        13.753509521484375
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "sector9",
+   "title": "Район поиска 9",
+   "place": {
+    "kind": "object",
+    "lat": 52.02781677246094,
+    "lon": 13.75762939453125,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027130126953125,
+        13.756256103515625
+       ],
+       [
+        52.027130126953125,
+        13.759002685546875
+       ],
+       [
+        52.02850341796875,
+        13.759002685546875
+       ],
+       [
+        52.02850341796875,
+        13.756256103515625
+       ],
+       [
+        52.027130126953125,
+        13.756256103515625
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "sector10",
+   "title": "Район поиска 10",
+   "place": {
+    "kind": "object",
+    "lat": 52.03056335449219,
+    "lon": 13.7548828125,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.029876708984375,
+        13.753509521484375
+       ],
+       [
+        52.029876708984375,
+        13.756256103515625
+       ],
+       [
+        52.03125,
+        13.756256103515625
+       ],
+       [
+        52.03125,
+        13.753509521484375
+       ],
+       [
+        52.029876708984375,
+        13.753509521484375
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zbzm",
+   "title": "Сектор bzm",
+   "place": {
+    "kind": "object",
+    "lat": 52.02781677246094,
+    "lon": 13.751449584960938,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027130126953125,
+        13.750762939453125
+       ],
+       [
+        52.027130126953125,
+        13.75213623046875
+       ],
+       [
+        52.02850341796875,
+        13.75213623046875
+       ],
+       [
+        52.02850341796875,
+        13.750762939453125
+       ],
+       [
+        52.027130126953125,
+        13.750762939453125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zbzn",
+   "title": "Сектор bzn",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644348144531,
+    "lon": 13.752822875976562,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0257568359375,
+        13.75213623046875
+       ],
+       [
+        52.0257568359375,
+        13.753509521484375
+       ],
+       [
+        52.027130126953125,
+        13.753509521484375
+       ],
+       [
+        52.027130126953125,
+        13.75213623046875
+       ],
+       [
+        52.0257568359375,
+        13.75213623046875
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zbzr",
+   "title": "Сектор bzr",
+   "place": {
+    "kind": "object",
+    "lat": 52.02781677246094,
+    "lon": 13.754196166992188,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027130126953125,
+        13.753509521484375
+       ],
+       [
+        52.027130126953125,
+        13.7548828125
+       ],
+       [
+        52.02850341796875,
+        13.7548828125
+       ],
+       [
+        52.02850341796875,
+        13.753509521484375
+       ],
+       [
+        52.027130126953125,
+        13.753509521484375
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zbzw",
+   "title": "Сектор bzw",
+   "place": {
+    "kind": "object",
+    "lat": 52.02919006347656,
+    "lon": 13.752822875976562,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.02850341796875,
+        13.75213623046875
+       ],
+       [
+        52.02850341796875,
+        13.753509521484375
+       ],
+       [
+        52.029876708984375,
+        13.753509521484375
+       ],
+       [
+        52.029876708984375,
+        13.75213623046875
+       ],
+       [
+        52.02850341796875,
+        13.75213623046875
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zbzy",
+   "title": "Сектор bzy",
+   "place": {
+    "kind": "object",
+    "lat": 52.03056335449219,
+    "lon": 13.752822875976562,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.029876708984375,
+        13.75213623046875
+       ],
+       [
+        52.029876708984375,
+        13.753509521484375
+       ],
+       [
+        52.03125,
+        13.753509521484375
+       ],
+       [
+        52.03125,
+        13.75213623046875
+       ],
+       [
+        52.029876708984375,
+        13.75213623046875
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zbzz",
+   "title": "Сектор bzz",
+   "place": {
+    "kind": "object",
+    "lat": 52.03056335449219,
+    "lon": 13.754196166992188,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.029876708984375,
+        13.753509521484375
+       ],
+       [
+        52.029876708984375,
+        13.7548828125
+       ],
+       [
+        52.03125,
+        13.7548828125
+       ],
+       [
+        52.03125,
+        13.753509521484375
+       ],
+       [
+        52.029876708984375,
+        13.753509521484375
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zcp0",
+   "title": "Сектор cp0",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644348144531,
+    "lon": 13.755569458007812,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0257568359375,
+        13.7548828125
+       ],
+       [
+        52.0257568359375,
+        13.756256103515625
+       ],
+       [
+        52.027130126953125,
+        13.756256103515625
+       ],
+       [
+        52.027130126953125,
+        13.7548828125
+       ],
+       [
+        52.0257568359375,
+        13.7548828125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zcp1",
+   "title": "Сектор cp1",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644348144531,
+    "lon": 13.756942749023438,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0257568359375,
+        13.756256103515625
+       ],
+       [
+        52.0257568359375,
+        13.75762939453125
+       ],
+       [
+        52.027130126953125,
+        13.75762939453125
+       ],
+       [
+        52.027130126953125,
+        13.756256103515625
+       ],
+       [
+        52.0257568359375,
+        13.756256103515625
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zcp2",
+   "title": "Сектор cp2",
+   "place": {
+    "kind": "object",
+    "lat": 52.02781677246094,
+    "lon": 13.755569458007812,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027130126953125,
+        13.7548828125
+       ],
+       [
+        52.027130126953125,
+        13.756256103515625
+       ],
+       [
+        52.02850341796875,
+        13.756256103515625
+       ],
+       [
+        52.02850341796875,
+        13.7548828125
+       ],
+       [
+        52.027130126953125,
+        13.7548828125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zcp3",
+   "title": "Сектор cp3",
+   "place": {
+    "kind": "object",
+    "lat": 52.02781677246094,
+    "lon": 13.756942749023438,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027130126953125,
+        13.756256103515625
+       ],
+       [
+        52.027130126953125,
+        13.75762939453125
+       ],
+       [
+        52.02850341796875,
+        13.75762939453125
+       ],
+       [
+        52.02850341796875,
+        13.756256103515625
+       ],
+       [
+        52.027130126953125,
+        13.756256103515625
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zcp6",
+   "title": "Сектор cp6",
+   "place": {
+    "kind": "object",
+    "lat": 52.02781677246094,
+    "lon": 13.758316040039062,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027130126953125,
+        13.75762939453125
+       ],
+       [
+        52.027130126953125,
+        13.759002685546875
+       ],
+       [
+        52.02850341796875,
+        13.759002685546875
+       ],
+       [
+        52.02850341796875,
+        13.75762939453125
+       ],
+       [
+        52.027130126953125,
+        13.75762939453125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zcp8",
+   "title": "Сектор cp8",
+   "place": {
+    "kind": "object",
+    "lat": 52.02919006347656,
+    "lon": 13.755569458007812,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.02850341796875,
+        13.7548828125
+       ],
+       [
+        52.02850341796875,
+        13.756256103515625
+       ],
+       [
+        52.029876708984375,
+        13.756256103515625
+       ],
+       [
+        52.029876708984375,
+        13.7548828125
+       ],
+       [
+        52.02850341796875,
+        13.7548828125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zcpb",
+   "title": "Сектор cpb",
+   "place": {
+    "kind": "object",
+    "lat": 52.03056335449219,
+    "lon": 13.755569458007812,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.029876708984375,
+        13.7548828125
+       ],
+       [
+        52.029876708984375,
+        13.756256103515625
+       ],
+       [
+        52.03125,
+        13.756256103515625
+       ],
+       [
+        52.03125,
+        13.7548828125
+       ],
+       [
+        52.029876708984375,
+        13.7548828125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "gh-u31zcpd",
+   "title": "Сектор cpd",
+   "place": {
+    "kind": "object",
+    "lat": 52.02919006347656,
+    "lon": 13.758316040039062,
+    "radiusM": 1,
+    "playerRadiusM": 3,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.02850341796875,
+        13.75762939453125
+       ],
+       [
+        52.02850341796875,
+        13.759002685546875
+       ],
+       [
+        52.029876708984375,
+        13.759002685546875
+       ],
+       [
+        52.029876708984375,
+        13.75762939453125
+       ],
+       [
+        52.02850341796875,
+        13.75762939453125
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  }
+ ],
+ "characters": [
+  {
+   "id": "NPC1",
+   "title": "Куратор",
+   "icon": "🧭",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644035,
+    "lon": 13.75815307,
+    "osm": "way/1324107102",
+    "radiusM": 12,
+    "playerRadiusM": 10,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264857,
+        13.7580642
+       ],
+       [
+        52.0265058,
+        13.7581981
+       ],
+       [
+        52.026395,
+        13.758242
+       ],
+       [
+        52.0263749,
+        13.758108
+       ],
+       [
+        52.0264857,
+        13.7580642
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": true,
+   "dialog": "{mode():\n- 1: -> k1\n- 2: -> k2\n- 3: -> k3\n- 4: -> k4\n- 5: -> k5\n- 6: -> k6\n- else: -> other\n}\n=== k1 ===\nЗови меня {curatorName()}. Я твой куратор и торговец. Найди мой запертый тайник. За доставленный маяк тебя ждёт достойная награда. Возьмёшься?\n+ [Возьмусь]\n    ~ act(\"caccept\")\n    -> END\n+ [Позже]\n    -> END\n=== k2 ===\nНе выходит? Скажу, в каком секторе сигнал сильнее, и отмечу его на карте.\n+ [Подсказать]\n    ~ act(\"hint\")\n    -> END\n+ [Позже]\n    -> END\n=== k3 ===\nМаяк у тебя! Отдай маяк и приёмник. Награда твоя.\n+ [Сдать]\n    ~ act(\"csubmit\")\n    -> END\n+ [Позже]\n    -> END\n=== k4 ===\nУчёный рассказал, как ты справился. Хорошая работа. Есть ещё более достойное задание: Инженер ищет причину исчезновения приборов.\n+ [Получить награду]\n    ~ act(\"sreward\")\n    -> END\n+ [Позже]\n    -> END\n=== k5 ===\nЕсть исправная деталь: {brokenName()}. Отдам за 40 монет. Берёшь?\n+ [Купить]\n    ~ act(\"buy\")\n    -> END\n+ [Позже]\n    -> END\n=== k6 ===\nТы помог разобраться в причине аномалии. Вознаграждение твоё. Теперь можешь исследовать окрестности самостоятельно.\n+ [Получить награду]\n    ~ act(\"ereward\")\n    -> END\n+ [Позже]\n    -> END\n=== other ===\nСверяйся с текущим поручением в ПДА.\n-> END"
+  },
+  {
+   "id": "NPC2",
+   "title": "Учёный",
+   "icon": "🔬",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644035,
+    "lon": 13.75815307,
+    "osm": "way/1324107102",
+    "radiusM": 12,
+    "playerRadiusM": 10,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264857,
+        13.7580642
+       ],
+       [
+        52.0265058,
+        13.7581981
+       ],
+       [
+        52.026395,
+        13.758242
+       ],
+       [
+        52.0263749,
+        13.758108
+       ],
+       [
+        52.0264857,
+        13.7580642
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": true,
+   "dialog": "{mode():\n- 7: -> k7\n- 8: -> k8\n- 9: -> k9\n- 10: -> k10\n- 11: -> k11\n- 12: -> k12\n- 21: -> k21\n- else: -> other\n}\n=== k7 ===\nТак, это тебя прислал Куратор? Мне нужно собрать измерительный прибор. Обыщи пять мест, принеси всё найденное. Вот тебе 100 монет авансом.\n+ [Возьмусь]\n    ~ act(\"saccept\")\n    -> END\n+ [Позже]\n    -> END\n=== k8 ===\nОбыскано 5 из 5 · находок 3.\n{surveySummary()}\nШесть деталей подходят. А вот плата и модуль — не наши. Верни их туда, где нашёл.\n+ [Вернуть чужое]\n    ~ act(\"scheck\")\n    -> END\n=== k9 ===\nПроверим детали... Одна неисправна. У Куратора есть замена за 40 монет.\n+ [Понял]\n    ~ act(\"sbreak\")\n    -> END\n=== k10 ===\nВсе детали на месте. Соберём исследовательский прибор.\n+ [Собрать]\n    ~ act(\"sassemble\")\n    -> END\n=== k11 ===\nСтранно... Прибор не должен был исчезнуть. Возьми мой приёмник и лист настроек. Попробуем найти его по сигналу.\n+ [Взять оборудование]\n    ~ act(\"sissue\")\n    -> END\n=== k12 ===\nНевероятно... Прибор переместился, а данные сохранились. Отличная работа. Я передам Куратору, что поручение выполнено.\n+ [Сдать результаты]\n    ~ act(\"ssubmit\")\n    -> END\n+ [Позже]\n    -> END\n=== k21 ===\nНе можешь найти прибор? Скажу, в каком секторе сигнал сильнее, и отмечу его на карте.\n+ [Подсказать]\n    ~ act(\"hint\")\n    -> END\n+ [Позже]\n    -> END\n=== other ===\nСледуй текущему поручению.\n-> END"
+  },
+  {
+   "id": "NPC3",
+   "title": "Инженер",
+   "icon": "🛠️",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644035,
+    "lon": 13.75815307,
+    "osm": "way/1324107102",
+    "radiusM": 12,
+    "playerRadiusM": 10,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264857,
+        13.7580642
+       ],
+       [
+        52.0265058,
+        13.7581981
+       ],
+       [
+        52.026395,
+        13.758242
+       ],
+       [
+        52.0263749,
+        13.758108
+       ],
+       [
+        52.0264857,
+        13.7580642
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": true,
+   "dialog": "{mode():\n- 13: -> k13\n- 14: -> k14\n- 15: -> k15\n- 16: -> k16\n- 22: -> k22\n- else: -> other\n}\n=== k13 ===\nВ аномалии исчезли приборы Учёного. Я ищу причину. Собери пять фрагментов карты. Встроенный GPS-трекер ПДА показывает направление и расстояние до текущего тайника. После обыска стрелка переключится на следующий.\n+ [Принять поручение]\n    ~ act(\"eaccept\")\n    -> END\n+ [Позже]\n    -> END\n=== k14 ===\nВсе пять фрагментов на месте. Соберу из них карту. Район назову по сетке. Отправляйся туда и выясни, что там происходит.\n+ [Передать фрагменты]\n    ~ act(\"emap\")\n    -> END\n+ [Позже]\n    -> END\n=== k15 ===\nТы: В этом районе мой ПДА выдаёт непонятные показания и сигналы.\nИнженер: Да, возможностей штатного оборудования твоего ПДА недостаточно. Возьми экспериментальный детектор. Он подключается к ПДА и позволяет обнаруживать неизвестные источники сигнала. Чтобы он работал, держи его в рюкзаке.\nДетектор включается автоматически в районе. Чем ближе источник, тем чаще звуковой сигнал. Холодно — дальше 150 м, прохладно — 50–150 м, тепло — 15–50 м, горячо — до 15 м. Рабочий предел — 200 м.\n+ [Взять детектор]\n    ~ act(\"eissue\")\n    -> END\n+ [Позже]\n    -> END\n=== k16 ===\nОтличная работа! Возможно, это причина телепортации. Оставь мне находку, карту и детектор. Возвращайся к Куратору за наградой.\n+ [Сдать]\n    ~ act(\"esubmit\")\n    -> END\n+ [Позже]\n    -> END\n=== k22 ===\nЗаплутал? Скажу, в каком секторе сигнал сильнее, и отмечу его на карте.\n+ [Подсказать]\n    ~ act(\"hint\")\n    -> END\n+ [Позже]\n    -> END\n=== other ===\nСледуй текущему поручению.\n-> END"
+  }
+ ],
+ "items": [
+  {
+   "id": "fz-receiver",
+   "title": "Приёмник",
+   "icon": "📟",
+   "wear": "hand",
+   "sensor": {
+    "tag": "fz-radio",
+    "range": 300,
+    "label": "сигнал"
+   },
+   "text": "Возьми в руку: сигнал включается автоматически. Чем больше процент и чаще щелчки, тем ближе радиомаяк.",
+   "commands": [
+    {
+     "id": "n2tune",
+     "title": "Настроить по листу",
+     "on": false
+    },
+    {
+     "id": "help",
+     "title": "Попросить помощь Куратора",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "fz-beacon",
+   "title": "Радиомаяк",
+   "icon": "📡",
+   "text": "Найденный радиомаяк. Отнести куратору."
+  },
+  {
+   "id": "fz-receiver-1",
+   "of": "fz-receiver",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "fz-beacon-1",
+   "of": "fz-beacon",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "fz2-coil",
+   "title": "Катушка",
+   "icon": "⚙️"
+  },
+  {
+   "id": "fz2-sensor",
+   "title": "Датчик",
+   "icon": "⚙️"
+  },
+  {
+   "id": "fz2-control",
+   "title": "Контроллер",
+   "icon": "⚙️"
+  },
+  {
+   "id": "fz2-case",
+   "title": "Корпус",
+   "icon": "⚙️"
+  },
+  {
+   "id": "fz2-cap",
+   "title": "Конденсатор",
+   "icon": "⚙️"
+  },
+  {
+   "id": "fz2-power",
+   "title": "Блок питания",
+   "icon": "⚙️"
+  },
+  {
+   "id": "fz2-unknown-a",
+   "title": "Плата с неизвестной маркировкой",
+   "icon": "📦"
+  },
+  {
+   "id": "fz2-unknown-b",
+   "title": "Маркированный модуль",
+   "icon": "📦"
+  },
+  {
+   "id": "fz2-sheet",
+   "title": "Лист настроек",
+   "icon": "📄"
+  },
+  {
+   "id": "fz2-device",
+   "title": "Исследовательский прибор",
+   "icon": "🧪",
+   "props": {
+    "serial": "",
+    "since": 0,
+    "data": 0
+   },
+   "commands": []
+  },
+  {
+   "id": "fragment1-type",
+   "title": "Фрагмент карты 1",
+   "icon": "🧩",
+   "text": "Часть карты района. Покажи Инженеру."
+  },
+  {
+   "id": "fragment1",
+   "of": "fragment1-type",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "fragment2-type",
+   "title": "Фрагмент карты 2",
+   "icon": "🧩",
+   "text": "Часть карты района. Покажи Инженеру."
+  },
+  {
+   "id": "fragment2",
+   "of": "fragment2-type",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "fragment3-type",
+   "title": "Фрагмент карты 3",
+   "icon": "🧩",
+   "text": "Часть карты района. Покажи Инженеру."
+  },
+  {
+   "id": "fragment3",
+   "of": "fragment3-type",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "fragment4-type",
+   "title": "Фрагмент карты 4",
+   "icon": "🧩",
+   "text": "Часть карты района. Покажи Инженеру."
+  },
+  {
+   "id": "fragment4",
+   "of": "fragment4-type",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "fragment5-type",
+   "title": "Фрагмент карты 5",
+   "icon": "🧩",
+   "text": "Часть карты района. Покажи Инженеру."
+  },
+  {
+   "id": "fragment5",
+   "of": "fragment5-type",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "map-item-type",
+   "title": "Склеенная карта",
+   "icon": "🗺️",
+   "text": "Карта района поиска. Нужна для исследования."
+  },
+  {
+   "id": "map-item",
+   "of": "map-item-type",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "detector-item-type",
+   "title": "Экспериментальный детектор",
+   "icon": "📟",
+   "text": "Подключается к ПДА. Храни в рюкзаке; работает автоматически в районе поиска."
+  },
+  {
+   "id": "detector-item",
+   "of": "detector-item-type",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "artifact-item-type",
+   "title": "Неизвестный артефакт",
+   "icon": "🔷",
+   "text": "Объект непонятного происхождения. Отнеси Инженеру."
+  },
+  {
+   "id": "artifact-item",
+   "of": "artifact-item-type",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "fz-receiver-2",
+   "of": "fz-receiver",
+   "start": {
+    "where": "nowhere"
+   }
+  }
+ ],
+ "activities": [
+  {
+   "id": "nav0-0",
+   "title": "Куратор · Однокомнатное панельное здание №1",
+   "start": "nav0-0-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav0-1",
+   "title": "Куратор · Раздвижной сборный павильон №1",
+   "start": "nav0-1-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav0-2",
+   "title": "Куратор · Раздвижной сборный павильон №2",
+   "start": "nav0-2-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav0-3",
+   "title": "Куратор · Однокомнатное панельное здание №2",
+   "start": "nav0-3-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav0-4",
+   "title": "Куратор · Душевые",
+   "start": "nav0-4-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav1-0",
+   "title": "Учёный · Театр / кинотеатр",
+   "start": "nav1-0-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav1-1",
+   "title": "Учёный · Кухня",
+   "start": "nav1-1-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav1-2",
+   "title": "Учёный · Столовая",
+   "start": "nav1-2-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav1-3",
+   "title": "Учёный · Проекторная открытого кинотеатра",
+   "start": "nav1-3-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav1-4",
+   "title": "Учёный · Сцена / экран открытого кинотеатра",
+   "start": "nav1-4-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav2-0",
+   "title": "Инженер · Теплица",
+   "start": "nav2-0-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav2-1",
+   "title": "Инженер · Детская школа",
+   "start": "nav2-1-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav2-2",
+   "title": "Инженер · Водопроводная станция №1",
+   "start": "nav2-2-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav2-3",
+   "title": "Инженер · Водопроводная станция №2",
+   "start": "nav2-3-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "nav2-4",
+   "title": "Инженер · Сауна",
+   "start": "nav2-4-goal",
+   "launch": "block",
+   "main": true,
+   "repeat": true,
+   "scoring": "none",
+   "abandon": false
+  },
+  {
+   "id": "story-c",
+   "title": "Первое поручение Куратора",
+   "start": "c-find",
+   "launch": "block",
+   "main": false,
+   "repeat": false,
+   "scoring": "none",
+   "customer": "NPC1",
+   "abandon": false
+  },
+  {
+   "id": "story-s",
+   "title": "Эксперимент Учёного",
+   "start": "s-cache",
+   "launch": "block",
+   "main": false,
+   "repeat": false,
+   "scoring": "none",
+   "customer": "NPC2",
+   "abandon": false
+  },
+  {
+   "id": "story-e",
+   "title": "Операция «Детектор»",
+   "start": "e1",
+   "launch": "block",
+   "main": false,
+   "repeat": false,
+   "scoring": "none",
+   "customer": "NPC3",
+   "abandon": false
+  }
+ ],
+ "minigames": [
+  {
+   "id": "fz-lock-net",
+   "kind": "net",
+   "title": "Контур учебного замка",
+   "rules": "Поворачивай плитки, пока все провода не соединятся с центром."
+  }
+ ],
+ "hud": [
+  {
+   "id": "interference-hud",
+   "title": "ПДА · Неизвестный сигнал",
+   "icon": "⚡",
+   "source": {
+    "kind": "var",
+    "ref": "interference"
+   },
+   "show": "bar",
+   "max": 100,
+   "visible": false,
+   "color": "#b67720"
+  }
+ ],
+ "script": {
+  "code": "var C={\"aliases\":{\"hist-node-2414434111\":\"Башня\",\"hist-node-4771566489\":\"Дымовая труба №1\",\"hist-node-8643005634\":\"Мачта №1\",\"hist-node-8643005635\":\"Мачта №2\",\"hist-way-135246352\":\"Однокомнатное панельное здание №1\",\"hist-way-135246355\":\"Раздвижной сборный павильон №1\",\"hist-way-135246359\":\"Раздвижной сборный павильон №2\",\"hist-way-135246376\":\"Однокомнатное панельное здание №2\",\"hist-way-135246384\":\"Водопроводная станция №1\",\"hist-way-135246385\":\"Водопроводная станция №2\",\"hist-way-135246396\":\"Котельная\",\"hist-way-135246402\":\"Душевые\",\"hist-way-135246410\":\"Театр / кинотеатр\",\"hist-way-135247863\":\"Кухня\",\"hist-way-135247870\":\"Столовая\",\"hist-way-135248672\":\"Бассейн №1\",\"hist-way-213894350\":\"Бассейн №2\",\"hist-way-233102003\":\"Проекторная открытого кинотеатра\",\"hist-way-233102025\":\"Сцена / экран открытого кинотеатра\",\"hist-way-233102029\":\"Теплица\",\"hist-way-233102070\":\"Детская школа\",\"hist-way-233102295\":\"Дымовая труба №2\",\"hist-way-294194972\":\"Дамба №1\",\"hist-way-294194974\":\"Дамба №2\",\"hist-way-294194977\":\"Дамба №3\",\"hist-way-294194979\":\"Дамба №4\",\"hist-way-294194989\":\"Бывшее полицейское помещение\",\"hist-way-294194990\":\"Бывшее помещение заключения\",\"hist-way-294195009\":\"Сауна\",\"hist-way-332858819\":\"Резервуар воды №1\",\"hist-way-332858820\":\"Резервуар воды №2\",\"hist-way-460870035\":\"Руины — место обитания летучих мышей\",\"hist-way-932355553\":\"Одноместное бомбоубежище\",\"hist-way-932409201\":\"Дымовая труба №3\",\"hist-way-1372700249\":\"Мост\",\"hist-way-135246362\":\"6\",\"hist-way-135246366\":\"9\",\"hist-way-135246368\":\"10\",\"hist-way-135246371\":\"12\",\"hist-way-135246374\":\"14\",\"hist-way-135246378\":\"15\",\"hist-way-135246380\":\"17\",\"hist-way-135246388\":\"19\",\"hist-way-135246390\":\"21\",\"hist-way-135246395\":\"22\",\"hist-way-135246397\":\"23\",\"hist-way-135246406\":\"29\",\"hist-way-135246407\":\"30\",\"hist-way-135246408\":\"31\",\"hist-way-135247829\":\"32\",\"hist-way-135247839\":\"33\",\"hist-way-135247846\":\"35\",\"hist-way-135247853\":\"38\",\"hist-way-135247858\":\"39\",\"hist-way-135247880\":\"42\",\"hist-way-135247889\":\"43\",\"hist-way-135247891\":\"45\",\"hist-way-135248668\":\"47\",\"hist-way-135251189\":\"48\",\"hist-way-135251190\":\"49\",\"hist-way-213894390\":\"52\",\"hist-way-213894421\":\"53\",\"hist-way-233102005\":\"59\",\"hist-way-233102008\":\"61\",\"hist-way-233102010\":\"62\",\"hist-way-233102016\":\"65\",\"zone1\":\"Волна\",\"zone2\":\"Кварц\",\"zone3\":\"Иней\",\"sector1\":\"Район поиска 1\",\"sector2\":\"Район поиска 2\",\"sector3\":\"Район поиска 3\",\"sector4\":\"Район поиска 4\",\"sector5\":\"Район поиска 5\",\"sector6\":\"Район поиска 6\",\"sector7\":\"Район поиска 7\",\"sector8\":\"Район поиска 8\",\"sector9\":\"Район поиска 9\",\"sector10\":\"Район поиска 10\"},\"named\":[\"hist-node-2414434111\",\"hist-node-4771566489\",\"hist-node-8643005634\",\"hist-node-8643005635\",\"hist-way-135246352\",\"hist-way-135246355\",\"hist-way-135246359\",\"hist-way-135246376\",\"hist-way-135246384\",\"hist-way-135246385\",\"hist-way-135246396\",\"hist-way-135246402\",\"hist-way-135246410\",\"hist-way-135247863\",\"hist-way-135247870\",\"hist-way-135248672\",\"hist-way-213894350\",\"hist-way-233102003\",\"hist-way-233102025\",\"hist-way-233102029\",\"hist-way-233102070\",\"hist-way-233102295\",\"hist-way-294194972\",\"hist-way-294194974\",\"hist-way-294194977\",\"hist-way-294194979\",\"hist-way-294194989\",\"hist-way-294194990\",\"hist-way-294195009\",\"hist-way-332858819\",\"hist-way-332858820\",\"hist-way-460870035\",\"hist-way-932355553\",\"hist-way-932409201\",\"hist-way-1372700249\"],\"npcPools\":[[\"hist-way-135246352\",\"hist-way-135246355\",\"hist-way-135246359\",\"hist-way-135246376\",\"hist-way-135246402\"],[\"hist-way-135246410\",\"hist-way-135247863\",\"hist-way-135247870\",\"hist-way-233102003\",\"hist-way-233102025\"],[\"hist-way-233102029\",\"hist-way-233102070\",\"hist-way-135246384\",\"hist-way-135246385\",\"hist-way-294195009\"]],\"ordinaryNamed\":[\"hist-way-135246352\",\"hist-way-135246355\",\"hist-way-135246359\",\"hist-way-135246376\",\"hist-way-135246402\",\"hist-way-135246410\",\"hist-way-135247863\",\"hist-way-135247870\",\"hist-way-233102003\",\"hist-way-233102025\",\"hist-way-233102029\",\"hist-way-233102070\",\"hist-way-135246384\",\"hist-way-135246385\",\"hist-way-294195009\"],\"ordinaryNum\":[\"hist-way-135246388\",\"hist-way-135246380\",\"hist-way-135246408\",\"hist-way-135247880\",\"hist-way-135247829\",\"hist-way-233102016\",\"hist-way-135251189\",\"hist-way-135248668\",\"hist-way-233102008\",\"hist-way-135246390\",\"hist-way-135246374\",\"hist-way-135251190\",\"hist-way-135246397\",\"hist-way-135247839\",\"hist-way-135246378\",\"hist-way-135247846\",\"hist-way-233102010\",\"hist-way-135246371\",\"hist-way-135247891\",\"hist-way-135247853\",\"hist-way-135246366\"],\"reserved\":[\"hist-way-233102005\",\"hist-way-135246406\",\"hist-way-135246395\",\"hist-way-135247858\",\"hist-way-135247889\",\"hist-way-213894421\",\"hist-way-135246368\",\"hist-way-135246362\",\"hist-way-213894390\",\"hist-way-135246407\"],\"sectors\":[{\"id\":\"sector1\",\"target\":\"hist-way-233102005\",\"candidates\":[\"hist-way-233102003\",\"hist-way-233102025\",\"hist-way-135251189\",\"hist-way-135251190\",\"hist-way-135247839\"]},{\"id\":\"sector2\",\"target\":\"hist-way-135246406\",\"candidates\":[\"hist-way-294195009\",\"hist-way-135246397\"]},{\"id\":\"sector3\",\"target\":\"hist-way-135246395\",\"candidates\":[\"hist-way-135246384\",\"hist-way-135246385\"]},{\"id\":\"sector4\",\"target\":\"hist-way-135247858\",\"candidates\":[\"hist-way-135246359\",\"hist-way-135247880\"]},{\"id\":\"sector5\",\"target\":\"hist-way-135247889\",\"candidates\":[\"hist-way-135247829\",\"hist-way-135247846\"]},{\"id\":\"sector6\",\"target\":\"hist-way-213894421\",\"candidates\":[\"hist-way-135247863\",\"hist-way-233102070\"]},{\"id\":\"sector7\",\"target\":\"hist-way-135246368\",\"candidates\":[\"hist-way-233102029\",\"hist-way-135246374\"]},{\"id\":\"sector8\",\"target\":\"hist-way-135246362\",\"candidates\":[\"hist-way-233102010\"]},{\"id\":\"sector9\",\"target\":\"hist-way-213894390\",\"candidates\":[\"hist-way-135246371\"]},{\"id\":\"sector10\",\"target\":\"hist-way-135246407\",\"candidates\":[\"hist-way-135246402\"]}]};\nvar allZones=[\"hist-node-2414434111\",\"hist-node-4771566489\",\"hist-node-8643005634\",\"hist-node-8643005635\",\"hist-way-135246352\",\"hist-way-135246355\",\"hist-way-135246359\",\"hist-way-135246376\",\"hist-way-135246384\",\"hist-way-135246385\",\"hist-way-135246396\",\"hist-way-135246402\",\"hist-way-135246410\",\"hist-way-135247863\",\"hist-way-135247870\",\"hist-way-135248672\",\"hist-way-213894350\",\"hist-way-233102003\",\"hist-way-233102025\",\"hist-way-233102029\",\"hist-way-233102070\",\"hist-way-233102295\",\"hist-way-294194972\",\"hist-way-294194974\",\"hist-way-294194977\",\"hist-way-294194979\",\"hist-way-294194989\",\"hist-way-294194990\",\"hist-way-294195009\",\"hist-way-332858819\",\"hist-way-332858820\",\"hist-way-460870035\",\"hist-way-932355553\",\"hist-way-932409201\",\"hist-way-1372700249\",\"hist-way-135246362\",\"hist-way-135246366\",\"hist-way-135246368\",\"hist-way-135246371\",\"hist-way-135246374\",\"hist-way-135246378\",\"hist-way-135246380\",\"hist-way-135246388\",\"hist-way-135246390\",\"hist-way-135246395\",\"hist-way-135246397\",\"hist-way-135246406\",\"hist-way-135246407\",\"hist-way-135246408\",\"hist-way-135247829\",\"hist-way-135247839\",\"hist-way-135247846\",\"hist-way-135247853\",\"hist-way-135247858\",\"hist-way-135247880\",\"hist-way-135247889\",\"hist-way-135247891\",\"hist-way-135248668\",\"hist-way-135251189\",\"hist-way-135251190\",\"hist-way-213894390\",\"hist-way-213894421\",\"hist-way-233102005\",\"hist-way-233102008\",\"hist-way-233102010\",\"hist-way-233102016\",\"zone1\",\"zone2\",\"zone3\",\"sector1\",\"sector2\",\"sector3\",\"sector4\",\"sector5\",\"sector6\",\"sector7\",\"sector8\",\"sector9\",\"sector10\"];\n\nvar parts=[\"fz2-coil\",\"fz2-sensor\",\"fz2-control\",\"fz2-case\",\"fz2-cap\",\"fz2-power\"];\nvar partNames=[\"Катушка\",\"Датчик\",\"Контроллер\",\"Корпус\",\"Конденсатор\",\"Блок питания\"];\nvar QUAD={\"sector1|hist-way-233102003\": \"северо-западной\", \"sector1|hist-way-233102025\": \"северо-западной\", \"sector1|hist-way-135251189\": \"юго-западной\", \"sector1|hist-way-135251190\": \"юго-западной\", \"sector1|hist-way-135247839\": \"северо-восточной\", \"sector2|hist-way-294195009\": \"юго-восточной\", \"sector2|hist-way-135246397\": \"юго-западной\", \"sector3|hist-way-135246384\": \"юго-западной\", \"sector3|hist-way-135246385\": \"северо-западной\", \"sector4|hist-way-135246359\": \"юго-западной\", \"sector4|hist-way-135247880\": \"северо-восточной\", \"sector5|hist-way-135247829\": \"северо-западной\", \"sector5|hist-way-135247846\": \"северо-западной\", \"sector6|hist-way-135247863\": \"юго-западной\", \"sector6|hist-way-233102070\": \"юго-восточной\", \"sector7|hist-way-233102029\": \"северо-восточной\", \"sector7|hist-way-135246374\": \"юго-восточной\", \"sector8|hist-way-233102010\": \"юго-западной\", \"sector9|hist-way-135246371\": \"юго-западной\", \"sector10|hist-way-135246402\": \"юго-восточной\"};\nvar GH={\"sector1|hist-way-233102005\": {\"cells\": [\"u31zcp2\", \"u31zcp3\", \"u31zcp0\", \"u31zcp1\"], \"strong\": \"u31zcp0\", \"text\": \"cp2, cp3, cp0 и cp1 (лист u31z)\"}, \"sector1|hist-way-135251189\": {\"cells\": [\"u31zbzp\", \"u31zcp0\"], \"strong\": \"u31zcp0\", \"text\": \"bzp и cp0 (лист u31z)\"}, \"sector1|hist-way-233102003\": {\"cells\": [\"u31zbzr\", \"u31zcp2\"], \"strong\": \"u31zcp2\", \"text\": \"bzr и cp2 (лист u31z)\"}, \"sector1|hist-way-135247839\": {\"cells\": [\"u31zcp3\", \"u31zcp6\"], \"strong\": \"u31zcp3\", \"text\": \"cp3 и cp6 (лист u31z)\"}, \"sector1|hist-way-135251190\": {\"cells\": [\"u31zcp0\", \"u31zcp1\"], \"strong\": \"u31zcp1\", \"text\": \"cp0 и cp1 (лист u31z)\"}, \"sector1|hist-way-233102025\": {\"cells\": [\"u31zbzr\", \"u31zcp2\"], \"strong\": \"u31zcp2\", \"text\": \"bzr и cp2 (лист u31z)\"}, \"sector2|hist-way-135246397\": {\"cells\": [\"u31zcp9\", \"u31zcpd\", \"u31zcp3\", \"u31zcp6\"], \"strong\": \"u31zcp3\", \"text\": \"cp9, cpd, cp3 и cp6 (лист u31z)\"}, \"sector2|hist-way-135246406\": {\"cells\": [\"u31zcp9\", \"u31zcpd\"], \"strong\": \"u31zcpd\", \"text\": \"cp9 и cpd (лист u31z)\"}, \"sector2|hist-way-294195009\": {\"cells\": [\"u31zcpd\", \"u31zcpe\"], \"strong\": \"u31zcpd\", \"text\": \"cpd и cpe (лист u31z)\"}, \"sector3|hist-way-135246395\": {\"cells\": [\"u31zbzw\", \"u31zbzx\", \"u31zbzq\", \"u31zbzr\"], \"strong\": \"u31zbzw\", \"text\": \"bzw, bzx, bzq и bzr (лист u31z)\"}, \"sector3|hist-way-135246385\": {\"cells\": [\"u31zbzt\", \"u31zbzw\"], \"strong\": \"u31zbzw\", \"text\": \"bzt и bzw (лист u31z)\"}, \"sector3|hist-way-135246384\": {\"cells\": [\"u31zbzk\", \"u31zbzm\"], \"strong\": \"u31zbzm\", \"text\": \"bzk и bzm (лист u31z)\"}, \"sector4|hist-way-135247880\": {\"cells\": [\"u31zcp6\", \"u31zcp7\"], \"strong\": \"u31zcp6\", \"text\": \"cp6 и cp7 (лист u31z)\"}, \"sector4|hist-way-135247858\": {\"cells\": [\"u31zcp6\", \"u31zcp7\", \"u31zcp4\", \"u31zcp5\"], \"strong\": \"u31zcp6\", \"text\": \"cp6, cp7, cp4 и cp5 (лист u31z)\"}, \"sector4|hist-way-135246359\": {\"cells\": [\"u31zcp3\", \"u31zcp6\", \"u31zcp1\", \"u31zcp4\"], \"strong\": \"u31zcp1\", \"text\": \"cp3, cp6, cp1 и cp4 (лист u31z)\"}, \"sector5|hist-way-135247829\": {\"cells\": [\"u31zcp8\", \"u31zcp9\", \"u31zcp2\", \"u31zcp3\"], \"strong\": \"u31zcp8\", \"text\": \"cp8, cp9, cp2 и cp3 (лист u31z)\"}, \"sector5|hist-way-135247889\": {\"cells\": [\"u31zcp2\", \"u31zcp3\"], \"strong\": \"u31zcp3\", \"text\": \"cp2 и cp3 (лист u31z)\"}, \"sector5|hist-way-135247846\": {\"cells\": [\"u31zbzr\", \"u31zcp2\"], \"strong\": \"u31zcp2\", \"text\": \"bzr и cp2 (лист u31z)\"}, \"sector6|hist-way-233102070\": {\"cells\": [\"u31zcp1\", \"u31zcp4\"], \"strong\": \"u31zcp1\", \"text\": \"cp1 и cp4 (лист u31z)\"}, \"sector6|hist-way-213894421\": {\"cells\": [\"u31zcp1\", \"u31zcp4\"], \"strong\": \"u31zcp1\", \"text\": \"cp1 и cp4 (лист u31z)\"}, \"sector6|hist-way-135247863\": {\"cells\": [\"u31zcp0\", \"u31zcp1\", \"u31zcnb\", \"u31zcnc\"], \"strong\": \"u31zcp1\", \"text\": \"cp0, cp1, cnb и cnc (лист u31z)\"}, \"sector7|hist-way-233102029\": {\"cells\": [\"u31zbzq\", \"u31zbzr\"], \"strong\": \"u31zbzr\", \"text\": \"bzq и bzr (лист u31z)\"}, \"sector7|hist-way-135246374\": {\"cells\": [\"u31zbzn\", \"u31zbzp\"], \"strong\": \"u31zbzn\", \"text\": \"bzn и bzp (лист u31z)\"}, \"sector7|hist-way-135246368\": {\"cells\": [\"u31zbzj\", \"u31zbzn\"], \"strong\": \"u31zbzn\", \"text\": \"bzj и bzn (лист u31z)\"}, \"sector8|hist-way-233102010\": {\"cells\": [\"u31zbzv\", \"u31zbzy\"], \"strong\": \"u31zbzy\", \"text\": \"bzv и bzy (лист u31z)\"}, \"sector8|hist-way-135246362\": {\"cells\": [\"u31zbzz\", \"u31zcpb\"], \"strong\": \"u31zbzz\", \"text\": \"bzz и cpb (лист u31z)\"}, \"sector9|hist-way-213894390\": {\"cells\": [\"u31zcp3\", \"u31zcp6\"], \"strong\": \"u31zcp6\", \"text\": \"cp3 и cp6 (лист u31z)\"}, \"sector9|hist-way-135246371\": {\"cells\": [\"u31zcp2\", \"u31zcp3\"], \"strong\": \"u31zcp3\", \"text\": \"cp2 и cp3 (лист u31z)\"}, \"sector10|hist-way-135246407\": {\"cells\": [\"u31zbzz\", \"u31zcpb\"], \"strong\": \"u31zcpb\", \"text\": \"bzz и cpb (лист u31z)\"}, \"sector10|hist-way-135246402\": {\"cells\": [\"u31zcp8\", \"u31zcp9\"], \"strong\": \"u31zcp8\", \"text\": \"cp8 и cp9 (лист u31z)\"}};var GHZ=[\"gh-u31zbzm\", \"gh-u31zbzn\", \"gh-u31zbzr\", \"gh-u31zbzw\", \"gh-u31zbzy\", \"gh-u31zbzz\", \"gh-u31zcp0\", \"gh-u31zcp1\", \"gh-u31zcp2\", \"gh-u31zcp3\", \"gh-u31zcp6\", \"gh-u31zcp8\", \"gh-u31zcpb\", \"gh-u31zcpd\"];\nvar LOST_MIN=8,NEAR_M=200,GAIN_M=10;\nvar GRID_TIP=\" Включи сетку: ⚙️ на карте → «# Сетка Geohash».\";\nfunction npcName(i){return i===0?\"Куратор\":(i===1?\"Учёный\":\"Инженер\");}\nfunction ghKey(k){return k===\"c\"?get(\"hint\")+\"|\"+get(\"beacon\"):(k===\"s\"?get(\"sHint\")+\"|\"+get(\"sTarget\"):get(\"region\")+\"|\"+get(\"artifactZone\"));}\nfunction ghNames(k){var g=GH[ghKey(k)];return g?g.text:\"отмеченного района\";}\nfunction ghStrong(k){var g=GH[ghKey(k)];return g?g.strong.slice(4):\"\";}\nfunction ghHide(){(get(\"ghShown\")||[]).forEach(function(c){hideZone(\"gh-\"+c);});set(\"ghShown\",[]);}\nfunction ghShow(k){var g=GH[ghKey(k)];if(!g)return;ghHide();var z=\"gh-\"+g.strong;zoneTitle(z,\"Сектор \"+g.strong.slice(4));showZone(z);set(\"ghShown\",[g.strong]);}\nfunction hunt(){var p=phase();if(p===\"c-hunt\")return {id:\"c\",key:\"c\",npc:0,on:inHand(\"fz-receiver-1\"),tgt:get(\"beacon\")};if(p===\"s-hunt\")return {id:\"s\",key:\"s\",npc:1,on:inHand(\"fz-receiver-2\"),tgt:get(\"sTarget\")};if(p===\"e-survey\")return {id:\"e1\",key:\"e\",npc:2,on:has(\"map-item\"),tgt:get(\"region\")};if(p===\"e-hunt\")return {id:\"e2\",key:\"e\",npc:2,on:has(\"detector-item\"),tgt:get(\"artifactZone\")};return null;}\n// struggle detection (owner 2026-12-27): near the target with the device on, no closer for LOST_MIN minutes\nonTimer(\"lost\",function(){timer(\"lost\",60);var h=hunt();if(!h)return;if(get(\"lostId\")!==h.id){set(\"lostId\",h.id);set(\"lostBest\",-1);set(\"lostN\",0);}if(!h.on||(get(\"lostSaid\")||[]).indexOf(h.id)>=0)return;var d=distanceTo(h.tgt);if(typeof d!==\"number\"||d>NEAR_M)return;var b=get(\"lostBest\");if(b<0||d<b-GAIN_M){set(\"lostBest\",d);set(\"lostN\",0);return;}set(\"lostN\",get(\"lostN\")+1);if(get(\"lostN\")<LOST_MIN)return;var said=get(\"lostSaid\")||[];said.push(h.id);set(\"lostSaid\",said);set(\"lostAsk\",h.id);showNpc(h.npc);message(\"Озарение\",\"Похоже, я хожу кругами. \"+npcName(h.npc)+\" подскажет точнее — надо снова выйти на связь.\",\"Уточнить у: \"+npcName(h.npc)+\".\");});\nfunction phase(){return get(\"phase\");}\nfunction setP(p){set(\"phase\",p);}\nfunction message(t,body,insight){var o={title:t,diary:true};if(insight)o.insight=insight;popup(\"echo-msg\",body,o);}\nfunction alias(z){return C.aliases[z]||z;}\nfunction choose(a){return a[Math.floor(random()*a.length)];}\nfunction retire(z){if(!z)return;disableInvite(z);hideZone(z);disableZone(z);unask(\"ask-\"+z);}\nfunction reveal(z,title,invite){zoneTitle(z,title);showZone(z);enableZone(z);if(invite)enableInvite(z);}\nfunction hidden(z){hideZone(z);disableInvite(z);enableZone(z);}\nfunction done(next){var p=phase();if(!taskOpen(p))return false;setP(next);completeTask(p);return true;}\nfunction clearNav(){var a=get(\"navAct\");if(a&&activityState(a)===\"running\")finishActivity(a);set(\"navAct\",\"\");}\nfunction hideNPC(){[\"NPC1\",\"NPC2\",\"NPC3\"].forEach(function(n){hide(n);disableInvite(n);});}\nfunction guide(i){navOff();clearNav();hideNPC();var id=\"NPC\"+(i+1),ix=get(\"npcChoices\")[i];show(id);enableInvite(id);var a=\"nav\"+i+\"-\"+ix;set(\"navAct\",a);startActivity(a);}\nfunction arrival(i){var a=get(\"navAct\");if(a&&a.indexOf(\"nav\"+i+\"-\")===0){clearNav();if(phase()===\"c-back\")done(\"c-submit\");}}\nfunction showNpc(i){var id=\"NPC\"+(i+1);show(id);enableInvite(id);}\nfunction startStory(id,p){clearNav();hideNPC();setP(p);startActivity(id);}\nfunction pickRole(used,onlyNum,filter){var n=C.ordinaryNamed.filter(function(z){return used.indexOf(z)<0&&(!filter||filter.indexOf(z)>=0);});\n var u=C.ordinaryNum.filter(function(z){return used.indexOf(z)<0&&(!filter||filter.indexOf(z)>=0);});var a=onlyNum?u:(random()<.75?n:u);if(!a.length&&!onlyNum)a=n.length?n:u;if(!a.length)error(\"Нет допустимых кандидатов\");var z=choose(a);used.push(z);return z;}\nfunction seed(){\n var ix=C.npcPools.map(function(a){return Math.floor(random()*a.length);}),npc=ix.map(function(x,i){return C.npcPools[i][x];});set(\"npcChoices\",ix);set(\"mentor\",choose([\"Жмот\",\"Счётчик\",\"Мелочь\",\"Завсклад\",\"Пломба\"]));\n var used=npc.slice(),sec=choose(C.sectors),eligible=[];\n C.sectors.forEach(function(s){if(s.id!==sec.id)s.candidates.forEach(function(z){if(eligible.indexOf(z)<0)eligible.push(z);});});\n var beacon=pickRole(used,false,eligible),hint=C.sectors.filter(function(s){return s.id!==sec.id&&s.candidates.indexOf(beacon)>=0;})[0].id;\n // the device is hidden inside a search sector, never at its centre (owner 2026-12-22): picked from sector candidates first\n var elig2=[];C.sectors.forEach(function(s){if(s.id!==sec.id&&s.id!==hint)s.candidates.forEach(function(z){if(elig2.indexOf(z)<0&&used.indexOf(z)<0)elig2.push(z);});});\n var target=pickRole(used,false,elig2),sHint=C.sectors.filter(function(s){return s.id!==sec.id&&s.id!==hint&&s.candidates.indexOf(target)>=0;})[0].id;\n var cache=pickRole(used,false),sc=[];for(var i=0;i<5;i++)sc.push(pickRole(used,false));\n var ec=[];for(var j=0;j<5;j++)ec.push(pickRole(used,true));\n set(\"curCache\",cache);set(\"beacon\",beacon);set(\"hint\",hint);set(\"sCaches\",sc);set(\"sDone\",[]);set(\"sTarget\",target);set(\"sHint\",sHint);set(\"eCaches\",ec);set(\"region\",sec.id);set(\"artifactZone\",sec.target);set(\"anomaly\",choose([\"zone1\",\"zone2\",\"zone3\"]));set(\"hintUsed\",false);set(\"detSeen\",false);set(\"coins\",0);\n npc.forEach(function(z,i){moveTo(\"NPC\"+(i+1),z);});\n}\nonStart(function(){allZones.forEach(retire);GHZ.forEach(function(z){hideZone(z);disableZone(z);});set(\"ghShown\",[]);set(\"lostSaid\",[]);set(\"lostAsk\",\"\");timer(\"lost\",60);hideNPC();seed();setP(\"c-offer\");guide(0);message(\"Эхо периметра\",\"☢️ Героям-ликвидаторам аварии на ЧАЭС посвящается. 26 апреля 1986 года. Все предметы виртуальные. Не входи в закрытые здания. Ну, здравствуй, сталкер. Добро пожаловать в Форст Цинну!\",\"Найти Куратора.\");});\nfor(var i=0;i<3;i++)for(var j=0;j<5;j++)(function(n,k){onArrive(\"nav\"+n+\"-\"+k+\"-goal\",function(){arrival(n);});})(i,j);\nfunction mode(){var p=phase();if(p===\"c-offer\")return 1;if(p===\"c-hunt\")return 2;if(p===\"c-submit\"||p===\"c-back\")return 3;if(p===\"s-reward\")return 4;if(p===\"s-buy\")return 5;if(p===\"e-reward\")return 6;if(p===\"s-offer\")return 7;if(p===\"s-check\")return 8;if(p===\"s-report\")return 9;if(p===\"s-assemble\")return 10;if(p===\"s-vanish\")return 11;if(p===\"s-submit\")return 12;if(p===\"e-offer\")return 13;if(p===\"e-map\")return 14;if(p===\"e-report\"||p===\"e-detector\")return 15;if(p===\"e-submit\")return 16;if(get(\"lostAsk\")===\"s\"&&p===\"s-hunt\")return 21;if((get(\"lostAsk\")===\"e1\"&&p===\"e-survey\")||(get(\"lostAsk\")===\"e2\"&&p===\"e-hunt\"))return 22;return 0;}\nfunction brokenName(){return get(\"brokenName\")||\"Деталь\";}\nfunction curatorName(){return get(\"mentor\")||\"Куратор\";}\nfunction surveySummary(){var a=get(\"sCaches\")||[];return a.map(function(z,i){return (i===2||i===3?\"❌ \":\"✅ \")+alias(z)+(i===2||i===3?\" (пусто)\":\"\");}).join(\" · \");}\npure(\"mode\");pure(\"brokenName\");pure(\"curatorName\");pure(\"surveySummary\");\nfunction act(a){\n var p=phase();\n if(a===\"caccept\"&&p===\"c-offer\"&&isNear(\"NPC1\")){arrival(0);startStory(\"story-c\",\"c-find\");reveal(get(\"curCache\"),\"Тайник \"+alias(get(\"curCache\")),true);message(\"Куратор\",\"Я отметил тайник на карте. Он заперт.\",\"Найти тайник и открыть замок.\");}\n else if(a===\"hint\"&&hunt()&&isNear(\"NPC\"+(hunt().npc+1))){var h=hunt();arrival(h.npc);set(\"hintUsed\",true);set(\"lostAsk\",\"\");if(h.id===\"c\")setCommand(\"fz-receiver-1\",\"help\",{hidden:true});ghShow(h.key);hideNPC();message(npcName(h.npc),\"Из секторов \"+ghNames(h.key)+\" сигнал сильнее в \"+ghStrong(h.key)+\". Отметил его на карте.\",\"Искать в секторе \"+ghStrong(h.key)+\".\");}\n else if(a===\"csubmit\"&&(p===\"c-back\"||p===\"c-submit\")&&isNear(\"NPC1\")&&has(\"fz-receiver-1\")&&has(\"fz-beacon-1\")){arrival(0);if(phase()===\"c-back\")done(\"c-submit\");take(\"fz-receiver-1\");take(\"fz-beacon-1\");done(\"s-offer\");points(100);guide(1);message(\"Куратор\",\"Неплохо справился. Награда твоя. Есть знакомый Учёный, ему нужен помощник.\",\"Поговорить с Учёным.\");}\n else if(a===\"saccept\"&&p===\"s-offer\"&&isNear(\"NPC2\")){arrival(1);startStory(\"story-s\",\"s-cache\");set(\"coins\",100);get(\"sCaches\").forEach(function(z){reveal(z,\"Объект \"+alias(z),true);});recommend();message(\"Учёный\",\"Обыщи пять мест в любом порядке. Вот тебе 100 монет авансом.\",\"Обыскать все пять объектов.\");}\n else if(a===\"scheck\"&&p===\"s-check\"&&isNear(\"NPC2\")){arrival(1);var f=get(\"foreign\");if(!f||!f.every(function(id){return has(id);}))return;done(\"s-return\");hideNPC();var z=get(\"sCaches\")[4];reveal(z,\"Тайник возврата \"+alias(z),true);message(\"Учёный\",\"Верни оба чужих предмета в исходный тайник.\",\"Вернуть плату и модуль.\");}\n else if(a===\"sbreak\"&&p===\"s-report\"&&isNear(\"NPC2\")){arrival(1);if(!parts.every(function(c){return countOf(c)===1;}))return;var k=Math.floor(random()*parts.length),id=itemsOf(parts[k]).filter(function(i){return has(i);})[0];destroy(id);set(\"broken\",parts[k]);set(\"brokenName\",partNames[k]);done(\"s-buy\");guide(0);message(\"Учёный\",\"Вышла из строя деталь: \"+partNames[k]+\". Куратор просит 40 монет.\",\"Купить замену.\");}\n else if(a===\"buy\"&&p===\"s-buy\"&&isNear(\"NPC1\")&&get(\"coins\")>=40){arrival(0);spawn(get(\"broken\"),\"player\");add(\"coins\",-40);done(\"s-assemble\");guide(1);message(\"Куратор\",\"Вот, держи. Осталось \"+get(\"coins\")+\" монет.\",\"Вернуться к Учёному.\");}\n else if(a===\"sassemble\"&&p===\"s-assemble\"&&isNear(\"NPC2\")&&parts.every(function(c){return countOf(c)===1;})){arrival(1);parts.forEach(function(c){takeOf(c,1);});var id=spawn(\"fz2-device\",\"player\");set(\"device\",id);setProp(id,\"serial\",\"FZ-\"+id);done(\"s-deploy\");hideNPC();reveal(get(\"anomaly\"),\"Аномалия \"+alias(get(\"anomaly\")),true);message(\"Учёный\",\"Ну вот, заработал! Отнеси прибор в отмеченную аномалию.\",\"Установить прибор.\");}\n else if(a===\"sissue\"&&p===\"s-vanish\"&&isNear(\"NPC2\")){arrival(1);give(\"fz-receiver-2\");set(\"sheet\",spawn(\"fz2-sheet\",\"player\"));setCommand(\"fz-receiver-2\",\"n2tune\",{enabled:true});done(\"s-tune\");hideNPC();message(\"Учёный\",\"Настрой приёмник по листу; лист сохрани. Прибор где-то в секторах \"+ghNames(\"s\")+\".\"+GRID_TIP,\"Настроить приёмник.\");}\n else if(a===\"ssubmit\"&&p===\"s-submit\"&&isNear(\"NPC2\")&&has(get(\"device\"))&&has(get(\"sheet\"))&&has(\"fz-receiver-2\")&&prop(get(\"device\"),\"data\")>=180000){arrival(1);take(get(\"device\"));take(get(\"sheet\"));take(\"fz-receiver-2\");done(\"s-reward\");guide(0);}\n else if(a===\"sreward\"&&p===\"s-reward\"&&isNear(\"NPC1\")){arrival(0);points(200);setP(\"e-offer\");guide(2);message(\"Куратор\",\"Инженер ищет причину исчезновения приборов. Зайди к нему.\",\"Найти Инженера.\");}\n else if(a===\"eaccept\"&&p===\"e-offer\"&&isNear(\"NPC3\")){arrival(2);startStory(\"story-e\",\"e1\");eNext();}\n else if(a===\"emap\"&&p===\"e-map\"&&isNear(\"NPC3\")){arrival(2);for(var i=1;i<=5;i++)if(!has(\"fragment\"+i))return;for(var j=1;j<=5;j++)take(\"fragment\"+j);give(\"map-item\");done(\"e-survey\");hideNPC();hidden(get(\"region\"));message(\"Инженер\",\"Карта собрана. Странный район — секторы \"+ghNames(\"e\")+\".\"+GRID_TIP,\"Дойти до секторов \"+ghNames(\"e\")+\".\");}\n else if(a===\"eissue\"&&(p===\"e-report\"||p===\"e-detector\")&&isNear(\"NPC3\")&&has(\"map-item\")){arrival(2);if(p===\"e-report\")done(\"e-detector\");give(\"detector-item\");done(\"e-hunt\");hideNPC();clearGlitch();hidden(get(\"region\"));message(\"Инженер\",\"Детектор у тебя. Возвращайся в секторы \"+ghNames(\"e\")+\".\",\"Найти источник детектором.\");if(inZone(get(\"region\")))detect();}\n else if(a===\"esubmit\"&&p===\"e-submit\"&&isNear(\"NPC3\")&&has(\"artifact-item\")&&has(\"map-item\")&&has(\"detector-item\")){arrival(2);take(\"artifact-item\");take(\"map-item\");take(\"detector-item\");done(\"e-reward\");guide(0);}\n else if(a===\"ereward\"&&p===\"e-reward\"&&isNear(\"NPC1\")){arrival(0);setP(\"free\");message(\"Куратор\",\"Вознаграждение получено. Операция «Детектор» завершена.\",\"Свободное исследование.\");}\n}\nfunction askZone(z,t,label){if(!inZone(z))return;enableInvite(z);setCommand(z,\"interact\",{hidden:true});ask(\"ask-\"+z,t,[label,\"Отмена\"],[\"ok\",\"cancel\"],{near:z});}\nfunction recommend(){var left=get(\"sCaches\").filter(function(z){return get(\"sDone\").indexOf(z)<0;});if(!left.length){navOff();return;}left.sort(function(a,b){return distanceTo(a)-distanceTo(b);});navigate(left[0],\"arrow\",\"none\");setProgress(\"s-cache\",\"Обыскано\",get(\"sDone\").length,5);}\nfunction eNext(){var i=Number(phase().slice(1)),z=get(\"eCaches\")[i-1];hidden(z);navigate(z,\"arrow\",\"none\");if(inZone(z))interact(z);}\nfunction clearGlitch(){hideIndicator(\"interference-hud\");stopTimer(\"interference-tick\");}\nfunction detect(){if((phase()!==\"e-hunt\"&&phase()!==\"e-take\")||!has(\"map-item\")||!has(\"detector-item\")||!inZone(get(\"region\")))return;clearGlitch();hidden(get(\"artifactZone\"));navigate(get(\"artifactZone\"),\"detector\",\"none\");if(!get(\"detSeen\")){set(\"detSeen\",true);message(\"Детектор\",\"Заработал детектор! Значит, я в нужном месте. Нужно следить за его показаниями.\");}if(inZone(get(\"artifactZone\")))interact(get(\"artifactZone\"));}\nfunction regionEnter(){if(!has(\"map-item\"))return;if(phase()===\"e-survey\"){set(\"interference\",19);showIndicator(\"interference-hud\");sound(\"glitch_003\");timer(\"interference-tick\",1);done(\"e-report\");guide(2);message(\"Озарение\",\"Мой ПДА выдаёт непонятные показания и сигналы. Странно… Нужно об этом сказать Инженеру.\");}else if(phase()===\"e-report\"&&!has(\"detector-item\")){showIndicator(\"interference-hud\");sound(\"glitch_003\");timer(\"interference-tick\",1);message(\"ПДА\",\"Нужен детектор. Вернись к Инженеру.\");}else if(phase()===\"e-hunt\"||phase()===\"e-take\")detect();}\nonTimer(\"interference-tick\",function(){if(!inZone(get(\"region\"))||has(\"detector-item\")||phase()!==\"e-report\"){clearGlitch();return;}set(\"interference\",Math.floor(random()*85)+10);timer(\"interference-tick\",1);});\nfunction radioFound(){\n if(phase()===\"c-hunt\"&&inHand(\"fz-receiver-1\")&&inZone(get(\"beacon\"))){done(\"c-beacon\");ghHide();retire(get(\"hint\"));reveal(get(\"beacon\"),\"Радиомаяк \"+alias(get(\"beacon\")),true);message(\"Маяк обнаружен\",\"Вот и источник сигнала. Маяк рядом.\",\"Забрать маяк.\");interact(get(\"beacon\"));}\n else if(phase()===\"s-hunt\"&&inHand(\"fz-receiver-2\")&&inZone(get(\"sTarget\"))){done(\"s-take\");ghHide();retire(get(\"sHint\"));setItemHidden(get(\"device\"),false);reveal(get(\"sTarget\"),\"Исследовательский прибор \"+alias(get(\"sTarget\")),true);message(\"Прибор найден\",\"Это тот самый прибор.\",\"Забрать прибор.\");interact(get(\"sTarget\"));}\n}\nonHand(function(){if(phase()===\"c-hand\"&&inHand(\"fz-receiver-1\")){done(\"c-hunt\");hidden(get(\"beacon\"));setCommand(\"fz-receiver-1\",\"help\",{enabled:true});message(\"Приёмник включён\",\"Маяк где-то в секторах \"+ghNames(\"c\")+\". Ориентируйся по сигналу.\"+GRID_TIP,\"Найти маяк в секторах \"+ghNames(\"c\")+\".\");}radioFound();});\nonCommand(\"fz-receiver\",\"help\",function(target,subject){if(phase()!==\"c-hunt\"||subject!==\"fz-receiver-1\"||get(\"hintUsed\"))return;guide(0);message(\"ПДА\",\"Куратор скажет, в каком секторе сигнал сильнее, и отметит его на карте. Сигнал приёмника при этом не пропадает.\",\"Найти Куратора.\");});\nonCommand(\"fz-receiver\",\"n2tune\",function(target,subject){if(phase()!==\"s-tune\"||subject!==\"fz-receiver-2\"||!has(get(\"sheet\")))return;setCommand(subject,\"n2tune\",{hidden:true});setItemText(subject,\"Перенастроен на передатчик исследовательского прибора.\");done(\"s-hunt\");hidden(get(\"sTarget\"));message(\"Приёмник настроен\",\"Возьми приёмник в руку. Чем сильнее сигнал, тем ближе прибор.\",\"Найти прибор по сигналу.\");radioFound();});\nfunction interact(z){\n var p=phase();if(!inZone(z))return;\n if(p===\"c-find\"&&z===get(\"curCache\")){done(\"c-lock\");p=phase();}\n if(p===\"c-lock\"&&z===get(\"curCache\")){askZone(z,\"Ты у тайника. Взломать замок?\",\"Взломать\");}\n else if(p===\"c-take\"&&z===get(\"curCache\"))askZone(z,\"Замок открыт. Забрать содержимое?\",\"Забрать\");\n else if(p===\"c-beacon\"&&z===get(\"beacon\")&&inHand(\"fz-receiver-1\"))askZone(z,\"Обнаружен радиомаяк. Забрать?\",\"Забрать\");\n else if(p===\"s-cache\"&&get(\"sCaches\").indexOf(z)>=0&&get(\"sDone\").indexOf(z)<0)askZone(z,\"Ты у объекта. Обыскать?\",\"Обыскать\");\n else if(p===\"s-return\"&&z===get(\"sCaches\")[4])askZone(z,\"Вернуть оба чужих предмета?\",\"Вернуть\");\n else if(p===\"s-deploy\"&&z===get(\"anomaly\"))askZone(z,\"Установить исследовательский прибор?\",\"Установить\");\n else if(p===\"s-retrieve\"&&z===get(\"anomaly\"))askZone(z,\"Забрать прибор?\",\"Забрать\");\n else if(p===\"s-take\"&&z===get(\"sTarget\")&&inHand(\"fz-receiver-2\"))askZone(z,\"Забрать исследовательский прибор?\",\"Забрать\");\n else if([\"e1\",\"e2\",\"e3\",\"e4\",\"e5\"].indexOf(p)>=0&&z===get(\"eCaches\")[Number(p.slice(1))-1]){reveal(z,\"Тайник №\"+alias(z),true);askZone(z,\"Ты у тайника №\"+alias(z)+\". Обыскать?\",\"Обыскать\");}\n else if((p===\"e-hunt\"||p===\"e-take\")&&z===get(\"artifactZone\")&&has(\"detector-item\")&&inZone(get(\"region\"))){if(p===\"e-hunt\")done(\"e-take\");reveal(z,\"Неизвестный объект\",true);askZone(z,\"Обнаружен неизвестный объект. Забрать?\",\"Забрать\");}\n}\nfunction answer(z,a){\n if(!inZone(z)||a===\"left\")return;if(a===\"cancel\"){setCommand(z,\"interact\",{enabled:true});enableInvite(z);return;}if(a!==\"ok\")return;var p=phase();\n if(p===\"c-lock\"&&z===get(\"curCache\")){minigame(\"echo-lock\",\"fz-lock-net\",\"3x3\",{leave:\"warn\",seconds:30,zone:z,text:\"Вернись к тайнику!\"});}\n else if(p===\"c-take\"&&z===get(\"curCache\")){give(\"fz-receiver-1\");retire(z);done(\"c-hand\");message(\"Приёмник\",\"Возьми его в руку через рюкзак — он включится. Чем сильнее сигнал и чаще щелчки, тем ближе маяк.\",\"Взять приёмник в руку.\");}\n else if(p===\"c-beacon\"&&z===get(\"beacon\")&&inHand(\"fz-receiver-1\")){give(\"fz-beacon-1\");retire(z);setCommand(\"fz-receiver-1\",\"help\",{hidden:true});done(\"c-back\");guide(0);message(\"Маяк в рюкзаке\",\"Возвращайся к Куратору.\",\"Сдать маяк и приёмник.\");}\n else if(p===\"s-cache\"&&get(\"sCaches\").indexOf(z)>=0&&get(\"sDone\").indexOf(z)<0){var i=get(\"sCaches\").indexOf(z),list=get(\"sDone\");list.push(z);set(\"sDone\",list);var txt=\"Пусто. Ничего полезного.\";if(i===0||i===1){var ns=parts.slice(i*3,i*3+3);ns.forEach(function(k){spawn(k,\"player\");});txt=\"Найдены: \"+partNames.slice(i*3,i*3+3).join(\", \")+ \".\";}else if(i===4){set(\"foreign\",[spawn(\"fz2-unknown-a\",\"player\"),spawn(\"fz2-unknown-b\",\"player\")]);txt=\"Незнакомая плата и модуль. Надо показать Учёному.\";}retire(z);if(list.length===5){navOff();done(\"s-check\");guide(1);message(\"Обыскано 5 из 5 · находок 3\",txt,\"Вернуться к Учёному.\");}else{recommend();message(\"Обыскано \"+list.length+\" из 5\",txt,\"Проверить оставшиеся объекты.\");}}\n else if(p===\"s-return\"&&z===get(\"sCaches\")[4]){var ids=get(\"foreign\");if(!ids.every(function(id){return has(id);}))return;ids.forEach(function(id){place(id,z);setItemHidden(id,true);setCommand(id,\"take\",{hidden:true});});retire(z);done(\"s-report\");guide(1);message(\"Возврат выполнен\",\"Оба предмета на месте.\",\"Доложить Учёному.\");}\n else if(p===\"s-deploy\"&&z===get(\"anomaly\")&&has(get(\"device\"))){var id=get(\"device\");setProp(id,\"since\",now());setCommand(id,\"take\",{enabled:false,reason:\"Идёт исследование\"});place(id,z);disableInvite(z);done(\"s-wait\");setProgress(\"s-wait\",\"Исследование, секунд\",0,180);timer(\"research\",180);timer(\"progress\",1);message(\"Исследование\",\"Прибор работает три минуты.\",\"Дождаться результата.\");}\n else if(p===\"s-retrieve\"&&z===get(\"anomaly\")){var id=get(\"device\");setItemHidden(id,true);place(id,get(\"sTarget\"));retire(z);done(\"s-vanish\");guide(1);message(\"Прибор исчез\",\"Что за чертовщина? Прибора здесь нет!\",\"Сообщить Учёному.\");}\n else if(p===\"s-take\"&&z===get(\"sTarget\")&&inHand(\"fz-receiver-2\")){give(get(\"device\"));retire(z);done(\"s-submit\");guide(1);message(\"Прибор найден\",\"Нужно отнести его Учёному.\",\"Сдать прибор, приёмник и лист.\");}\n else if([\"e1\",\"e2\",\"e3\",\"e4\",\"e5\"].indexOf(p)>=0&&z===get(\"eCaches\")[Number(p.slice(1))-1]){var i=Number(p.slice(1));give(\"fragment\"+i);retire(z);navOff();if(i===5){done(\"e-map\");guide(2);message(\"Пять фрагментов\",\"Все фрагменты собраны.\",\"Вернуться к Инженеру.\");}else{done(\"e\"+(i+1));eNext();}}\n else if(p===\"e-take\"&&z===get(\"artifactZone\")&&has(\"detector-item\")&&has(\"map-item\")&&inZone(get(\"region\"))){give(\"artifact-item\");navOff();retire(z);ghHide();retire(get(\"region\"));done(\"e-submit\");guide(2);message(\"Озарение\",\"Возможно, именно этот объект перемещает приборы Учёного. Нужно показать его Инженеру.\");}\n}\nonMinigameEnd(\"echo-lock\",function(r){if(phase()!==\"c-lock\")return;if(r===\"solved\"){done(\"c-take\");message(\"Замок открыт\",\"Забери содержимое тайника.\");interact(get(\"curCache\"));}else{setCommand(get(\"curCache\"),\"interact\",{enabled:true});message(\"Замок\",\"Не вышло? Попробуй ещё раз.\");}});\nonTimer(\"progress\",function(){if(phase()!==\"s-wait\")return;setProgress(\"s-wait\",\"Исследование, секунд\",Math.min(180,Math.floor((now()-prop(get(\"device\"),\"since\"))/1000)),180);timer(\"progress\",1);});\nonTimer(\"research\",function(){if(phase()!==\"s-wait\")return;var elapsed=now()-prop(get(\"device\"),\"since\");if(elapsed<180000){timer(\"research\",Math.ceil((180000-elapsed)/1000));return;}setProp(get(\"device\"),\"data\",elapsed);stopTimer(\"progress\");done(\"s-retrieve\");enableInvite(get(\"anomaly\"));message(\"Исследование завершено\",\"Замер закончен.\",\"Вернуться и забрать прибор.\");if(inZone(get(\"anomaly\")))interact(get(\"anomaly\"));});\nallZones.forEach(function(z){\n if(z.indexOf(\"sector\")===0){onEnter(z,function(){if(z===get(\"region\"))regionEnter();});onExit(z,function(){if(z===get(\"region\")){clearGlitch();if(phase()===\"e-hunt\"||phase()===\"e-take\"){navOff();retire(get(\"artifactZone\"));}}});return;}\n onEnter(z,function(){radioFound();interact(z);});\n onExit(z,function(){unask(\"ask-\"+z);if([\"e1\",\"e2\",\"e3\",\"e4\",\"e5\"].indexOf(phase())>=0&&get(\"eCaches\")[Number(phase().slice(1))-1]===z){hideZone(z);disableInvite(z);}if((phase()===\"e-hunt\"||phase()===\"e-take\")&&z===get(\"artifactZone\")){hideZone(z);disableInvite(z);}});\n onCommand(z,\"interact\",function(){interact(z);});onAnswer(\"ask-\"+z,function(a){answer(z,a);});\n});\n",
+  "mode": "code"
+ }
+}
