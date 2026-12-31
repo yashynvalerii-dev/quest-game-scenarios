@@ -3,6 +3,22 @@
  "version": 1,
  "items": [
   {
+   "slug": "kordon-brand",
+   "title": "Кордон · мир тестировщика",
+   "icon": "📟",
+   "description": "Зона пробилась наружу. Куратор в Деревне новичков — шесть уроков; после учёбы — АТП и Экспериментатор с замерами новых функций. Звание на панели ПДА.",
+   "section": "training",
+   "area": "Аэродром Brand",
+   "author": "claude",
+   "status": "lab",
+   "version": "0.1.0",
+   "updated": "2026-12-31",
+   "questId": "q-kordon",
+   "questTitle": "Кордон · мир тестировщика · v0.1 · Brand",
+   "file": "items/kordon-brand/quest.json",
+   "bytes": 29049
+  },
+  {
    "slug": "whats-new-2-brand",
    "title": "Что нового · v0.99.26–29",
    "icon": "🛠️",

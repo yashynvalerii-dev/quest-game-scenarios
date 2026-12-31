@@ -1,0 +1,881 @@
+{
+ "format": "quest-game/scenario",
+ "formatVersion": 2,
+ "id": "q-kordon",
+ "title": "Кордон · мир тестировщика · v0.1 · Brand",
+ "status": "draft",
+ "settings": {
+  "scoring": "none",
+  "mode": "self",
+  "random": "run",
+  "contact": "https://t.me/ValeriiYashyn2",
+  "areas": [
+   "area-1_02km2"
+  ]
+ },
+ "vars": [
+  {
+   "id": "rank",
+   "kind": "text",
+   "initial": "Отмычка"
+  }
+ ],
+ "participants": [],
+ "activities": [
+  {
+   "id": "main",
+   "title": "Обучение у Куратора",
+   "start": "t1",
+   "main": true
+  },
+  {
+   "id": "z1",
+   "title": "Замер: порог входа",
+   "start": "z1t",
+   "launch": "block",
+   "repeat": true,
+   "customer": "sci"
+  },
+  {
+   "id": "z2",
+   "title": "Замер: «нажми» у персонажа",
+   "start": "z2t",
+   "launch": "block",
+   "repeat": true,
+   "customer": "sci"
+  },
+  {
+   "id": "z3",
+   "title": "Замер: вопрос у тайника",
+   "start": "z3t",
+   "launch": "block",
+   "repeat": true,
+   "customer": "sci"
+  },
+  {
+   "id": "z4",
+   "title": "Замер: свой звук и вибрация",
+   "start": "z4t",
+   "launch": "block",
+   "repeat": true,
+   "customer": "sci"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "t1",
+   "type": "task",
+   "title": "Урок 1. По стрелке",
+   "text": "Иди по стрелке до Блокпоста. Стрелка показывает направление и метры.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t2",
+   "type": "task",
+   "title": "Урок 2. Вход в зону",
+   "text": "Деревня новичков обведена на карте пунктиром. Стрелки нет — смотри на карту и войди в пунктир.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t3",
+   "type": "task",
+   "title": "Урок 3. Разговор",
+   "text": "Найди дом Куратора в деревне. Можно наткнуться самому или спросить жителя: у него на карте значок «нажми».",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t4",
+   "type": "task",
+   "title": "Урок 4. Рюкзак и предмет в руке",
+   "text": "Открой рюкзак и возьми детектор в руку.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t5",
+   "type": "task",
+   "title": "Урок 5. Тайник",
+   "text": "Стрелка ведёт к схрону Куратора. Подойди — вопрос «Обыскать?» появится сам.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t6",
+   "type": "task",
+   "title": "Урок 6. Поиск прибором",
+   "text": "Держи детектор в руке и иди туда, где сигнал сильнее. Источник где-то в деревне.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "mEnd",
+   "type": "finish",
+   "text": "Обучение пройдено. Дальше — АТП.",
+   "activity": "main"
+  },
+  {
+   "id": "z1t",
+   "type": "task",
+   "title": "Замер: порог входа",
+   "text": "Иди к трубе на АТП. Заметь, когда сработает вход: с запасом около 15 м, ещё до самой трубы.",
+   "revision": 1,
+   "activity": "z1",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "z1End",
+   "type": "finish",
+   "text": "Замер завершён.",
+   "activity": "z1"
+  },
+  {
+   "id": "z2t",
+   "type": "task",
+   "title": "Замер: «нажми» у персонажа",
+   "text": "У руин на западе ждёт Механик. Подойди и нажми «нажми» у него на карте — разговор должен открыться сразу.",
+   "revision": 1,
+   "activity": "z2",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "z2End",
+   "type": "finish",
+   "text": "Замер завершён.",
+   "activity": "z2"
+  },
+  {
+   "id": "z3t",
+   "type": "task",
+   "title": "Замер: вопрос у тайника",
+   "text": "Подойди к тайнику у второй трубы. Вопрос «Обыскать?» должен появиться сам, с кнопкой «Ответить».",
+   "revision": 1,
+   "activity": "z3",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "z3End",
+   "type": "finish",
+   "text": "Замер завершён.",
+   "activity": "z3"
+  },
+  {
+   "id": "z4t",
+   "type": "task",
+   "title": "Замер: свой звук и вибрация",
+   "text": "В ⚙️ → «Свои звуки» выбери звук для сообщения. Убери телефон в карман и дойди до гаражного бокса — должны быть звук и вибрация.",
+   "revision": 1,
+   "activity": "z4",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "z4End",
+   "type": "finish",
+   "text": "Замер завершён.",
+   "activity": "z4"
+  }
+ ],
+ "edges": [
+  {
+   "from": "t1",
+   "to": "t2"
+  },
+  {
+   "from": "t2",
+   "to": "t3"
+  },
+  {
+   "from": "t3",
+   "to": "t4"
+  },
+  {
+   "from": "t4",
+   "to": "t5"
+  },
+  {
+   "from": "t5",
+   "to": "t6"
+  },
+  {
+   "from": "t6",
+   "to": "mEnd"
+  },
+  {
+   "from": "z1t",
+   "to": "z1End"
+  },
+  {
+   "from": "z2t",
+   "to": "z2End"
+  },
+  {
+   "from": "z3t",
+   "to": "z3End"
+  },
+  {
+   "from": "z4t",
+   "to": "z4End"
+  }
+ ],
+ "zones": [
+  {
+   "id": "post",
+   "title": "Блокпост",
+   "place": {
+    "kind": "object",
+    "lat": 52.0275547,
+    "lon": 13.7570669,
+    "osm": "way/223572277",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0277319,
+        13.756883
+       ],
+       [
+        52.0273453,
+        13.7570369
+       ],
+       [
+        52.0273775,
+        13.7572508
+       ],
+       [
+        52.0277641,
+        13.7570969
+       ],
+       [
+        52.0277319,
+        13.756883
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "village",
+   "title": "Деревня новичков",
+   "visible": false,
+   "invite": false,
+   "place": {
+    "kind": "circle",
+    "lat": 52.026174425,
+    "lon": 13.7569164675,
+    "radiusM": 95,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   }
+  },
+  {
+   "id": "camp",
+   "title": "Дом Куратора",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644035,
+    "lon": 13.75815307,
+    "osm": "way/1324107102",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264857,
+        13.7580642
+       ],
+       [
+        52.0265058,
+        13.7581981
+       ],
+       [
+        52.026395,
+        13.758242
+       ],
+       [
+        52.0263749,
+        13.758108
+       ],
+       [
+        52.0264857,
+        13.7580642
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "stash",
+   "title": "Схрон Куратора",
+   "place": {
+    "kind": "object",
+    "lat": 52.02579122,
+    "lon": 13.7565557,
+    "osm": "way/865263612",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0260476,
+        13.7565578
+       ],
+       [
+        52.0255682,
+        13.7567612
+       ],
+       [
+        52.0255348,
+        13.7565535
+       ],
+       [
+        52.0260143,
+        13.7563503
+       ],
+       [
+        52.0260476,
+        13.7565578
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "search",
+     "title": "Обыскать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "signal",
+   "title": "Источник сигнала",
+   "place": {
+    "kind": "object",
+    "lat": 52.02630698,
+    "lon": 13.75562235,
+    "osm": "way/865263614",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264479,
+        13.7556453
+       ],
+       [
+        52.0261891,
+        13.75575
+       ],
+       [
+        52.026166,
+        13.7555994
+       ],
+       [
+        52.0264249,
+        13.7554947
+       ],
+       [
+        52.0264479,
+        13.7556453
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "kordon-radio"
+  },
+  {
+   "id": "atp",
+   "title": "АТП",
+   "visible": false,
+   "invite": false,
+   "place": {
+    "kind": "circle",
+    "lat": 52.0266654,
+    "lon": 13.752929479999999,
+    "radiusM": 90,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
+   }
+  },
+  {
+   "id": "zp1",
+   "title": "Труба на АТП",
+   "place": {
+    "kind": "object",
+    "lat": 52.02618195,
+    "lon": 13.7536182,
+    "osm": "way/165958114",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0259456,
+        13.7538108
+       ],
+       [
+        52.0259176,
+        13.7536277
+       ],
+       [
+        52.0264183,
+        13.7534256
+       ],
+       [
+        52.0264463,
+        13.7536087
+       ],
+       [
+        52.0259456,
+        13.7538108
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "zp3",
+   "title": "Тайник у трубы",
+   "place": {
+    "kind": "object",
+    "lat": 52.0267019,
+    "lon": 13.752044,
+    "osm": "way/138623191",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.026606,
+        13.7520168
+       ],
+       [
+        52.0267433,
+        13.7519008
+       ],
+       [
+        52.0267978,
+        13.7520712
+       ],
+       [
+        52.0266605,
+        13.7521872
+       ],
+       [
+        52.026606,
+        13.7520168
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "search",
+     "title": "Обыскать",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "zp4",
+   "title": "Гаражный бокс",
+   "place": {
+    "kind": "object",
+    "lat": 52.02681365,
+    "lon": 13.75341175,
+    "osm": "way/165958081",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0266363,
+        13.7533861
+       ],
+       [
+        52.026963,
+        13.7532543
+       ],
+       [
+        52.026991,
+        13.7534374
+       ],
+       [
+        52.0266643,
+        13.7535692
+       ],
+       [
+        52.0266363,
+        13.7533861
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  }
+ ],
+ "characters": [
+  {
+   "id": "curator",
+   "title": "Куратор",
+   "icon": "🧭",
+   "place": {
+    "kind": "object",
+    "lat": 52.02644035,
+    "lon": 13.75815307,
+    "osm": "way/1324107102",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0264857,
+        13.7580642
+       ],
+       [
+        52.0265058,
+        13.7581981
+       ],
+       [
+        52.026395,
+        13.758242
+       ],
+       [
+        52.0263749,
+        13.758108
+       ],
+       [
+        52.0264857,
+        13.7580642
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": true,
+   "dialog": "{get(\"stage\") == 0: -> first}\n{get(\"stage\") >= 6: -> after}\n{get(\"lesson\")}\n-> END\n=== first ===\n{get(\"mentorName\")} меня зовут. Куратор Кордона. Видал, как Зона наружу пробилась? Теперь тут всё вокруг тебя под наблюдением.\nУчить буду по-простому: шесть уроков. Три уже за спиной — стрелка, вход в зону и разговор со мной.\n~ act(\"met\")\nДержи детектор. Открой рюкзак и возьми его в руку.\n-> END\n=== after ===\nУчёбу ты прошёл. Дальше — на АТП, к Экспериментатору {get(\"sciName\")}. Он даёт замеры: новые приборы, новые порядки.\n-> END"
+  },
+  {
+   "id": "local",
+   "title": "Житель",
+   "icon": "🧑‍🌾",
+   "place": {
+    "kind": "object",
+    "lat": 52.02615915,
+    "lon": 13.75733475,
+    "osm": "way/138623097",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0263748,
+        13.7571062
+       ],
+       [
+        52.0264153,
+        13.7573767
+       ],
+       [
+        52.0259435,
+        13.7575633
+       ],
+       [
+        52.025903,
+        13.7572928
+       ],
+       [
+        52.0263748,
+        13.7571062
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": true,
+   "dialog": "Я {get(\"localName\")}, местный. Куратора ищешь? Его дом — панельный, у дороги, северо-восточнее школы. Сейчас на карте покажу.\n~ act(\"tell\")\n-> END"
+  },
+  {
+   "id": "sci",
+   "title": "Экспериментатор",
+   "icon": "🔬",
+   "place": {
+    "kind": "object",
+    "lat": 52.0269641,
+    "lon": 13.75264397,
+    "osm": "way/138623192",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0270385,
+        13.7524514
+       ],
+       [
+        52.027104,
+        13.7526424
+       ],
+       [
+        52.0268897,
+        13.7528366
+       ],
+       [
+        52.0268242,
+        13.7526455
+       ],
+       [
+        52.0270385,
+        13.7524514
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": true,
+   "dialog": "-> menu\n=== menu ===\n{get(\"zRun\") != \"\": Сначала закончи текущий замер — «{get(\"zRun\")}». -> END}\nЯ {get(\"sciName\")}. На АТП проверяем новое. Один замер за раз, в конце скажешь, всё ли сработало. Что берём?\n+ [Порог входа в зону]\n    ~ act(\"z1\")\n    -> END\n+ [«Нажми» у персонажа]\n    ~ act(\"z2\")\n    -> END\n+ [Вопрос у тайника]\n    ~ act(\"z3\")\n    -> END\n+ [Свой звук и вибрация]\n    ~ act(\"z4\")\n    -> END\n+ [Потом] -> END"
+  },
+  {
+   "id": "mech",
+   "title": "Механик",
+   "icon": "🔧",
+   "place": {
+    "kind": "object",
+    "lat": 52.02634243,
+    "lon": 13.75164725,
+    "osm": "way/138623193",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0261131,
+        13.7517232
+       ],
+       [
+        52.0265344,
+        13.7514297
+       ],
+       [
+        52.0265718,
+        13.7515713
+       ],
+       [
+        52.0261504,
+        13.7518648
+       ],
+       [
+        52.0261131,
+        13.7517232
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": true,
+   "dialog": "Ты нажал «нажми» — и разговор открылся сразу, без лишних экранов. Это и был замер. Передай {get(\"sciName\")}, что связь есть.\n~ act(\"z2done\")\n-> END"
+  }
+ ],
+ "hud": [
+  {
+   "id": "rank",
+   "title": "Звание",
+   "icon": "🎖",
+   "show": "text",
+   "source": {
+    "kind": "var",
+    "ref": "rank"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "detector",
+   "title": "Детектор",
+   "icon": "📟",
+   "wear": "hand",
+   "sensor": {
+    "tag": "kordon-radio",
+    "range": 250,
+    "label": "сигнал"
+   },
+   "text": "Возьми в руку — сигнал включается сам."
+  },
+  {
+   "id": "det",
+   "of": "detector",
+   "start": {
+    "where": "nowhere"
+   }
+  }
+ ],
+ "script": {
+  "code": "\nvar NICK = {\"mentor\": [[\"Седой\", 18], [\"Дед\", 18], [\"Старшой\", 4], [\"Батя\", 6], [\"Тихий\", 12], [\"Учитель\", 3], [\"Отшельник\", 2], [\"Кордонский\", 4]], \"researcher\": [[\"Линза\", 2], [\"Керн\", 2], [\"Пробник\", 6], [\"Спектр\", 2], [\"Ботаник\", 18], [\"Профессор\", 6], [\"Лаборант\", 6], [\"Очкарик\", 2], [\"Дозиметрист\", 2], [\"Замерщик\", 6], [\"Аспирант\", 1]], \"local\": [[\"Зелёный\", 18], [\"Салага\", 12], [\"Новенький\", 6], [\"Дачник\", 2], [\"Сторож\", 2], [\"Огородник\", 1], [\"Почтальон\", 1], [\"Курилка\", 2], [\"Студент\", 3], [\"Пастух\", 1], [\"Рыбак\", 1]], \"mechanic\": [[\"Шплинт\", 2], [\"Заклёпка\", 2], [\"Хомут\", 2], [\"Ключник\", 2], [\"Подшипник\", 1], [\"Мазут\", 6], [\"Гайка\", 4], [\"Болт\", 2], [\"Технарь\", 12], [\"Сварной\", 2], [\"Кардан\", 1], [\"Слесарь\", 6]]};\nvar RANKS = [\"Отмычка\", \"Новичок\", \"Сталкер\", \"Бывалый\"];\nvar ZTITLE = {z1: \"Порог входа\", z2: \"«Нажми» у персонажа\", z3: \"Вопрос у тайника\", z4: \"Свой звук и вибрация\"};\nfunction pick(rows) { var t = 0, i; for (i = 0; i < rows.length; i++) t += rows[i][1]; var r = random() * t; for (i = 0; i < rows.length; i++) { r -= rows[i][1]; if (r < 0) return rows[i][0]; } return rows[rows.length - 1][0]; }\nfunction message(t, body, insight) { var o = {title: t, diary: true}; if (insight) o.insight = insight; popup(\"k-msg\", body, o); }\nfunction rankUp(n) { if (get(\"rankN\") >= n) return; set(\"rankN\", n); set(\"rank\", RANKS[n]); message(\"Новое звание: \" + RANKS[n], \"Звание видно на панели ПДА рядом с ником.\", \"\"); }\nonStart(function () {\n  set(\"mentorName\", pick(NICK.mentor)); set(\"sciName\", pick(NICK.researcher)); set(\"localName\", pick(NICK.local)); set(\"mechName\", pick(NICK.mechanic));\n  set(\"stage\", 0); set(\"zRun\", \"\"); set(\"zDone\", 0); set(\"rankN\", 0); set(\"rank\", RANKS[0]); set(\"lesson\", \"\");\n  [\"post\", \"camp\", \"stash\", \"signal\", \"atp\", \"zp1\", \"zp3\", \"zp4\"].forEach(function (z) { hideZone(z); });\n  enableZone(\"post\"); showZone(\"post\"); navigate(\"post\", \"arrow\", \"exact\");\n  message(\"Кордон · Пробой\", \"Здесь Зона пробилась наружу — участок вокруг тебя теперь под наблюдением. Куратор \" + get(\"mentorName\") + \" ждёт в Деревне новичков. Первый урок простой: иди по стрелке до Блокпоста.\", \"Дойти до Блокпоста.\");\n});\n// lesson 1 — the arrow\nonEnter(\"post\", function () {\n  if (!taskOpen(\"t1\")) return;\n  completeTask(\"t1\"); navOff(); hideZone(\"post\"); disableZone(\"post\");\n  showZone(\"village\"); enableZone(\"village\");\n  message(\"Урок 1 пройден\", \"Стрелка довела. Теперь без неё: Деревня новичков обведена на карте пунктиром — войди в него.\", \"Войти в Деревню новичков.\");\n});\n// lesson 2 — the zone entry\nonEnter(\"village\", function () {\n  if (!taskOpen(\"t2\")) return;\n  completeTask(\"t2\"); show(\"local\"); enableInvite(\"local\"); enableZone(\"camp\"); timer(\"lost\", 180);\n  message(\"Урок 2 пройден\", \"Вход засчитан чуть раньше границы — у зоны есть запас около 15 м под неточный GPS. Теперь найди дом Куратора: сам или через жителя у школы.\", \"Найти Куратора.\");\n});\nfunction found(how) {\n  if (get(\"found\")) return; set(\"found\", true);\n  show(\"curator\"); enableInvite(\"curator\"); showZone(\"camp\"); stopTimer(\"lost\");\n  if (taskOpen(\"t3\")) setTaskText(\"t3\", \"Дом найден. Подойди к Куратору и нажми «нажми» — разговор откроется сразу.\");\n  message(\"Дом Куратора\", how, \"Поговорить с Куратором.\");\n}\nonTimer(\"lost\", function () { if (!get(\"found\")) message(\"Озарение\", \"Я хожу кругами. Спрошу жителя у школы — у него значок «нажми».\", \"Поговорить с жителем.\"); });\nonEnter(\"camp\", function () { found(\"Ты сам нашёл дом Куратора.\"); });\n// lesson 3 — the talk; lesson 4 — backpack and hand\nfunction act(a) {\n  if (a === \"tell\") { found(\"Житель показал дом Куратора.\"); return; }\n  if (a === \"met\") {\n    if (!taskOpen(\"t3\")) return;\n    set(\"stage\", 3); completeTask(\"t3\"); rankUp(1); give(\"det\");\n    set(\"lesson\", \"Возьми детектор в руку: рюкзак → детектор → «В руку».\");\n    tabHint(\"bag\", \"normal\");\n    return;\n  }\n  if (a === \"z2done\") { if (taskOpen(\"z2t\")) feedback(\"z2\"); return; }\n  if (ZTITLE[a]) startZ(a);\n}\nonHand(\"det\", function () {\n  if (taskOpen(\"t4\") && inHand(\"det\")) {\n    completeTask(\"t4\"); set(\"stage\", 4);\n    set(\"lesson\", \"Схрон рядом, иди по стрелке. Подойдёшь — вопрос «Обыскать?» появится сам.\");\n    showZone(\"stash\"); enableZone(\"stash\"); navigate(\"stash\", \"arrow\", \"exact\");\n    message(\"Урок 4 пройден\", \"Детектор в руке — внизу его показатель. Пока он молчит. Следующий урок: схрон Куратора.\", \"Обыскать схрон.\");\n    return;\n  }\n  if (taskOpen(\"t6\")) setTaskText(\"t6\", inHand(\"det\") ? \"Иди туда, где сигнал сильнее. Источник где-то в деревне.\" : \"Детектор убран. Возьми его в руку, чтобы видеть сигнал.\");\n  sigCheck();\n});\n// lesson 5 — the cache asks on arrival (D-109)\nfunction askSearch(z, name) { ask(\"ask-\" + z, name + \": обыскать?\", [\"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: z}); }\nonEnter(\"stash\", function () { if (taskOpen(\"t5\")) { navOff(); setCommand(\"stash\", \"search\", {enabled: true}); askSearch(\"stash\", \"Схрон Куратора\"); } });\nonExit(\"stash\", function () { setCommand(\"stash\", \"search\", {enabled: false}); unask(\"ask-stash\"); });\nonCommand(\"stash\", \"search\", function () { if (taskOpen(\"t5\")) askSearch(\"stash\", \"Схрон Куратора\"); });\nonAnswer(\"ask-stash\", function (a) {\n  if (a !== \"yes\" || !taskOpen(\"t5\")) return;\n  setStepResult(\"t5\", \"✅\", \"аптечка и записка\"); setCommand(\"stash\", \"search\", {hidden: true}); hideZone(\"stash\");\n  completeTask(\"t5\"); set(\"stage\", 5);\n  set(\"lesson\", \"Детектор в руке, иди на сигнал. Источник в деревне.\");\n  enableZone(\"signal\"); timer(\"sig\", 180);\n  message(\"Урок 5 пройден\", \"В схроне записка: «Где-то в деревне фонит. Возьми детектор в руку и найди источник по сигналу».\", \"Найти источник сигнала.\");\n});\n// lesson 6 — the detector: counts at the source WITH the detector in hand, whichever comes last\nfunction sigCheck() {\n  if (!(taskOpen(\"t6\") && inHand(\"det\") && inZone(\"signal\"))) return;\n  completeTask(\"t6\"); set(\"stage\", 6); stopTimer(\"sig\"); rankUp(2);\n  showZone(\"signal\");\n  showZone(\"atp\"); enableZone(\"atp\"); navigate(\"atp\", \"arrow\", \"area\");\n  message(\"Обучение пройдено\", \"Источник найден. Куратор \" + get(\"mentorName\") + \": «Учёбу прошёл. Иди на АТП — там Экспериментатор \" + get(\"sciName\") + \", он даёт замеры».\", \"Дойти до АТП.\");\n}\nonEnter(\"signal\", function () { sigCheck(); });\nonTimer(\"sig\", function () { if (taskOpen(\"t6\")) message(\"Озарение\", \"Сигнал сильнее у столовой — западнее школы.\", \"Искать у столовой.\"); });\n// ATP — the experimenter's board\nonEnter(\"atp\", function () {\n  if (get(\"atpOpen\")) return; set(\"atpOpen\", true);\n  navOff(); show(\"sci\"); enableInvite(\"sci\");\n  message(\"АТП\", \"Экспериментатор \" + get(\"sciName\") + \" на месте — у него значок «нажми». Замеры: новые функции и прогон старых. Один замер за раз.\", \"Взять замер у Экспериментатора.\");\n});\nfunction startZ(z) {\n  if (get(\"zRun\") !== \"\") return;\n  set(\"zRun\", ZTITLE[z]); startActivity(z);\n  if (z === \"z1\") { showZone(\"zp1\"); enableZone(\"zp1\"); navigate(\"zp1\", \"arrow\", \"exact\"); }\n  if (z === \"z2\") { show(\"mech\"); enableInvite(\"mech\"); }\n  if (z === \"z3\") { showZone(\"zp3\"); enableZone(\"zp3\"); }\n  if (z === \"z4\") { showZone(\"zp4\"); enableZone(\"zp4\"); }\n}\nonEnter(\"zp1\", function () { if (taskOpen(\"z1t\")) { navOff(); message(\"Сработало\", \"Вход засчитан. Сколько метров было до трубы? Около 15 — норма.\", \"\"); feedback(\"z1\"); } });\nonEnter(\"zp3\", function () { if (taskOpen(\"z3t\")) { setCommand(\"zp3\", \"search\", {enabled: true}); askSearch(\"zp3\", \"Тайник у трубы\"); } });\nonExit(\"zp3\", function () { setCommand(\"zp3\", \"search\", {enabled: false}); unask(\"ask-zp3\"); });\nonCommand(\"zp3\", \"search\", function () { if (taskOpen(\"z3t\")) askSearch(\"zp3\", \"Тайник у трубы\"); });\nonAnswer(\"ask-zp3\", function (a) { if (a === \"yes\" && taskOpen(\"z3t\")) { setStepResult(\"z3t\", \"✅\", \"найдено\"); setCommand(\"zp3\", \"search\", {hidden: true}); feedback(\"z3\"); } });\nonEnter(\"zp4\", function () { if (taskOpen(\"z4t\")) { message(\"Сигнал\", \"Это сообщение должно было прозвучать твоим звуком и с вибрацией.\", \"\"); feedback(\"z4\"); } });\nfunction feedback(z) { ask(\"fb-\" + z, \"Замер «\" + ZTITLE[z] + \"»: всё сработало?\", [\"Да\", \"Нет\", \"Было странно\"], [\"ok\", \"no\", \"odd\"]); }\n[\"z1\", \"z2\", \"z3\", \"z4\"].forEach(function (z) {\n  onAnswer(\"fb-\" + z, function (a) {\n    say(\"Отзыв по замеру «\" + ZTITLE[z] + \"»: \" + (a === \"ok\" ? \"всё сработало\" : a === \"no\" ? \"не сработало\" : \"было странно\"));\n    if (z === \"z1\") hideZone(\"zp1\");\n    if (z === \"z2\") hide(\"mech\");\n    if (z === \"z3\") hideZone(\"zp3\");\n    if (z === \"z4\") hideZone(\"zp4\");\n    completeTask(z + \"t\"); set(\"zRun\", \"\");\n    if (!get(\"did-\" + z)) { set(\"did-\" + z, true); set(\"zDone\", get(\"zDone\") + 1); }\n    if (get(\"zDone\") >= 3) rankUp(3);\n    message(\"Замер записан\", \"Отзыв ушёл в отчёт. Следующий замер — у Экспериментатора.\", \"\");\n  });\n});\n"
+ }
+}
