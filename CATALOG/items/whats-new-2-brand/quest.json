@@ -2,7 +2,7 @@
  "format": "quest-game/scenario",
  "formatVersion": 2,
  "id": "q-whats-new-2-brand",
- "title": "Что нового · v0.99.26–33 · аэродром Brand · деревня (испр. 4)",
+ "title": "Что нового · v0.99.26–34 · аэродром Brand · район тайников",
  "status": "draft",
  "settings": {
   "scoring": "none",
@@ -24,7 +24,7 @@
   {
    "id": "caches",
    "title": "Три тайника",
-   "start": "k1",
+   "start": "kp",
    "launch": "block"
   }
  ],
@@ -112,6 +112,19 @@
    "activity": "main"
   },
   {
+   "id": "kp",
+   "type": "parallel",
+   "title": "Обыскать район: {var:searched} из 3",
+   "text": "Три тайника в любом порядке. Подойди — вопрос «Обыскать?» появится сам.",
+   "tasks": [
+    "k1",
+    "k2",
+    "k3"
+   ],
+   "need": "all",
+   "activity": "caches"
+  },
+  {
    "id": "k1",
    "type": "task",
    "title": "{zone:cache1}",
@@ -193,15 +206,7 @@
    "to": "mEnd"
   },
   {
-   "from": "k1",
-   "to": "k2"
-  },
-  {
-   "from": "k2",
-   "to": "k3"
-  },
-  {
-   "from": "k3",
+   "from": "kp",
    "to": "cEnd"
   }
  ],
@@ -310,9 +315,9 @@
    "title": "Объект 31",
    "place": {
     "kind": "object",
-    "lat": 52.02785558,
-    "lon": 13.75520632,
-    "osm": "way/165958123",
+    "lat": 52.02865425,
+    "lon": 13.75701185,
+    "osm": "way/1377271827",
     "radiusM": 12,
     "playerRadiusM": 15,
     "exitBufferPct": 15,
@@ -321,28 +326,24 @@
      "rings": [
       [
        [
-        52.027707,
-        13.7548662
+        52.0286249,
+        13.7569891
        ],
        [
-        52.0278587,
-        13.754805
+        52.0286356,
+        13.7570552
        ],
        [
-        52.0278716,
-        13.7548896
+        52.0286836,
+        13.7570346
        ],
        [
-        52.0279961,
-        13.7557048
+        52.0286729,
+        13.7569685
        ],
        [
-        52.0278445,
-        13.755766
-       ],
-       [
-        52.027707,
-        13.7548662
+        52.0286249,
+        13.7569891
        ]
       ]
      ]
@@ -363,9 +364,9 @@
    "title": "Объект 42",
    "place": {
     "kind": "object",
-    "lat": 52.02712727,
-    "lon": 13.75598998,
-    "osm": "way/865263610",
+    "lat": 52.02864518,
+    "lon": 13.75662825,
+    "osm": "way/223572283",
     "radiusM": 12,
     "playerRadiusM": 15,
     "exitBufferPct": 15,
@@ -374,24 +375,24 @@
      "rings": [
       [
        [
-        52.0273084,
-        13.7560171
+        52.0288108,
+        13.7564387
        ],
        [
-        52.0269806,
-        13.7561649
+        52.0284437,
+        13.756594
        ],
        [
-        52.0269461,
-        13.7559628
+        52.0284796,
+        13.7568178
        ],
        [
-        52.027274,
-        13.7558151
+        52.0288466,
+        13.7566625
        ],
        [
-        52.0273084,
-        13.7560171
+        52.0288108,
+        13.7564387
        ]
       ]
      ]
@@ -412,9 +413,9 @@
    "title": "Объект 33",
    "place": {
     "kind": "object",
-    "lat": 52.02693763,
-    "lon": 13.75534195,
-    "osm": "way/865263615",
+    "lat": 52.02874078,
+    "lon": 13.75739395,
+    "osm": "way/138621937",
     "radiusM": 12,
     "playerRadiusM": 15,
     "exitBufferPct": 15,
@@ -423,24 +424,24 @@
      "rings": [
       [
        [
-        52.0272355,
-        13.7553205
+        52.028738,
+        13.7570996
        ],
        [
-        52.027186,
-        13.7551059
+        52.0288333,
+        13.757647
        ],
        [
-        52.0266381,
-        13.7553688
+        52.0287436,
+        13.7576883
        ],
        [
-        52.0266909,
-        13.7555726
+        52.0286482,
+        13.7571409
        ],
        [
-        52.0272355,
-        13.7553205
+        52.028738,
+        13.7570996
        ]
       ]
      ]
@@ -455,6 +456,20 @@
      "on": false
     }
    ]
+  },
+  {
+   "id": "area",
+   "title": "Район тайников",
+   "visible": false,
+   "invite": false,
+   "place": {
+    "kind": "circle",
+    "lat": 52.028680066666674,
+    "lon": 13.757011349999999,
+    "radiusM": 52,
+    "playerRadiusM": 10,
+    "exitBufferPct": 15
+   }
   }
  ],
  "characters": [
@@ -569,6 +584,6 @@
   }
  ],
  "script": {
-  "code": "\nvar CACHES = [{z: \"cache1\", t: \"k1\", name: \"Тайник «Ржавый»\", loot: false}, {z: \"cache2\", t: \"k2\", name: \"Тайник «Кварц-Север»\", loot: true}, {z: \"cache3\", t: \"k3\", name: \"Тайник «Сухой»\", loot: false}];\nfunction message(t, body, insight) { var o = {title: t, diary: true}; if (insight) o.insight = insight; popup(\"wn-msg\", body, o); }\nfunction step(n, t) { ask(\"s\" + n, t, [\"Готово\"]); }\nonStart(function () {\n  showZone(\"village\"); enableZone(\"village\"); navigate(\"village\", \"arrow\", \"area\");\n  zoneTitle(\"camp\", \"Стоянка куратора «Перевал-Ветер»\"); hideZone(\"camp\"); enableZone(\"camp\");\n  zoneTitle(\"beacon\", \"Сцена «Эхо»\"); hideZone(\"beacon\"); enableZone(\"beacon\");\n  CACHES.forEach(function (c) { zoneTitle(c.z, c.name); hideZone(c.z); disableZone(c.z); });\n  message(\"Что нового · v0.99.26–29\", \"Обзор исправлений после испытаний. Панель режима разработчика — полоса под картой, карта не закрыта. Сначала найди деревню: Куратор живёт где-то в ней.\", \"Найти деревню.\");\n});\n// nested locations (STUDIO_GUIDE 3.11): the village first, the curator hidden in it — by chance, by the clue, or the local's word\nfunction found(how) {\n  if (get(\"found\")) return; set(\"found\", true);\n  show(\"NPC1\"); enableInvite(\"NPC1\"); showZone(\"camp\"); navOff();\n  if (taskOpen(\"t1\")) setTaskText(\"t1\", \"Дом найден — {zone:camp}. Подойди к нему.\");\n  message(\"Дом найден\", how + \" На карте у Куратора теперь одна метка в две строки: имя и название стоянки (раньше они наезжали друг на друга).\", \"Дойти до стоянки.\");\n}\nonEnter(\"village\", function () {\n  if (!taskOpen(\"t0\")) return;\n  completeTask(\"t0\"); zoneTitle(\"village\", \"Деревня «Перевал»\"); show(\"local\"); navOff();\n  timer(\"lost\", 120);\n  message(\"Деревня «Перевал»\", \"Ты в деревне. Куратор живёт где-то здесь — осмотрись или расспроси жителя у школы: у него на карте значок «нажми». Смотри: карточка задания называет место сюжетным именем.\", \"Найти дом Куратора.\");\n});\nonTimer(\"lost\", function () { if (!get(\"found\")) message(\"Озарение\", \"Я хожу кругами. Надо спросить жителя — он у школы.\", \"Поговорить с жителем.\"); });\nfunction act(a) { if (a === \"tell\") found(\"Житель показал, где стоянка.\"); }\nonEnter(\"camp\", function () {\n  found(\"Ты сам наткнулся на нужный дом.\");\n  if (!taskOpen(\"t1\")) return;\n  completeTask(\"t1\");\n  give(\"rcv\");\n  message(\"Приёмник у тебя\", \"Смотри на карточку задания: пока приёмник в рюкзаке, там «Возьми приёмник в руку». Возьми — и текст сам сменится (setTaskText). Убери — снова подскажет.\", \"Взять приёмник в руку.\");\n});\nonHand(\"rcv\", function () {\n  if (!taskOpen(\"t2\")) return;\n  if (inHand(\"rcv\")) { setTaskText(\"t2\", \"Ориентируйся по уровню сигнала — маяк рядом, место — {zone:beacon}.\"); beaconFound(); }\n  else setTaskText(\"t2\", \"Убрал приёмник? Возьми его снова, чтобы продолжить поиск.\");\n});\n// the beacon counts when the player is at it WITH the receiver in hand — whichever comes last: walking in or taking it\nfunction atBeacon() { return taskOpen(\"t2\") && inHand(\"rcv\") && inZone(\"beacon\"); }\nonEnter(\"beacon\", function () { beaconFound(); });\nfunction beaconFound() {\n  if (!atBeacon()) return;\n  completeTask(\"t2\");\n  startActivity(\"caches\");\n  CACHES.forEach(function (c) { showZone(c.z); enableZone(c.z); enableInvite(c.z); });\n  navigate(\"cache1\", \"arrow\", \"exact\"); // the caches are 40–65 m from the beacon: the arrow leads to the next one\n  message(\"Маяк найден\", \"Теперь чек-лист: три тайника в 40–65 м отсюда, стрелка ведёт к очередному. Дойдёшь до тайника — вопрос «Обыскать?» появится сам (на карте «нажми», внизу «Ответить»); после «Отмена» — кнопка «Обыскать» в «Сейчас». Пустой тайник отметится ❌ (пусто), полный — ✅ (найдено), но оба засчитаны.\", \"Обыскать три тайника.\");\n}\nCACHES.forEach(function (c) {\n  // owner 2026-12-30: a context invitation on arrival — the question comes by itself (D-055 «нажми» on the map, «Ответить»\n  // at the bottom); after «Отмена» the command button stays as the way to ask again\n  onEnter(c.z, function () { if (taskOpen(c.t)) { setCommand(c.z, \"search\", {enabled: true}); ask(\"ask-\" + c.z, c.name + \": обыскать?\", [\"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: c.z}); } });\n  onExit(c.z, function () { setCommand(c.z, \"search\", {enabled: false}); unask(\"ask-\" + c.z); });\n  onCommand(c.z, \"search\", function () { if (taskOpen(c.t)) ask(\"ask-\" + c.z, c.name + \": обыскать?\", [\"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: c.z}); });\n  onAnswer(\"ask-\" + c.z, function (a) {\n    if (a !== \"yes\" || !taskOpen(c.t)) return;\n    setStepResult(c.t, c.loot ? \"✅\" : \"❌\", c.loot ? \"найдено\" : \"пусто\");\n    setCommand(c.z, \"search\", {hidden: true}); disableInvite(c.z); hideZone(c.z);\n    completeTask(c.t);\n    var next = CACHES.filter(function (x) { return taskOpen(x.t); })[0];\n    if (next) navigate(next.z, \"arrow\", \"exact\"); else navOff();\n  });\n});\nonFinish(\"cEnd\", function () {\n  message(\"onFinish(«cEnd»)\", \"Это сообщение пришло из обработчика конкретного финала активности — раньше такой код давал ошибку.\", \"\");\n  step(1, \"Жест вниз: потяни экран сверху вниз — страница больше не перезагружается.\");\n});\nonAnswer(\"s1\", function () { step(2, \"Без связи: включи режим полёта и перезагрузи страницу — игра откроется из памяти телефона за пару секунд (после первого открытия v0.99.27 со связью). Выключи режим полёта.\"); });\nonAnswer(\"s2\", function () { step(3, \"Сетка на мелком масштабе: включи сетку Geohash в ⚙️ и сильно отдали карту — страница не зависает, сетка просто прячется.\"); });\nonAnswer(\"s3\", function () { completeTask(\"t3\"); });\n"
+  "code": "\nvar CACHES = [{z: \"cache1\", t: \"k1\", name: \"Тайник «Ржавый»\", loot: false}, {z: \"cache2\", t: \"k2\", name: \"Тайник «Кварц-Север»\", loot: true}, {z: \"cache3\", t: \"k3\", name: \"Тайник «Сухой»\", loot: false}];\nfunction message(t, body, insight) { var o = {title: t, diary: true}; if (insight) o.insight = insight; popup(\"wn-msg\", body, o); }\nfunction step(n, t) { ask(\"s\" + n, t, [\"Готово\"]); }\nonStart(function () {\n  showZone(\"village\"); enableZone(\"village\"); navigate(\"village\", \"arrow\", \"area\");\n  zoneTitle(\"camp\", \"Стоянка куратора «Перевал-Ветер»\"); hideZone(\"camp\"); enableZone(\"camp\");\n  zoneTitle(\"beacon\", \"Сцена «Эхо»\"); hideZone(\"beacon\"); enableZone(\"beacon\");\n  CACHES.forEach(function (c) { zoneTitle(c.z, c.name); hideZone(c.z); disableZone(c.z); });\n  message(\"Что нового · v0.99.26–29\", \"Обзор исправлений после испытаний. Панель режима разработчика — полоса под картой, карта не закрыта. Сначала найди деревню: Куратор живёт где-то в ней.\", \"Найти деревню.\");\n});\n// nested locations (STUDIO_GUIDE 3.11): the village first, the curator hidden in it — by chance, by the clue, or the local's word\nfunction found(how) {\n  if (get(\"found\")) return; set(\"found\", true);\n  show(\"NPC1\"); enableInvite(\"NPC1\"); showZone(\"camp\"); navOff();\n  if (taskOpen(\"t1\")) setTaskText(\"t1\", \"Дом найден — {zone:camp}. Подойди к нему.\");\n  message(\"Дом найден\", how + \" На карте у Куратора теперь одна метка в две строки: имя и название стоянки (раньше они наезжали друг на друга).\", \"Дойти до стоянки.\");\n}\nonEnter(\"village\", function () {\n  if (!taskOpen(\"t0\")) return;\n  completeTask(\"t0\"); zoneTitle(\"village\", \"Деревня «Перевал»\"); show(\"local\"); navOff();\n  timer(\"lost\", 120);\n  message(\"Деревня «Перевал»\", \"Ты в деревне. Куратор живёт где-то здесь — осмотрись или расспроси жителя у школы: у него на карте значок «нажми». Смотри: карточка задания называет место сюжетным именем.\", \"Найти дом Куратора.\");\n});\nonTimer(\"lost\", function () { if (!get(\"found\")) message(\"Озарение\", \"Я хожу кругами. Надо спросить жителя — он у школы.\", \"Поговорить с жителем.\"); });\nfunction act(a) { if (a === \"tell\") found(\"Житель показал, где стоянка.\"); }\nonEnter(\"camp\", function () {\n  found(\"Ты сам наткнулся на нужный дом.\");\n  if (!taskOpen(\"t1\")) return;\n  completeTask(\"t1\");\n  give(\"rcv\");\n  message(\"Приёмник у тебя\", \"Смотри на карточку задания: пока приёмник в рюкзаке, там «Возьми приёмник в руку». Возьми — и текст сам сменится (setTaskText). Убери — снова подскажет.\", \"Взять приёмник в руку.\");\n});\nonHand(\"rcv\", function () {\n  if (!taskOpen(\"t2\")) return;\n  if (inHand(\"rcv\")) { setTaskText(\"t2\", \"Ориентируйся по уровню сигнала — маяк рядом, место — {zone:beacon}.\"); beaconFound(); }\n  else setTaskText(\"t2\", \"Убрал приёмник? Возьми его снова, чтобы продолжить поиск.\");\n});\n// the beacon counts when the player is at it WITH the receiver in hand — whichever comes last: walking in or taking it\nfunction atBeacon() { return taskOpen(\"t2\") && inHand(\"rcv\") && inZone(\"beacon\"); }\nonEnter(\"beacon\", function () { beaconFound(); });\nfunction beaconFound() {\n  if (!atBeacon()) return;\n  completeTask(\"t2\");\n  set(\"searched\", 0);\n  startActivity(\"caches\");\n  hideZone(\"area\"); enableZone(\"area\");\n  navigate(\"area\", \"arrow\", \"area\"); // the arrow leads to the search area, not to a cache\n  message(\"Маяк найден\", \"Стрелка ведёт в район тайников. Войдёшь — район обозначится пунктиром, и на карте появятся три тайника: обыщи их в любом порядке, без стрелки.\", \"Дойти до района тайников.\");\n}\n// owner 2026-12-31: the area first (an arrow), inside it the caches in any order (no arrow), each asks on arrival (D-109)\nonEnter(\"area\", function () {\n  if (get(\"inArea\")) return; set(\"inArea\", true);\n  zoneTitle(\"area\", \"Район тайников «Склады»\"); showZone(\"area\"); navOff();\n  CACHES.forEach(function (c) { showZone(c.z); enableZone(c.z); disableInvite(c.z); });\n  message(\"Район тайников «Склады»\", \"Здесь три тайника — смотри карту и обыщи их в любом порядке. Подойдёшь — внизу появится «Обыскать? — Ответить». Пустой отметится ❌ (пусто), полный ✅ (найдено).\", \"Обыскать три тайника.\");\n});\nCACHES.forEach(function (c) {\n  onEnter(c.z, function () { if (taskOpen(c.t)) { setCommand(c.z, \"search\", {enabled: true}); ask(\"ask-\" + c.z, c.name + \": обыскать?\", [\"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: c.z}); } });\n  onExit(c.z, function () { setCommand(c.z, \"search\", {enabled: false}); unask(\"ask-\" + c.z); });\n  onCommand(c.z, \"search\", function () { if (taskOpen(c.t)) ask(\"ask-\" + c.z, c.name + \": обыскать?\", [\"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: c.z}); });\n  onAnswer(\"ask-\" + c.z, function (a) {\n    if (a !== \"yes\" || !taskOpen(c.t)) return;\n    setStepResult(c.t, c.loot ? \"✅\" : \"❌\", c.loot ? \"найдено\" : \"пусто\");\n    setCommand(c.z, \"search\", {hidden: true}); hideZone(c.z);\n    set(\"searched\", get(\"searched\") + 1);\n    completeTask(c.t);\n  });\n});\nonFinish(\"cEnd\", function () {\n  message(\"onFinish(«cEnd»)\", \"Это сообщение пришло из обработчика конкретного финала активности — раньше такой код давал ошибку.\", \"\");\n  step(1, \"Жест вниз: потяни экран сверху вниз — страница больше не перезагружается.\");\n});\nonAnswer(\"s1\", function () { step(2, \"Без связи: включи режим полёта и перезагрузи страницу — игра откроется из памяти телефона за пару секунд (после первого открытия v0.99.27 со связью). Выключи режим полёта.\"); });\nonAnswer(\"s2\", function () { step(3, \"Сетка на мелком масштабе: включи сетку Geohash в ⚙️ и сильно отдали карту — страница не зависает, сетка просто прячется.\"); });\nonAnswer(\"s3\", function () { completeTask(\"t3\"); });\n"
  }
 }
