@@ -1,62 +1,956 @@
 {
-  "schemaVersion": 1,
-  "locale": "ru",
-  "byRole": {
-    "trader": [
-      "Жмот",
-      "Счётчик",
-      "Мелочь",
-      "Завсклад",
-      "Пломба"
-    ],
-    "guide": [
-      "Обход",
-      "Кромка",
-      "Тропник",
-      "Заречный",
-      "Верста"
-    ],
-    "mechanic": [
-      "Шплинт",
-      "Заклёпка",
-      "Хомут",
-      "Ключник",
-      "Подшипник"
-    ],
-    "radioOperator": [
-      "Шорох",
-      "Контакт",
-      "Паяльник",
-      "Феррит",
-      "Волна"
-    ],
-    "scout": [
-      "Мох",
-      "Прищур",
-      "Перелаз",
-      "Камыш",
-      "Откос"
-    ],
-    "researcher": [
-      "Линза",
-      "Керн",
-      "Пробник",
-      "Спектр",
-      "Ртуть"
-    ],
-    "specialist": [
-      "Калибр",
-      "Допуск",
-      "Трассер",
-      "Репер",
-      "Шкала"
-    ],
-    "bandit": [
-      "Оскал",
-      "Клык",
-      "Зубец",
-      "Обрез",
-      "Скол"
+ "schemaVersion": 2,
+ "locale": "ru",
+ "about": "Прозвища NPC по ролям. weight 1–3 — насколько прозвище типично (3 — классика жанра). tags — к какой игре подходит; сценарий задаёт свои предпочтения, и подборщик (TOOLS/pick-name.mjs) выбирает по весу, по зерну игрока, без повторов в одной игре.",
+ "tags": {
+  "classic": "сталкерская классика",
+  "tutorial": "учебный, доброжелательный тон",
+  "harsh": "суровый, опасный",
+  "neutral": "нейтральное, подходит везде",
+  "night": "ночная игра",
+  "village": "деревня, жилая застройка",
+  "forest": "лес, поле, природа",
+  "city": "город",
+  "industrial": "промзона, гаражи, склады",
+  "lab": "учёные, приборы, замеры"
+ },
+ "roles": {
+  "mentor": "наставник",
+  "local": "житель, новичок",
+  "trader": "торговец",
+  "guide": "проводник",
+  "mechanic": "механик",
+  "radioOperator": "радист",
+  "scout": "разведчик",
+  "researcher": "учёный",
+  "specialist": "специалист",
+  "bandit": "бандит"
+ },
+ "byRole": {
+  "mentor": [
+   {
+    "name": "Седой",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "village",
+     "tutorial"
     ]
-  }
+   },
+   {
+    "name": "Дед",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "village",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Старшой",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "village"
+    ]
+   },
+   {
+    "name": "Батя",
+    "weight": 2,
+    "tags": [
+     "village",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Матёрый",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Тихий",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "tutorial",
+     "night"
+    ]
+   },
+   {
+    "name": "Полковник",
+    "weight": 1,
+    "tags": [
+     "harsh",
+     "industrial"
+    ]
+   },
+   {
+    "name": "Учитель",
+    "weight": 1,
+    "tags": [
+     "tutorial",
+     "neutral"
+    ]
+   },
+   {
+    "name": "Отшельник",
+    "weight": 1,
+    "tags": [
+     "forest",
+     "classic"
+    ]
+   },
+   {
+    "name": "Бывалый",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Кордонский",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "village"
+    ]
+   },
+   {
+    "name": "Хромой",
+    "weight": 1,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   }
+  ],
+  "local": [
+   {
+    "name": "Зелёный",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "village",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Салага",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Отмычка",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Новенький",
+    "weight": 2,
+    "tags": [
+     "tutorial",
+     "neutral"
+    ]
+   },
+   {
+    "name": "Дачник",
+    "weight": 2,
+    "tags": [
+     "village"
+    ]
+   },
+   {
+    "name": "Сторож",
+    "weight": 2,
+    "tags": [
+     "village",
+     "industrial"
+    ]
+   },
+   {
+    "name": "Огородник",
+    "weight": 1,
+    "tags": [
+     "village"
+    ]
+   },
+   {
+    "name": "Почтальон",
+    "weight": 1,
+    "tags": [
+     "village",
+     "city"
+    ]
+   },
+   {
+    "name": "Курилка",
+    "weight": 1,
+    "tags": [
+     "classic",
+     "village"
+    ]
+   },
+   {
+    "name": "Студент",
+    "weight": 1,
+    "tags": [
+     "city",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Пастух",
+    "weight": 1,
+    "tags": [
+     "village",
+     "forest"
+    ]
+   },
+   {
+    "name": "Рыбак",
+    "weight": 1,
+    "tags": [
+     "forest",
+     "village"
+    ]
+   }
+  ],
+  "trader": [
+   {
+    "name": "Жмот",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Счётчик",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Мелочь",
+    "weight": 1,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Завсклад",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Пломба",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Барыга",
+    "weight": 3,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Скупщик",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "neutral"
+    ]
+   },
+   {
+    "name": "Хозяйственник",
+    "weight": 1,
+    "tags": [
+     "village"
+    ]
+   },
+   {
+    "name": "Кладовщик",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Меняла",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "city"
+    ]
+   },
+   {
+    "name": "Ростовщик",
+    "weight": 1,
+    "tags": [
+     "harsh",
+     "city"
+    ]
+   },
+   {
+    "name": "Купец",
+    "weight": 1,
+    "tags": [
+     "village"
+    ]
+   }
+  ],
+  "guide": [
+   {
+    "name": "Обход",
+    "weight": 2,
+    "tags": [
+     "forest"
+    ]
+   },
+   {
+    "name": "Кромка",
+    "weight": 2,
+    "tags": [
+     "forest"
+    ]
+   },
+   {
+    "name": "Тропник",
+    "weight": 2,
+    "tags": [
+     "forest",
+     "classic"
+    ]
+   },
+   {
+    "name": "Заречный",
+    "weight": 2,
+    "tags": [
+     "village",
+     "forest"
+    ]
+   },
+   {
+    "name": "Верста",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Проводник",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Следопыт",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "forest"
+    ]
+   },
+   {
+    "name": "Компас",
+    "weight": 2,
+    "tags": [
+     "tutorial",
+     "neutral"
+    ]
+   },
+   {
+    "name": "Ориентир",
+    "weight": 1,
+    "tags": [
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Бродяга",
+    "weight": 2,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Тропа",
+    "weight": 1,
+    "tags": [
+     "forest"
+    ]
+   },
+   {
+    "name": "Путеец",
+    "weight": 1,
+    "tags": [
+     "industrial"
+    ]
+   }
+  ],
+  "mechanic": [
+   {
+    "name": "Шплинт",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Заклёпка",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Хомут",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Ключник",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Подшипник",
+    "weight": 1,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Мазут",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "industrial"
+    ]
+   },
+   {
+    "name": "Гайка",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "industrial"
+    ]
+   },
+   {
+    "name": "Болт",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Технарь",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Сварной",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Кардан",
+    "weight": 1,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Слесарь",
+    "weight": 2,
+    "tags": [
+     "industrial",
+     "tutorial"
+    ]
+   }
+  ],
+  "radioOperator": [
+   {
+    "name": "Шорох",
+    "weight": 2,
+    "tags": [
+     "night"
+    ]
+   },
+   {
+    "name": "Контакт",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Паяльник",
+    "weight": 2,
+    "tags": [
+     "lab"
+    ]
+   },
+   {
+    "name": "Феррит",
+    "weight": 1,
+    "tags": [
+     "lab"
+    ]
+   },
+   {
+    "name": "Волна",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Эфир",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "night"
+    ]
+   },
+   {
+    "name": "Помеха",
+    "weight": 2,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Частота",
+    "weight": 2,
+    "tags": [
+     "lab",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Антенна",
+    "weight": 2,
+    "tags": [
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Позывной",
+    "weight": 1,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Морзе",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "night"
+    ]
+   },
+   {
+    "name": "Сигнал",
+    "weight": 2,
+    "tags": [
+     "tutorial"
+    ]
+   }
+  ],
+  "scout": [
+   {
+    "name": "Мох",
+    "weight": 2,
+    "tags": [
+     "forest"
+    ]
+   },
+   {
+    "name": "Прищур",
+    "weight": 2,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Перелаз",
+    "weight": 2,
+    "tags": [
+     "village"
+    ]
+   },
+   {
+    "name": "Камыш",
+    "weight": 2,
+    "tags": [
+     "forest"
+    ]
+   },
+   {
+    "name": "Откос",
+    "weight": 1,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Тень",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "night"
+    ]
+   },
+   {
+    "name": "Сыч",
+    "weight": 2,
+    "tags": [
+     "night",
+     "forest"
+    ]
+   },
+   {
+    "name": "Филин",
+    "weight": 2,
+    "tags": [
+     "night",
+     "forest"
+    ]
+   },
+   {
+    "name": "Лис",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "forest"
+    ]
+   },
+   {
+    "name": "Дозор",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Хвост",
+    "weight": 1,
+    "tags": [
+     "city"
+    ]
+   },
+   {
+    "name": "Глаз",
+    "weight": 1,
+    "tags": [
+     "neutral"
+    ]
+   }
+  ],
+  "researcher": [
+   {
+    "name": "Линза",
+    "weight": 2,
+    "tags": [
+     "lab"
+    ]
+   },
+   {
+    "name": "Керн",
+    "weight": 2,
+    "tags": [
+     "lab"
+    ]
+   },
+   {
+    "name": "Пробник",
+    "weight": 2,
+    "tags": [
+     "lab",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Спектр",
+    "weight": 2,
+    "tags": [
+     "lab"
+    ]
+   },
+   {
+    "name": "Ртуть",
+    "weight": 2,
+    "tags": [
+     "lab",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Ботаник",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "lab",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Профессор",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "lab"
+    ]
+   },
+   {
+    "name": "Лаборант",
+    "weight": 2,
+    "tags": [
+     "lab",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Очкарик",
+    "weight": 1,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Дозиметрист",
+    "weight": 2,
+    "tags": [
+     "lab",
+     "industrial"
+    ]
+   },
+   {
+    "name": "Замерщик",
+    "weight": 2,
+    "tags": [
+     "industrial",
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Аспирант",
+    "weight": 1,
+    "tags": [
+     "lab",
+     "city"
+    ]
+   }
+  ],
+  "specialist": [
+   {
+    "name": "Калибр",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Допуск",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Трассер",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Репер",
+    "weight": 2,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Шкала",
+    "weight": 2,
+    "tags": [
+     "lab"
+    ]
+   },
+   {
+    "name": "Отвес",
+    "weight": 1,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Нивелир",
+    "weight": 1,
+    "tags": [
+     "industrial"
+    ]
+   },
+   {
+    "name": "Метка",
+    "weight": 2,
+    "tags": [
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Пеленг",
+    "weight": 3,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Азимут",
+    "weight": 2,
+    "tags": [
+     "tutorial",
+     "forest"
+    ]
+   },
+   {
+    "name": "Квадрат",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Сапёр",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   }
+  ],
+  "bandit": [
+   {
+    "name": "Оскал",
+    "weight": 2,
+    "tags": [
+     "harsh"
+    ]
+   },
+   {
+    "name": "Клык",
+    "weight": 2,
+    "tags": [
+     "harsh"
+    ]
+   },
+   {
+    "name": "Зубец",
+    "weight": 1,
+    "tags": [
+     "harsh"
+    ]
+   },
+   {
+    "name": "Обрез",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Скол",
+    "weight": 1,
+    "tags": [
+     "harsh"
+    ]
+   },
+   {
+    "name": "Кастет",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Шрам",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Хриплый",
+    "weight": 2,
+    "tags": [
+     "harsh",
+     "night"
+    ]
+   },
+   {
+    "name": "Кривой",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Фикса",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "harsh",
+     "city"
+    ]
+   },
+   {
+    "name": "Шакал",
+    "weight": 2,
+    "tags": [
+     "harsh"
+    ]
+   },
+   {
+    "name": "Гвоздь",
+    "weight": 2,
+    "tags": [
+     "harsh",
+     "industrial"
+    ]
+   }
+  ]
+ }
 }
