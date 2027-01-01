@@ -11,13 +11,13 @@
    "area": "Аэродром Brand",
    "author": "claude",
    "status": "lab",
-   "version": "0.2.5",
+   "version": "0.2.6",
    "updated": "2027-01-01",
    "generator": "kordon-v1",
    "questId": "q-kordon",
-   "questTitle": "Кордон · мир тестировщика · v0.2.5 · Brand",
+   "questTitle": "Кордон · мир тестировщика · v0.2.6 · Brand",
    "file": "items/kordon-brand/quest.json",
-   "bytes": 44596
+   "bytes": 44775
   },
   {
    "slug": "whats-new-2-brand",
