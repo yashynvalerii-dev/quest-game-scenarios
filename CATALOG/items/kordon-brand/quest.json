@@ -2,7 +2,7 @@
  "format": "quest-game/scenario",
  "formatVersion": 2,
  "id": "q-kordon",
- "title": "Кордон · мир тестировщика · v0.2.6 · Brand",
+ "title": "Кордон · мир тестировщика · v0.3.0 · Brand",
  "status": "draft",
  "settings": {
   "scoring": "none",
@@ -33,6 +33,16 @@
    "id": "mechWhere",
    "kind": "text",
    "initial": "у руин на западе АТП"
+  },
+  {
+   "id": "beaconWhere",
+   "kind": "text",
+   "initial": "севернее деревни, у старой трубы"
+  },
+  {
+   "id": "stashCell",
+   "kind": "text",
+   "initial": "u31zcp1"
   }
  ],
  "participants": [],
@@ -137,8 +147,8 @@
   {
    "id": "t4",
    "type": "task",
-   "title": "4. Тайник",
-   "text": "Тайник где-то в подсвеченных секторах: снаружи ведёт стрелка, внутри ищи сам. Подойдёшь — «Обыскать?» появится сам. Находку отнеси торговцу.",
+   "title": "4. Схрон на виду",
+   "text": "Схрон отмечен на карте. Дойди и нажми «Взять» у свёртка. Свёрток — торговцу.",
    "revision": 1,
    "activity": "main",
    "checks": {
@@ -156,8 +166,8 @@
   {
    "id": "t5",
    "type": "task",
-   "title": "5. Инструкция",
-   "text": "Инструкция к детектору — у военных на блокпосту. Принеси её торговцу.",
+   "title": "5. Запертый ящик",
+   "text": "Ящика на карте нет: ведут только стрелка и метры. Находку — торговцу.",
    "revision": 1,
    "activity": "main",
    "checks": {
@@ -175,8 +185,8 @@
   {
    "id": "t6",
    "type": "task",
-   "title": "6. Ремкомплект",
-   "text": "Житель знает, где ремкомплект. Найди его в деревне и договорись. Ремкомплект и детектор — торговцу.",
+   "title": "6. Пустой тайник",
+   "text": "Тайник по стрелке. Что найдёшь — торговцу.",
    "revision": 1,
    "activity": "main",
    "checks": {
@@ -194,8 +204,84 @@
   {
    "id": "t7",
    "type": "task",
-   "title": "7. Фонящий источник",
-   "text": "Источник в подсвеченных секторах. Возьми детектор в руку и иди туда, где сигнал сильнее. У источника — «Поместить в контейнер». Контейнер и детектор — торговцу.",
+   "title": "7. Почтовый тайник",
+   "text": "Тайник в подсвеченных секторах: снаружи ведёт стрелка, внутри — «тепло-холодно». Забери, что там, и оставь шифровку. Находку — торговцу.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t8",
+   "type": "task",
+   "title": "8. Инструкция",
+   "text": "Инструкция к детектору — у военных на блокпосту. Принеси её торговцу.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t9",
+   "type": "task",
+   "title": "9. Ремкомплект",
+   "text": "Житель знает, где ремкомплект. Найди его в деревне и договорись. Ремкомплект и детектор — торговцу.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t10",
+   "type": "task",
+   "title": "10. Фонящий источник",
+   "text": "Источник в подсвеченных секторах. Возьми детектор в руку и иди туда, где сигнал сильнее. У источника — «Поместить в контейнер». Контейнер — торговцу.",
+   "revision": 1,
+   "activity": "main",
+   "checks": {
+    "need": "all",
+    "list": [
+     {
+      "kind": "script"
+     }
+    ]
+   },
+   "show": {
+    "mode": "text"
+   }
+  },
+  {
+   "id": "t11",
+   "type": "task",
+   "title": "11. Тайник с маяком",
+   "text": "Стрелки нет: детектор в руку — и на сигнал маяка. У тайника — вскрыть замок.",
    "revision": 1,
    "activity": "main",
    "checks": {
@@ -344,6 +430,22 @@
   },
   {
    "from": "t7",
+   "to": "t8"
+  },
+  {
+   "from": "t8",
+   "to": "t9"
+  },
+  {
+   "from": "t9",
+   "to": "t10"
+  },
+  {
+   "from": "t10",
+   "to": "t11"
+  },
+  {
+   "from": "t11",
    "to": "mEnd"
   },
   {
@@ -506,7 +608,7 @@
   },
   {
    "id": "stash",
-   "title": "Тайник",
+   "title": "Почтовый тайник",
    "place": {
     "kind": "object",
     "lat": 52.02579122,
@@ -544,14 +646,7 @@
     }
    },
    "visible": false,
-   "invite": false,
-   "commands": [
-    {
-     "id": "search",
-     "title": "Обыскать",
-     "on": false
-    }
-   ]
+   "invite": false
   },
   {
    "id": "safe",
@@ -593,7 +688,14 @@
     }
    },
    "visible": false,
-   "invite": false
+   "invite": false,
+   "commands": [
+    {
+     "id": "crack",
+     "title": "Вскрыть сейф",
+     "on": false
+    }
+   ]
   },
   {
    "id": "signal",
@@ -633,6 +735,158 @@
       ]
      ]
     }
+   },
+   "visible": false,
+   "invite": false,
+   "sense": "kordon-radio"
+  },
+  {
+   "id": "hide1",
+   "title": "Схрон",
+   "place": {
+    "kind": "object",
+    "lat": 52.0275547,
+    "lon": 13.7570669,
+    "osm": "way/223572277",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0277319,
+        13.756883
+       ],
+       [
+        52.0273453,
+        13.7570369
+       ],
+       [
+        52.0273775,
+        13.7572508
+       ],
+       [
+        52.0277641,
+        13.7570969
+       ],
+       [
+        52.0277319,
+        13.756883
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "hide2",
+   "title": "Запертый ящик",
+   "place": {
+    "kind": "object",
+    "lat": 52.02693763,
+    "lon": 13.75534195,
+    "osm": "way/865263615",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.0272355,
+        13.7553205
+       ],
+       [
+        52.027186,
+        13.7551059
+       ],
+       [
+        52.0266381,
+        13.7553688
+       ],
+       [
+        52.0266909,
+        13.7555726
+       ],
+       [
+        52.0272355,
+        13.7553205
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false,
+   "commands": [
+    {
+     "id": "open",
+     "title": "Вскрыть",
+     "on": false
+    }
+   ]
+  },
+  {
+   "id": "hide3",
+   "title": "Тайник",
+   "place": {
+    "kind": "object",
+    "lat": 52.02785558,
+    "lon": 13.75520632,
+    "osm": "way/165958123",
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15,
+    "shape": {
+     "type": "area",
+     "rings": [
+      [
+       [
+        52.027707,
+        13.7548662
+       ],
+       [
+        52.0278587,
+        13.754805
+       ],
+       [
+        52.0278716,
+        13.7548896
+       ],
+       [
+        52.0279961,
+        13.7557048
+       ],
+       [
+        52.0278445,
+        13.755766
+       ],
+       [
+        52.027707,
+        13.7548662
+       ]
+      ]
+     ]
+    }
+   },
+   "visible": false,
+   "invite": false
+  },
+  {
+   "id": "beacon",
+   "title": "Тайник с маяком",
+   "place": {
+    "kind": "circle",
+    "lat": 52.0278522,
+    "lon": 13.7607349,
+    "radiusM": 12,
+    "playerRadiusM": 15,
+    "exitBufferPct": 15
    },
    "visible": false,
    "invite": false,
@@ -829,7 +1083,7 @@
    },
    "visible": false,
    "invite": true,
-   "dialog": "{get(\"stage\") == 0: -> first}\n{get(\"stage\") == 5: -> manual}\nПроходи, не задерживайся. {get(\"militaryName\")} ничего не видел.\n+ [Понял] -> END\n=== first ===\nСтой! Дальше Кордон, проход закрыт. Разворачивайся.\n+ {has(\"cig\")} [🚬 Отдать сигареты]\n    ~ bribe(\"cig\")\n    -> thanks\n+ {has(\"can\")} [🥫 Отдать тушёнку]\n    ~ bribe(\"can\")\n    -> thanks\n+ {has(\"vodka\")} [🍾 Отдать водку]\n    ~ bribe(\"vodka\")\n    -> thanks\n+ [Уйти] -> END\n=== thanks ===\nЛадно, {get(\"militaryName\")} ничего не видел. Деревня новичков — туда, по стрелке. Не шуми.\n+ [Понял] -> END\n=== manual ===\nИнструкция к детектору? Была где-то… держи. И не говори, откуда.\n~ act(\"manual\")\n+ [Спасибо] -> END"
+   "dialog": "{get(\"stage\") == 0: -> first}\n{get(\"stage\") == 5: -> manual}\n{get(\"stage\") == 31 && get(\"needTools\") && !has(\"tools\"): -> tools}\nПроходи, не задерживайся. {get(\"militaryName\")} ничего не видел.\n+ [Понял] -> END\n=== first ===\nСтой! Дальше Кордон, проход закрыт. Разворачивайся.\n+ {has(\"cig\")} [🚬 Отдать сигареты]\n    ~ bribe(\"cig\")\n    -> thanks\n+ {has(\"can\")} [🥫 Отдать тушёнку]\n    ~ bribe(\"can\")\n    -> thanks\n+ {has(\"vodka\")} [🍾 Отдать водку]\n    ~ bribe(\"vodka\")\n    -> thanks\n+ [Уйти] -> END\n=== thanks ===\nЛадно, {get(\"militaryName\")} ничего не видел. Деревня новичков — туда, по стрелке. Не шуми.\n+ [Понял] -> END\n=== tools ===\nСлесарный набор? Есть один. Просто так не отдам — припасы найдутся?\n+ {countOf(\"supply\") >= 1} [🎒 Отдать припасы]\n    ~ act(\"tools\")\n    -> END\n+ [Потом] -> END\n=== manual ===\nИнструкция к детектору? Была где-то… держи. И не говори, откуда.\n~ act(\"manual\")\n+ [Спасибо] -> END"
   },
   {
    "id": "trader",
@@ -873,7 +1127,7 @@
    },
    "visible": false,
    "invite": true,
-   "dialog": "{get(\"stage\") == 2: -> first}\n{get(\"stage\") == 3 && has(\"dB\"): -> det}\n{get(\"stage\") == 5 && has(\"manual\"): -> manual}\n{get(\"stage\") == 6 && has(\"dT\") && has(\"kit\"): -> kit}\n{get(\"stage\") == 7 && has(\"contF\") && has(\"dF\"): -> final}\n{get(\"lesson\")}\n+ [Понял] -> END\n=== first ===\nНовенький? Я {get(\"traderName\")}, торгую тут и за новичками присматриваю. Учить буду делом.\nПервое: неподалёку тайник — принеси, что найдёшь.\n~ act(\"met\")\n+ [Иду] -> END\n=== det ===\nДетектор… мёртвый. Без инструкции не настрою. Инструкция есть у военных на блокпосту — сходи.\n+ [📟 Отдать детектор]\n    ~ act(\"handDet\")\n    -> END\n=== manual ===\nВот она. Сейчас настрою… Готово — держи. Но он неисправен: нужен ремкомплект. Житель знает, где его взять.\n+ [📄 Отдать инструкцию]\n    ~ act(\"handManual\")\n    -> END\n=== kit ===\nРемкомплект! Давай сюда детектор… Работает. Последнее дело: где-то фонит источник. Найди его детектором, положи в этот контейнер и неси мне.\n+ [🧰 Отдать детектор и ремкомплект]\n    ~ act(\"handKit\")\n    -> END\n=== final ===\nКонтейнер цел, детектор в порядке. Учёбу ты прошёл, сталкер. Дальше — на АТП, там Экспериментатор даёт замеры.\n+ [🧰 Сдать контейнер и детектор]\n    ~ act(\"handFinal\")\n    -> END"
+   "dialog": "{get(\"stage\") == 2: -> first}\n{get(\"stage\") == 3 && has(\"bundle1\"): -> share1}\n{get(\"stage\") == 31 && has(\"bundle2\"): -> share2}\n{get(\"stage\") == 33 && has(\"note\"): -> cipher}\n{get(\"stage\") == 4 && has(\"dB\"): -> det}\n{get(\"stage\") == 5 && has(\"manual\"): -> manual}\n{get(\"stage\") == 6 && has(\"dT\") && has(\"kit\"): -> kit}\n{get(\"stage\") == 7 && has(\"contF\"): -> final}\n{get(\"lesson\")}\n+ [Понял] -> END\n=== first ===\nНовенький? Я {get(\"traderName\")}, торгую тут и за новичками присматриваю. Учить буду делом.\nНачнём с тайников. Первый — схрон, я отметил его на карте. Забери, что там лежит, и неси мне.\n~ act(\"met\")\n+ [Иду] -> END\n=== share1 ===\nЧетыре припаса. Два беру за науку, два — твоя доля. Припасы тут вместо денег, не разбрасывайся.\nВторой урок: ящик. На карте его нет — только стрелка и метры.\n+ [📦 Сдать свёрток]\n    ~ act(\"share1\")\n    -> END\n=== share2 ===\nОткрыл, значит. Инструмент решает, что ты можешь вскрыть. Опять два тебе.\nТретий урок: ещё один тайник, тоже по стрелке.\n+ [📦 Сдать свёрток]\n    ~ act(\"share2\")\n    -> END\n=== cipher ===\nПусто, и записка? Шифровка. Тут их ставят вместо подписи. Разберу — за припасы.\n+ {countOf(\"supply\") >= 1} [🎒 Отдать припасы]\n    ~ act(\"decode\")\n    -> END\n+ [Потом] -> END\n=== det ===\nТак работают почтовые тайники: кто берёт — оставляет шифровку следующему. Не просто обчистил и ушёл. А детектор… мёртвый. Без инструкции не настрою. Инструкция есть у военных на блокпосту — сходи.\n+ [📟 Отдать детектор]\n    ~ act(\"handDet\")\n    -> END\n=== manual ===\nВот она. Сейчас настрою… Готово — держи. Но он неисправен: нужен ремкомплект. Житель знает, где его взять.\n+ [📄 Отдать инструкцию]\n    ~ act(\"handManual\")\n    -> END\n=== kit ===\nРемкомплект! Давай сюда детектор… Работает. Последнее дело: где-то фонит источник. Найди его детектором, положи в этот контейнер и неси мне.\n+ [🧰 Отдать детектор и ремкомплект]\n    ~ act(\"handKit\")\n    -> END\n=== final ===\nКонтейнер цел. Теперь ты сталкер. Последний урок: у старого тайника стоит маяк. Стрелки не будет — детектор в руку и на сигнал. Замок тонкий, чем вскрыть — у тебя уже есть.\n+ [🧰 Сдать контейнер]\n    ~ act(\"handFinal\")\n    -> END"
   },
   {
    "id": "local",
@@ -917,7 +1171,7 @@
    },
    "visible": false,
    "invite": true,
-   "dialog": "{get(\"stage\") == 2: -> guide}\n{get(\"stage\") == 6 && !has(\"kit\") && get(\"atSafe\"): -> safe}\n{get(\"stage\") == 6 && !has(\"kit\") && !get(\"treated\"): -> kit}\n{get(\"chat\")}\n+ [Понял] -> END\n=== guide ===\nЯ {get(\"localName\")}, местный. Торговца ищешь? Его дом — {get(\"campWhere\")}.\n~ act(\"tell\")\n+ [🗺 Покажи на карте]\n    ~ showOnMap(\"trader\")\n    -> END\n+ [Понял, сам найду] -> END\n=== kit ===\nРемкомплект? Знаю: в старом убежище сейф, там и лежит. Дорогу покажу, только не за так — угостишь?\n+ {has(\"cig\")} [🚬 Отдать сигареты]\n    ~ treat(\"cig\")\n    -> END\n+ {has(\"can\")} [🥫 Отдать тушёнку]\n    ~ treat(\"can\")\n    -> END\n+ {has(\"vodka\")} [🍾 Отдать водку]\n    ~ treat(\"vodka\")\n    -> END\n+ [Потом] -> END\n=== safe ===\nВот он, сейф. Старый, замок хитрый — я не знаю, как открыть.\n+ [🔧 Взломать]\n    ~ act(\"crack\")\n    -> END\n+ [Потом] -> END"
+   "dialog": "{get(\"stage\") == 2: -> guide}\n{get(\"stage\") == 6 && !has(\"kit\") && get(\"atSafe\"): -> safe}\n{get(\"stage\") == 6 && !has(\"kit\") && !get(\"treated\"): -> kit}\n{get(\"chat\")}\n+ [Понял] -> END\n=== guide ===\nЯ {get(\"localName\")}, местный. Торговца ищешь? Его дом — {get(\"campWhere\")}.\n~ act(\"tell\")\n+ [🗺 Покажи на карте]\n    ~ showOnMap(\"trader\")\n    -> END\n+ [Понял, сам найду] -> END\n=== kit ===\nРемкомплект? Знаю: в старом убежище сейф, там и лежит. Дорогу покажу, только не за так — угостишь?\n+ {has(\"cig\")} [🚬 Отдать сигареты]\n    ~ treat(\"cig\")\n    -> END\n+ {has(\"can\")} [🥫 Отдать тушёнку]\n    ~ treat(\"can\")\n    -> END\n+ {has(\"vodka\")} [🍾 Отдать водку]\n    ~ treat(\"vodka\")\n    -> END\n+ [Потом] -> END\n=== safe ===\n{has(\"picks\"): -> open}\nВот он, сейф. Отмычки от напарника у меня остались, да руки не те — тонкая работа. За припасы отдам, вскрывай сам.\n+ {countOf(\"supply\") >= 1} [🎒 Отдать припасы]\n    ~ act(\"picks\")\n    -> open\n+ [Потом] -> END\n=== open ===\nОтмычки у тебя. Вскрывай.\n+ [🔧 Вскрыть сейф]\n    ~ act(\"crack\")\n    -> END\n+ [Потом] -> END"
   },
   {
    "id": "sci",
@@ -1089,6 +1343,84 @@
    "text": "Источник внутри. Отнеси торговцу."
   },
   {
+   "id": "supply",
+   "title": "Припасы",
+   "icon": "🎒",
+   "text": "Бинт, консервы, батарейки — на Кордоне вместо денег."
+  },
+  {
+   "id": "bundles",
+   "title": "Свёрток с припасами",
+   "icon": "📦",
+   "text": "Четыре припаса. Отнеси торговцу — часть вернётся долей."
+  },
+  {
+   "id": "toolsKit",
+   "title": "Слесарный набор",
+   "icon": "🛠",
+   "text": "Для грубой работы: ящики, навесные замки."
+  },
+  {
+   "id": "lockpicks",
+   "title": "Набор отмычек",
+   "icon": "🗝",
+   "text": "Для тонкой работы: сейфы и хитрые замки."
+  },
+  {
+   "id": "notes",
+   "title": "Записка с шифром",
+   "icon": "📝",
+   "text": "Мятая записка. Символы перемешаны."
+  },
+  {
+   "id": "ciphers",
+   "title": "Шифровка",
+   "icon": "✉️",
+   "text": "Оставить в почтовом тайнике — для следующего."
+  },
+  {
+   "id": "bundle1",
+   "of": "bundles",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "bundle2",
+   "of": "bundles",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "tools",
+   "of": "toolsKit",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "picks",
+   "of": "lockpicks",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "note",
+   "of": "notes",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
+   "id": "cipher",
+   "of": "ciphers",
+   "start": {
+    "where": "nowhere"
+   }
+  },
+  {
    "id": "cig",
    "of": "cigs",
    "start": {
@@ -1160,6 +1492,6 @@
   }
  ],
  "script": {
-  "code": "\nvar NICK = {\"trader\": [[\"Счётчик\", 2], [\"Мелочь\", 2], [\"Завсклад\", 2], [\"Пломба\", 2], [\"Барыга\", 6], [\"Скупщик\", 4], [\"Хозяйственник\", 1], [\"Кладовщик\", 2], [\"Меняла\", 4], [\"Купец\", 1]], \"researcher\": [[\"Линза\", 2], [\"Керн\", 2], [\"Пробник\", 6], [\"Спектр\", 2], [\"Ботаник\", 18], [\"Профессор\", 6], [\"Лаборант\", 6], [\"Очкарик\", 2], [\"Дозиметрист\", 2], [\"Замерщик\", 6], [\"Аспирант\", 1]], \"local\": [[\"Зелёный\", 18], [\"Салага\", 12], [\"Новенький\", 6], [\"Дачник\", 2], [\"Сторож\", 2], [\"Огородник\", 1], [\"Почтальон\", 1], [\"Курилка\", 2], [\"Студент\", 3], [\"Пастух\", 1], [\"Рыбак\", 1]], \"mechanic\": [[\"Шплинт\", 2], [\"Заклёпка\", 2], [\"Хомут\", 2], [\"Ключник\", 2], [\"Подшипник\", 1], [\"Мазут\", 6], [\"Гайка\", 4], [\"Болт\", 2], [\"Технарь\", 12], [\"Сварной\", 2], [\"Кардан\", 1], [\"Слесарь\", 6]], \"military\": [[\"Прапор\", 6], [\"Сержант\", 6], [\"Дозорный\", 4], [\"Караульный\", 2], [\"Ефрейтор\", 4], [\"Часовой\", 2], [\"Старшина\", 4], [\"Вахтёр\", 3], [\"Рядовой\", 6], [\"Шлагбаум\", 2], [\"Кирза\", 4], [\"Погон\", 2]]};\nvar RANKS = [\"Отмычка\", \"Новичок\", \"Сталкер\", \"Бывалый\"];\nvar ZTITLE = {z1: \"Порог входа\", z2: \"«Нажми» у персонажа\", z3: \"Вопрос у тайника\", z4: \"Свой звук и вибрация\"};\nfunction pick(rows) { var t = 0, i; for (i = 0; i < rows.length; i++) t += rows[i][1]; var r = random() * t; for (i = 0; i < rows.length; i++) { r -= rows[i][1]; if (r < 0) return rows[i][0]; } return rows[rows.length - 1][0]; }\nfunction message(t, body, insight, where) { var o = {title: t, diary: true}; if (insight) o.insight = insight; if (where) o.map = where; popup(\"k-msg\", body, o); }\nfunction rankUp(n) { if (get(\"rankN\") >= n) return; set(\"rankN\", n); set(\"rank\", RANKS[n]); message(\"Новое звание: \" + RANKS[n], \"Звание записано в паспорт — вкладка «Рюкзак».\", \"\"); }\n// the trader speaks «lesson», the local his own «chat» — two people, two voices (owner 2027-01-01)\nvar CHAT = {1: \"Новенький? Деревня тут, рядом.\", 2: \"Торговец где-то тут, в деревне.\",\n  3: \"Тайник? Где-то у домов, в подсвеченных секторах. Походи — «тепло-холодно» на панели подскажет.\",\n  5: \"Инструкция у военных, на блокпосту. Торговец без неё детектор не настроит.\",\n  6: \"Ремкомплект? Это ко мне.\", 61: \"Ремкомплект у тебя — неси торговцу вместе с детектором.\", 7: \"Фонит где-то за деревней — детектор в руку, и иди на сигнал.\",\n  8: \"Слышал, ты теперь сталкер. На АТП загляни — там учёный чудит.\"};\nfunction stage(n, lesson) { set(\"stage\", n); set(\"lesson\", lesson); set(\"chat\", CHAT[n] || \"Я тут живу. Если что — спрашивай.\"); }\nonStart(function () {\n  set(\"traderName\", pick(NICK.trader)); set(\"sciName\", pick(NICK.researcher)); set(\"localName\", pick(NICK.local));\n  set(\"mechName\", pick(NICK.mechanic)); set(\"militaryName\", pick(NICK.military));\n  set(\"zRun\", \"\"); set(\"zDone\", 0); set(\"rankN\", 0); set(\"rank\", RANKS[0]);\n  set(\"found\", false); set(\"treated\", false); set(\"atSafe\", false); set(\"stashDone\", false); set(\"atpOpen\", false);\n  set(\"chat\", \"\");\n  stage(0, \"\");\n  [\"camp\", \"lhome\", \"stash\", \"safe\", \"signal\", \"atp\", \"zp1\", \"zp3\", \"zp4\"].forEach(function (z) { hideZone(z); });\n  showZone(\"post\"); enableZone(\"post\"); show(\"soldier\"); enableInvite(\"soldier\");\n  // D-110: the tester's memo — once, before the first step\n  popup(\"k-memo\", \"Ходи по дорожкам, тротуарам и тропам. Не заходи на частные участки, стройки, пути и проезжую часть. Если к точке не подойти (забор, стройка, опасно) — открой «Сейчас» и нажми «🚧 Не могу подойти» у цели — точка переедет рядом. В темноте возьми фонарь. Твой маршрут виден организатору в отчёте.\", {title: \"Памятка тестировщика\", diary: true}); // its own name: «k-msg» would replace it\n  message(\"Кордон · Пробой\", \"Здесь Зона пробилась наружу — участок вокруг тебя теперь под наблюдением. В рюкзаке немного припасов. Первым делом — блокпост, он отмечен на карте.\", \"Дойти до блокпоста и поговорить с военным.\");\n});\n// 1 — the blockpost: a soldier, a bribe from the backpack\nfunction bribe(item) {\n  if (get(\"stage\") !== 0 || !has(item)) return;\n  take(item); completeTask(\"t1\"); hideZone(\"post\");\n  stage(1, \"Деревня — по стрелке. Не шуми.\");\n  navigate(\"village\", \"arrow\", \"cells\"); enableZone(\"village\"); // D-115: the village is a search area of sectors\n}\n// 2 — the village by the arrow only; found — it shows on the map\nonEnter(\"village\", function () {\n  if (!taskOpen(\"t2\")) return;\n  completeTask(\"t2\"); navOff(); showZone(\"village\"); stage(2, \"\");\n  show(\"local\"); enableInvite(\"local\"); enableZone(\"camp\"); timer(\"lost\", 180);\n  message(\"Деревня новичков\", \"Дошёл — теперь деревня на карте. Торговец живёт где-то здесь: спроси местного жителя, у него значок «нажми».\", \"Найти торговца.\");\n});\nfunction found(byTalk) {\n  if (get(\"found\")) return; set(\"found\", true);\n  show(\"trader\"); enableInvite(\"trader\"); showZone(\"camp\"); stopTimer(\"lost\");\n  if (taskOpen(\"t3\")) setTaskText(\"t3\", \"Дом найден. Подойди к торговцу и нажми «нажми».\");\n  if (byTalk) { say(\"Житель показал дом торговца.\"); return; }\n  message(\"Дом торговца\", \"Ты сам нашёл дом торговца.\", \"Поговорить с торговцем.\", \"trader\");\n}\nonTimer(\"lost\", function () { if (!get(\"found\")) message(\"Озарение\", \"Я хожу кругами. Спрошу жителя — у него значок «нажми».\", \"Поговорить с жителем.\"); });\nonEnter(\"camp\", function () { if (get(\"stage\") >= 2) found(false); });\n// 3 … 7 — the trader's lessons; items change state by exchange\nfunction act(a) {\n  if (a === \"tell\") { found(true); return; }\n  if (a === \"met\") {\n    if (!taskOpen(\"t3\")) return;\n    completeTask(\"t3\"); rankUp(1);\n    stage(3, \"Тайник рядом, в подсвеченных секторах — ищи. Находку неси мне.\");\n    enableZone(\"stash\"); navigate(\"stash\", \"arrow\", \"cells\");\n    return;\n  }\n  if (a === \"handDet\") {\n    if (!taskOpen(\"t4\") || !has(\"dB\")) return;\n    take(\"dB\"); completeTask(\"t4\");\n    stage(5, \"Инструкция у военных на блокпосту. Принеси её мне.\");\n    showZone(\"post\"); navigate(\"post\", \"arrow\", \"exact\");\n    return;\n  }\n  if (a === \"manual\") { if (get(\"stage\") === 5 && !has(\"manual\")) { give(\"manual\"); navOff(); set(\"lesson\", \"Инструкция у тебя — неси торговцу.\"); } return; }\n  if (a === \"handManual\") {\n    if (!taskOpen(\"t5\") || !has(\"manual\")) return;\n    take(\"manual\"); give(\"dT\"); completeTask(\"t5\"); hideZone(\"post\");\n    stage(6, \"Нужен ремкомплект. Житель в деревне знает, где он.\");\n    return;\n  }\n  if (a === \"crack\") { if (get(\"stage\") === 6 && inZone(\"safe\") && !has(\"kit\")) minigame(\"safe\", \"net\", \"5x5\", {title: \"Старый сейф\", rules: \"Соедини все провода замка — дверца откроется. Можно отказаться и попробовать снова.\", leave: \"close\", zone: \"safe\"}); return; }\n  if (a === \"handKit\") {\n    if (!taskOpen(\"t6\") || !has(\"kit\") || !has(\"dT\")) return;\n    take(\"kit\"); take(\"dT\"); give(\"dF\"); give(\"contE\"); completeTask(\"t6\");\n    stage(7, \"Детектор в руку — и на сигнал. Источник — в контейнер, контейнер и детектор — мне.\");\n    enableZone(\"signal\"); navigate(\"signal\", \"arrow\", \"cells\"); timer(\"sig\", 240); tabHint(\"bag\", \"normal\");\n    return;\n  }\n  if (a === \"handFinal\") {\n    if (!taskOpen(\"t7\") || !has(\"contF\") || !has(\"dF\")) return;\n    take(\"contF\"); take(\"dF\"); completeTask(\"t7\"); rankUp(2); stage(8, \"Учёбу прошёл. Дальше — АТП, к Экспериментатору.\");\n    enableZone(\"atp\"); navigate(\"atp\", \"arrow\", \"cells\");\n    message(\"Обучение пройдено\", \"Торговец \" + get(\"traderName\") + \": «Учёбу ты прошёл. Иди на АТП — там Экспериментатор \" + get(\"sciName\") + \", он даёт замеры».\", \"Дойти до АТП.\");\n    return;\n  }\n  if (a === \"z2done\") { if (taskOpen(\"z2t\")) feedback(\"z2\"); return; }\n  if (ZTITLE[a]) startZ(a);\n}\n// 4 — the cache asks on arrival; inside — a dead detector\nfunction askSearch(z, name) { ask(\"ask-\" + z, name + \": обыскать?\", [\"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: z}); }\nonEnter(\"stash\", function () { if (taskOpen(\"t4\") && !get(\"stashDone\")) { navOff(); showZone(\"stash\"); setCommand(\"stash\", \"search\", {enabled: true}); askSearch(\"stash\", \"Тайник\"); } });\nonExit(\"stash\", function () { setCommand(\"stash\", \"search\", {enabled: false}); unask(\"ask-stash\"); });\nonCommand(\"stash\", \"search\", function () { if (taskOpen(\"t4\") && !get(\"stashDone\")) askSearch(\"stash\", \"Тайник\"); });\nonAnswer(\"ask-stash\", function (a) {\n  if (a !== \"yes\" || !taskOpen(\"t4\") || get(\"stashDone\")) return;\n  set(\"stashDone\", true); give(\"dB\"); setStepResult(\"t4\", \"📟\", \"детектор — не работает\");\n  setCommand(\"stash\", \"search\", {hidden: true}); hideZone(\"stash\");\n  set(\"lesson\", \"Нашёл? Неси детектор мне.\");\n  setTaskText(\"t4\", \"В тайнике — детектор, но он мёртвый. Отнеси его торговцу.\");\n  message(\"Находка\", \"В тайнике детектор. Не включается. Торговец разберётся.\", \"Отнести детектор торговцу.\", \"trader\");\n});\n// 6 — the local wants a treat, meets you at the old shelter; the safe is a puzzle (escort comes next)\nfunction treat(item) {\n  if (get(\"stage\") !== 6 || !has(item) || get(\"treated\")) return;\n  take(item); set(\"treated\", true);\n  moveTo(\"local\", \"safe\"); hide(\"local\"); enableZone(\"safe\"); navigate(\"safe\", \"arrow\", \"cells\"); // he shows up when the shelter is found\n  set(\"lesson\", \"Житель ждёт у старого убежища — иди по стрелке.\");\n  // he leaves at once: the talk ends on the answer, his words come as a message after it (D-112)\n  message(\"Житель\", \"«Вот это дело. Встречу тебя у старого убежища — иди по стрелке».\", \"Дойти до убежища.\", \"safe\");\n  setTaskText(\"t6\", \"Житель ждёт у старого убежища — иди по стрелке. У сейфа поговори с ним.\");\n}\nonEnter(\"safe\", function () { if (get(\"stage\") === 6) { set(\"atSafe\", true); navOff(); showZone(\"safe\"); show(\"local\"); enableInvite(\"local\"); } });\nonExit(\"safe\", function () { set(\"atSafe\", false); });\nonMinigameEnd(\"safe\", function (r) {\n  if (r !== \"solved\" || has(\"kit\")) return;\n  give(\"kit\"); setStepResult(\"t6\", \"🔧\", \"ремкомплект\");\n  moveTo(\"local\", \"lhome\"); hideZone(\"safe\"); set(\"chat\", CHAT[61]);\n  set(\"lesson\", \"Ремкомплект у тебя — неси торговцу вместе с детектором.\");\n  setTaskText(\"t6\", \"Ремкомплект у тебя. Отнеси его торговцу вместе с детектором.\");\n  message(\"Сейф открыт\", \"Внутри ремкомплект. Житель: «Ну ты голова! Дальше сам — торговец ждёт».\", \"Отнести ремкомплект и детектор торговцу.\", \"trader\");\n});\n// 7 — the hot source into the container; the detector goes quiet\nfunction askSeal() { ask(\"ask-seal\", \"Источник: поместить в контейнер?\", [\"Поместить\", \"Отмена\"], [\"yes\", \"no\"], {near: \"signal\"}); }\nonEnter(\"signal\", function () { if (taskOpen(\"t7\") && has(\"contE\")) { navOff(); showZone(\"signal\"); askSeal(); } });\nonHand(\"dF\", function () { if (taskOpen(\"t7\") && inZone(\"signal\") && has(\"contE\")) askSeal(); });\nonAnswer(\"ask-seal\", function (a) {\n  if (a !== \"yes\" || !taskOpen(\"t7\") || !has(\"contE\")) return;\n  take(\"contE\"); give(\"contF\"); disableZone(\"signal\"); hideZone(\"signal\"); stopTimer(\"sig\"); navOff();\n  setStepResult(\"t7\", \"🧰\", \"источник в контейнере\");\n  set(\"lesson\", \"Источник в контейнере? Неси контейнер и детектор мне.\");\n  setTaskText(\"t7\", \"Источник в контейнере — детектор затих. Отнеси контейнер и детектор торговцу.\");\n  message(\"Источник заглушён\", \"Крышка щёлкнула — детектор затих. Неси контейнер торговцу.\", \"Сдать контейнер и детектор.\", \"trader\");\n});\nonTimer(\"sig\", function () { if (taskOpen(\"t7\") && has(\"contE\")) message(\"Озарение\", \"Сигнал сильнее \" + get(\"sigWhere\") + \".\", \"Искать там.\"); });\n// ATP — the experimenter's board\nonEnter(\"atp\", function () {\n  if (get(\"atpOpen\") || get(\"stage\") < 8) return; set(\"atpOpen\", true); // opens after the training only\n  navOff(); showZone(\"atp\"); show(\"sci\"); enableInvite(\"sci\");\n  message(\"АТП\", \"Экспериментатор \" + get(\"sciName\") + \" на месте — у него значок «нажми». Замеры: новые функции и прогон старых. Один замер за раз.\", \"Взять замер у Экспериментатора.\");\n});\nfunction startZ(z) {\n  if (get(\"zRun\") !== \"\") return;\n  set(\"zRun\", ZTITLE[z]); startActivity(z);\n  if (z === \"z1\") { showZone(\"zp1\"); enableZone(\"zp1\"); navigate(\"zp1\", \"arrow\", \"exact\"); }\n  if (z === \"z2\") { show(\"mech\"); enableInvite(\"mech\"); }\n  if (z === \"z3\") { showZone(\"zp3\"); enableZone(\"zp3\"); }\n  if (z === \"z4\") { showZone(\"zp4\"); enableZone(\"zp4\"); }\n}\nonEnter(\"zp1\", function () { if (taskOpen(\"z1t\")) { navOff(); message(\"Сработало\", \"Вход засчитан. Сколько метров было до точки? Около 15 — норма.\", \"\"); feedback(\"z1\"); } });\nonEnter(\"zp3\", function () { if (taskOpen(\"z3t\")) { setCommand(\"zp3\", \"search\", {enabled: true}); askSearch(\"zp3\", \"Тайник на АТП\"); } });\nonExit(\"zp3\", function () { setCommand(\"zp3\", \"search\", {enabled: false}); unask(\"ask-zp3\"); });\nonCommand(\"zp3\", \"search\", function () { if (taskOpen(\"z3t\")) askSearch(\"zp3\", \"Тайник на АТП\"); });\nonAnswer(\"ask-zp3\", function (a) { if (a === \"yes\" && taskOpen(\"z3t\")) { setStepResult(\"z3t\", \"✅\", \"найдено\"); setCommand(\"zp3\", \"search\", {hidden: true}); feedback(\"z3\"); } });\nonEnter(\"zp4\", function () { if (taskOpen(\"z4t\")) { message(\"Сигнал\", \"Это сообщение должно было прозвучать твоим звуком и с вибрацией.\", \"\"); feedback(\"z4\"); } });\n// the feedback stays open anywhere (near: null): walking on does not answer it\nfunction feedback(z) { ask(\"fb-\" + z, \"Замер «\" + ZTITLE[z] + \"»: всё сработало?\", [\"Да\", \"Нет\", \"Было странно\"], [\"ok\", \"no\", \"odd\"], {near: null}); }\n[\"z1\", \"z2\", \"z3\", \"z4\"].forEach(function (z) {\n  onAnswer(\"fb-\" + z, function (a) {\n    if (a !== \"ok\" && a !== \"no\" && a !== \"odd\") return;\n    say(\"Отзыв по замеру «\" + ZTITLE[z] + \"»: \" + (a === \"ok\" ? \"всё сработало\" : a === \"no\" ? \"не сработало\" : \"было странно\"));\n    if (z === \"z1\") hideZone(\"zp1\");\n    if (z === \"z2\") hide(\"mech\");\n    if (z === \"z3\") hideZone(\"zp3\");\n    if (z === \"z4\") hideZone(\"zp4\");\n    completeTask(z + \"t\"); set(\"zRun\", \"\");\n    if (!get(\"did-\" + z)) { set(\"did-\" + z, true); set(\"zDone\", get(\"zDone\") + 1); }\n    if (get(\"zDone\") >= 3) rankUp(3);\n    message(\"Замер записан\", \"Отзыв ушёл в отчёт. Следующий замер — у Экспериментатора.\", \"\");\n  });\n});\n\n"
+  "code": "\nvar NICK = {\"trader\": [[\"Счётчик\", 2], [\"Мелочь\", 2], [\"Завсклад\", 2], [\"Пломба\", 2], [\"Барыга\", 6], [\"Скупщик\", 4], [\"Хозяйственник\", 1], [\"Кладовщик\", 2], [\"Меняла\", 4], [\"Купец\", 1]], \"researcher\": [[\"Линза\", 2], [\"Керн\", 2], [\"Пробник\", 6], [\"Спектр\", 2], [\"Ботаник\", 18], [\"Профессор\", 6], [\"Лаборант\", 6], [\"Очкарик\", 2], [\"Дозиметрист\", 2], [\"Замерщик\", 6], [\"Аспирант\", 1]], \"local\": [[\"Зелёный\", 18], [\"Салага\", 12], [\"Новенький\", 6], [\"Дачник\", 2], [\"Сторож\", 2], [\"Огородник\", 1], [\"Почтальон\", 1], [\"Курилка\", 2], [\"Студент\", 3], [\"Пастух\", 1], [\"Рыбак\", 1]], \"mechanic\": [[\"Шплинт\", 2], [\"Заклёпка\", 2], [\"Хомут\", 2], [\"Ключник\", 2], [\"Подшипник\", 1], [\"Мазут\", 6], [\"Гайка\", 4], [\"Болт\", 2], [\"Технарь\", 12], [\"Сварной\", 2], [\"Кардан\", 1], [\"Слесарь\", 6]], \"military\": [[\"Прапор\", 6], [\"Сержант\", 6], [\"Дозорный\", 4], [\"Караульный\", 2], [\"Ефрейтор\", 4], [\"Часовой\", 2], [\"Старшина\", 4], [\"Вахтёр\", 3], [\"Рядовой\", 6], [\"Шлагбаум\", 2], [\"Кирза\", 4], [\"Погон\", 2]]};\nvar RANKS = [\"Отмычка\", \"Новичок\", \"Сталкер\", \"Бывалый\"];\nvar ZTITLE = {z1: \"Порог входа\", z2: \"«Нажми» у персонажа\", z3: \"Вопрос у тайника\", z4: \"Свой звук и вибрация\"};\nfunction pick(rows) { var t = 0, i; for (i = 0; i < rows.length; i++) t += rows[i][1]; var r = random() * t; for (i = 0; i < rows.length; i++) { r -= rows[i][1]; if (r < 0) return rows[i][0]; } return rows[rows.length - 1][0]; }\nfunction message(t, body, insight, where) { var o = {title: t, diary: true}; if (insight) o.insight = insight; if (where) o.map = where; popup(\"k-msg\", body, o); }\nfunction rankUp(n) { if (get(\"rankN\") >= n) return; set(\"rankN\", n); set(\"rank\", RANKS[n]); message(\"Новое звание: \" + RANKS[n], \"Звание записано в паспорт — вкладка «Рюкзак».\", \"\"); }\n// the trader speaks «lesson», the local his own «chat» — two people, two voices (owner 2027-01-01)\nvar CHAT = {1: \"Новенький? Деревня тут, рядом.\", 2: \"Торговец где-то тут, в деревне.\",\n  3: \"Схрон торговец на карте отметил — иди, не бойся.\", 31: \"Ящики тут крепкие. Без инструмента не открыть.\",\n  32: \"Тайники часто пустые. Но пустой — не значит бесполезный.\", 33: \"Шифровку торговец разберёт, он в этом мастер.\",\n  4: \"Почтовый тайник? Где-то у домов, в подсвеченных секторах. Походи — «тепло-холодно» на панели подскажет.\",\n  5: \"Инструкция у военных, на блокпосту. Торговец без неё детектор не настроит.\",\n  6: \"Ремкомплект? Это ко мне.\", 61: \"Ремкомплект у тебя — неси торговцу вместе с детектором.\",\n  7: \"Фонит где-то за деревней — детектор в руку, и иди на сигнал.\", 75: \"Маяк? Детектор его слышит. Отмычки не потерял?\",\n  8: \"Слышал, ты теперь сталкер. На АТП загляни — там учёный чудит.\"};\nfunction stage(n, lesson) { set(\"stage\", n); set(\"lesson\", lesson); set(\"chat\", CHAT[n] || \"Я тут живу. Если что — спрашивай.\"); }\nonStart(function () {\n  set(\"traderName\", pick(NICK.trader)); set(\"sciName\", pick(NICK.researcher)); set(\"localName\", pick(NICK.local));\n  set(\"mechName\", pick(NICK.mechanic)); set(\"militaryName\", pick(NICK.military));\n  set(\"zRun\", \"\"); set(\"zDone\", 0); set(\"rankN\", 0); set(\"rank\", RANKS[0]);\n  set(\"found\", false); set(\"treated\", false); set(\"atSafe\", false); set(\"stashDone\", false); set(\"atpOpen\", false);\n  set(\"needTools\", false); set(\"crateDone\", false); set(\"emptyDone\", false); set(\"beaconDone\", false);\n  set(\"chat\", \"\");\n  stage(0, \"\");\n  [\"camp\", \"lhome\", \"stash\", \"safe\", \"signal\", \"atp\", \"zp1\", \"zp3\", \"zp4\", \"hide1\", \"hide2\", \"hide3\", \"beacon\"].forEach(function (z) { hideZone(z); });\n  showZone(\"post\"); enableZone(\"post\"); show(\"soldier\"); enableInvite(\"soldier\");\n  // D-110: the tester's memo — once, before the first step\n  popup(\"k-memo\", \"Ходи по дорожкам, тротуарам и тропам. Не заходи на частные участки, стройки, пути и проезжую часть. Если к точке не подойти (забор, стройка, опасно) — открой «Сейчас» и нажми «🚧 Не могу подойти» у цели — точка переедет рядом. В темноте возьми фонарь. Твой маршрут виден организатору в отчёте.\", {title: \"Памятка тестировщика\", diary: true}); // its own name: «k-msg» would replace it\n  message(\"Кордон · Пробой\", \"Здесь Зона пробилась наружу — участок вокруг тебя теперь под наблюдением. В рюкзаке немного припасов. Первым делом — блокпост, он отмечен на карте.\", \"Дойти до блокпоста и поговорить с военным.\");\n});\n// 1 — the blockpost: a soldier, a bribe from the backpack\nfunction bribe(item) {\n  if (get(\"stage\") !== 0 || !has(item)) return;\n  take(item); completeTask(\"t1\"); hideZone(\"post\");\n  stage(1, \"Деревня — по стрелке. Не шуми.\");\n  navigate(\"village\", \"arrow\", \"cells\"); enableZone(\"village\"); // D-115: the village is a search area of sectors\n}\n// 2 — the village by the arrow only; found — it shows on the map\nonEnter(\"village\", function () {\n  if (!taskOpen(\"t2\")) return;\n  completeTask(\"t2\"); navOff(); showZone(\"village\"); stage(2, \"\");\n  show(\"local\"); enableInvite(\"local\"); enableZone(\"camp\"); timer(\"lost\", 180);\n  message(\"Деревня новичков\", \"Дошёл — теперь деревня на карте. Торговец живёт где-то здесь: спроси местного жителя, у него значок «нажми».\", \"Найти торговца.\");\n});\nfunction found(byTalk) {\n  if (get(\"found\")) return; set(\"found\", true);\n  show(\"trader\"); enableInvite(\"trader\"); showZone(\"camp\"); stopTimer(\"lost\");\n  if (taskOpen(\"t3\")) setTaskText(\"t3\", \"Дом найден. Подойди к торговцу и нажми «нажми».\");\n  if (byTalk) { say(\"Житель показал дом торговца.\"); return; }\n  message(\"Дом торговца\", \"Ты сам нашёл дом торговца.\", \"Поговорить с торговцем.\", \"trader\");\n}\nonTimer(\"lost\", function () { if (!get(\"found\")) message(\"Озарение\", \"Я хожу кругами. Спрошу жителя — у него значок «нажми».\", \"Поговорить с жителем.\"); });\nonEnter(\"camp\", function () { if (get(\"stage\") >= 2) found(false); });\n// 3 … 7 — the trader's lessons; items change state by exchange\nfunction act(a) {\n  if (a === \"tell\") { found(true); return; }\n  if (a === \"met\") {\n    if (!taskOpen(\"t3\")) return;\n    completeTask(\"t3\"); rankUp(1);\n    stage(3, \"Схрон на карте — забери свёрток и неси мне.\");\n    showZone(\"hide1\"); enableZone(\"hide1\"); place(\"bundle1\", \"hide1\"); // 1: the map shows it, «Взять» on the spot\n    return;\n  }\n  if (a === \"share1\") {\n    if (!taskOpen(\"t4\") || !has(\"bundle1\")) return;\n    take(\"bundle1\"); spawn(\"supply\"); spawn(\"supply\"); completeTask(\"t4\");\n    stage(31, \"Ящик — по стрелке. Что внутри — неси мне.\");\n    enableZone(\"hide2\"); navigate(\"hide2\", \"arrow\", \"exact\"); // 2: the arrow and the metres only\n    return;\n  }\n  if (a === \"tools\") {\n    if (get(\"stage\") !== 31 || has(\"tools\") || !takeOf(\"supply\", 1)) return;\n    give(\"tools\"); setCommand(\"hide2\", \"open\", {enabled: true}); hideZone(\"post\");\n    set(\"chat\", CHAT[31]); set(\"lesson\", \"Набор у тебя — вскрывай ящик.\");\n    setTaskText(\"t5\", \"Слесарный набор у тебя. Вернись к ящику и вскрой его. Находку — торговцу.\");\n    showZone(\"hide2\"); navigate(\"hide2\", \"arrow\", \"exact\");\n    return;\n  }\n  if (a === \"share2\") {\n    if (!taskOpen(\"t5\") || !has(\"bundle2\")) return;\n    take(\"bundle2\"); spawn(\"supply\"); spawn(\"supply\"); completeTask(\"t5\");\n    stage(32, \"Ещё тайник, тоже по стрелке. Что найдёшь — неси мне.\");\n    enableZone(\"hide3\"); navigate(\"hide3\", \"arrow\", \"exact\");\n    return;\n  }\n  if (a === \"decode\") {\n    if (get(\"stage\") !== 33 || !has(\"note\") || !takeOf(\"supply\", 1)) return;\n    take(\"note\"); give(\"cipher\"); completeTask(\"t6\");\n    var c = get(\"stashCell\");\n    stage(4, \"Почтовый тайник — \" + cellWords(c) + \". Забери, что там, оставь шифровку — и ко мне.\");\n    enableZone(\"stash\"); navigate(\"stash\", \"arrow\", \"cells\"); // 3: the sectors and the warmth inside them\n    message(\"Шифровка разгадана\", \"Торговец: «Тут написано: \" + cellWords(c) + \". Это почтовый тайник. Заберёшь, что лежит, — оставь взамен вот эту шифровку». В рюкзаке — новая шифровка.\", \"Найти почтовый тайник.\");\n    return;\n  }\n  if (a === \"handDet\") {\n    if (!taskOpen(\"t7\") || !has(\"dB\")) return;\n    take(\"dB\"); completeTask(\"t7\");\n    stage(5, \"Инструкция у военных на блокпосту. Принеси её мне.\");\n    showZone(\"post\"); navigate(\"post\", \"arrow\", \"exact\");\n    return;\n  }\n  if (a === \"manual\") { if (get(\"stage\") === 5 && !has(\"manual\")) { give(\"manual\"); navOff(); set(\"lesson\", \"Инструкция у тебя — неси торговцу.\"); } return; }\n  if (a === \"handManual\") {\n    if (!taskOpen(\"t8\") || !has(\"manual\")) return;\n    take(\"manual\"); give(\"dT\"); completeTask(\"t8\"); hideZone(\"post\");\n    stage(6, \"Нужен ремкомплект. Житель в деревне знает, где он.\");\n    return;\n  }\n  if (a === \"picks\") { if (get(\"stage\") === 6 && !has(\"picks\") && takeOf(\"supply\", 1)) { give(\"picks\"); setCommand(\"safe\", \"crack\", {enabled: true}); } return; }\n  if (a === \"crack\") { if (get(\"stage\") === 6 && inZone(\"safe\") && !has(\"kit\") && has(\"picks\")) minigame(\"safe\", \"net\", \"5x5\", {title: \"Старый сейф\", rules: \"Соедини все провода замка — дверца откроется. Можно отказаться и попробовать снова.\", leave: \"close\", zone: \"safe\"}); return; }\n  if (a === \"handKit\") {\n    if (!taskOpen(\"t9\") || !has(\"kit\") || !has(\"dT\")) return;\n    take(\"kit\"); take(\"dT\"); give(\"dF\"); give(\"contE\"); completeTask(\"t9\");\n    stage(7, \"Детектор в руку — и на сигнал. Источник — в контейнер, контейнер и детектор — мне.\");\n    enableZone(\"signal\"); navigate(\"signal\", \"arrow\", \"cells\"); timer(\"sig\", 240); tabHint(\"bag\", \"normal\");\n    return;\n  }\n  if (a === \"handFinal\") {\n    if (!taskOpen(\"t10\") || !has(\"contF\")) return;\n    take(\"contF\"); completeTask(\"t10\"); rankUp(2); stage(75, \"Маяк — детектор в руку и на сигнал. Замок вскроешь отмычками.\");\n    enableZone(\"beacon\"); timer(\"bcn\", 300); tabHint(\"bag\", \"normal\"); // 4: the detector only; the hint ladder after 5 min\n    message(\"Последний урок\", \"Торговец: «Где-то стоит маяк старого тайника. Стрелки не будет: детектор в руку — и на сигнал. Замок тонкий — чем вскрыть, у тебя есть».\", \"Найти тайник с маяком.\");\n    return;\n  }\n  if (a === \"z2done\") { if (taskOpen(\"z2t\")) feedback(\"z2\"); return; }\n  if (ZTITLE[a]) startZ(a);\n}\n// «u1pf4mm» → «лист u1pf · сектор 4mm»; a note shows it with the signs mixed up (the trader reads it)\nfunction cellWords(c) { return \"лист \" + c.slice(0, 4) + \" · сектор \" + c.slice(4); }\nfunction scramble(c) { var a = c.split(\"\"), i, j, t; for (i = a.length - 1; i > 0; i--) { j = Math.floor(random() * (i + 1)); t = a[i]; a[i] = a[j]; a[j] = t; } return a.join(\"\") === c ? a.reverse().join(\"\") : a.join(\"\"); }\nfunction askSearch(z, q, yes) { ask(\"ask-\" + z, q, [yes || \"Обыскать\", \"Отмена\"], [\"yes\", \"no\"], {near: z}); }\n// 4 — the cache on the map: the bundle lies there, «Взять» is the engine's own\nonItemExit(\"hide1\", function () {\n  if (!taskOpen(\"t4\")) return;\n  hideZone(\"hide1\"); setStepResult(\"t4\", \"📦\", \"свёрток с припасами\");\n  set(\"lesson\", \"Свёрток у тебя? Неси мне.\");\n  setTaskText(\"t4\", \"Свёрток у тебя. Отнеси его торговцу.\");\n  message(\"Свёрток\", \"Припасы. Торговец ждёт.\", \"Отнести свёрток торговцу.\", \"trader\");\n});\n// 5 — the locked crate: the button stays grey until the player has the tools (Fallout, S.T.A.L.K.E.R.: the tool decides)\nonEnter(\"hide2\", function () {\n  if (!taskOpen(\"t5\") || get(\"crateDone\")) return;\n  navOff(); showZone(\"hide2\");\n  if (has(\"tools\")) { askSearch(\"hide2\", \"Ящик: вскрыть?\", \"Вскрыть\"); return; }\n  setCommand(\"hide2\", \"open\", {enabled: false, reason: \"нужен слесарный набор\"});\n  if (get(\"needTools\")) return; set(\"needTools\", true);\n  set(\"chat\", \"Слесарный набор у военных бывает. На блокпосту спроси.\");\n  setTaskText(\"t5\", \"Ящик заперт. Слесарный набор — у военного на блокпосту. Вернись с ним и вскрой ящик.\");\n  showZone(\"post\"); navigate(\"post\", \"arrow\", \"exact\");\n  message(\"Ящик заперт\", \"Крепкий замок — голыми руками не открыть. Слесарный набор есть у военного на блокпосту.\", \"Взять слесарный набор у военного.\", \"post\");\n});\nonCommand(\"hide2\", \"open\", function () { if (taskOpen(\"t5\") && has(\"tools\") && !get(\"crateDone\")) askSearch(\"hide2\", \"Ящик: вскрыть?\", \"Вскрыть\"); });\nonExit(\"hide2\", function () { unask(\"ask-hide2\"); });\nonAnswer(\"ask-hide2\", function (a) {\n  if (a !== \"yes\" || !taskOpen(\"t5\") || get(\"crateDone\") || !has(\"tools\")) return;\n  set(\"crateDone\", true); give(\"bundle2\"); setCommand(\"hide2\", \"open\", {hidden: true}); hideZone(\"hide2\");\n  setStepResult(\"t5\", \"📦\", \"свёрток с припасами\"); set(\"lesson\", \"Вскрыл? Неси свёрток мне.\");\n  setTaskText(\"t5\", \"Ящик вскрыт. Отнеси свёрток торговцу.\");\n  message(\"Ящик вскрыт\", \"Внутри свёрток с припасами.\", \"Отнести свёрток торговцу.\", \"trader\");\n});\n// 6 — the empty cache: only a cipher note, the trader reads it for supplies\nonEnter(\"hide3\", function () { if (taskOpen(\"t6\") && !get(\"emptyDone\")) { navOff(); showZone(\"hide3\"); askSearch(\"hide3\", \"Тайник: обыскать?\"); } });\nonExit(\"hide3\", function () { unask(\"ask-hide3\"); });\nonAnswer(\"ask-hide3\", function (a) {\n  if (a !== \"yes\" || !taskOpen(\"t6\") || get(\"emptyDone\")) return;\n  set(\"emptyDone\", true); give(\"note\"); setItemText(\"note\", \"Мятая записка. Символы перемешаны: «\" + scramble(get(\"stashCell\")) + \"». Торговец разберёт.\");\n  hideZone(\"hide3\"); set(\"stage\", 33); set(\"chat\", CHAT[33]);\n  setStepResult(\"t6\", \"📝\", \"записка с шифром\"); set(\"lesson\", \"Записку — мне.\");\n  setTaskText(\"t6\", \"Тайник пуст — только записка с шифром. Отнеси её торговцу.\");\n  message(\"Тут уже побывали\", \"Пусто. Только мятая записка — символы перемешаны. Торговец разберёт.\", \"Отнести записку торговцу.\", \"trader\");\n});\n// 7 — the post cache: take — and leave a cipher for the next one (dead drop; geocaching: take something, leave something)\nonEnter(\"stash\", function () { if (taskOpen(\"t7\") && !get(\"stashDone\")) { navOff(); showZone(\"stash\"); askSearch(\"stash\", \"Почтовый тайник: забрать и оставить шифровку?\", \"Забрать и оставить шифровку\"); } });\nonExit(\"stash\", function () { unask(\"ask-stash\"); });\nonAnswer(\"ask-stash\", function (a) {\n  if (a !== \"yes\" || !taskOpen(\"t7\") || get(\"stashDone\")) return;\n  set(\"stashDone\", true); take(\"cipher\"); give(\"dB\"); setStepResult(\"t7\", \"📟\", \"детектор — не работает; шифровка оставлена\");\n  hideZone(\"stash\");\n  set(\"lesson\", \"Нашёл? Неси детектор мне.\");\n  setTaskText(\"t7\", \"Шифровка оставлена. В тайнике был детектор, но он мёртвый. Отнеси его торговцу.\");\n  message(\"Находка\", \"Шифровка на месте, в рюкзаке — детектор. Не включается. Торговец разберётся.\", \"Отнести детектор торговцу.\", \"trader\");\n});\n// 6 — the local wants a treat, meets you at the old shelter; the safe is a puzzle (escort comes next)\nfunction treat(item) {\n  if (get(\"stage\") !== 6 || !has(item) || get(\"treated\")) return;\n  take(item); set(\"treated\", true);\n  moveTo(\"local\", \"safe\"); hide(\"local\"); enableZone(\"safe\"); navigate(\"safe\", \"arrow\", \"cells\"); // he shows up when the shelter is found\n  set(\"lesson\", \"Житель ждёт у старого убежища — иди по стрелке.\");\n  // he leaves at once: the talk ends on the answer, his words come as a message after it (D-112)\n  message(\"Житель\", \"«Вот это дело. Встречу тебя у старого убежища — иди по стрелке».\", \"Дойти до убежища.\", \"safe\");\n  setTaskText(\"t9\", \"Житель ждёт у старого убежища — иди по стрелке. У сейфа поговори с ним.\");\n}\nonEnter(\"safe\", function () { if (get(\"stage\") === 6) { set(\"atSafe\", true); navOff(); showZone(\"safe\"); show(\"local\"); enableInvite(\"local\");\n  if (!has(\"picks\") && !has(\"kit\")) setCommand(\"safe\", \"crack\", {enabled: false, reason: \"нужны отмычки\"}); } });\nonCommand(\"safe\", \"crack\", function () { act(\"crack\"); });\nonExit(\"safe\", function () { set(\"atSafe\", false); });\nonMinigameEnd(\"safe\", function (r) {\n  if (r !== \"solved\" || has(\"kit\")) return;\n  give(\"kit\"); setStepResult(\"t9\", \"🔧\", \"ремкомплект\"); setCommand(\"safe\", \"crack\", {hidden: true});\n  moveTo(\"local\", \"lhome\"); hideZone(\"safe\"); set(\"chat\", CHAT[61]);\n  set(\"lesson\", \"Ремкомплект у тебя — неси торговцу вместе с детектором.\");\n  setTaskText(\"t9\", \"Ремкомплект у тебя. Отнеси его торговцу вместе с детектором.\");\n  message(\"Сейф открыт\", \"Внутри ремкомплект. Житель: «Ну ты голова! Дальше сам — торговец ждёт».\", \"Отнести ремкомплект и детектор торговцу.\", \"trader\");\n});\n// 7 — the hot source into the container; the detector goes quiet\nfunction askSeal() { ask(\"ask-seal\", \"Источник: поместить в контейнер?\", [\"Поместить\", \"Отмена\"], [\"yes\", \"no\"], {near: \"signal\"}); }\nonEnter(\"signal\", function () { if (taskOpen(\"t10\") && has(\"contE\")) { navOff(); showZone(\"signal\"); askSeal(); } });\nonHand(\"dF\", function () { if (taskOpen(\"t10\") && inZone(\"signal\") && has(\"contE\")) askSeal(); });\nonAnswer(\"ask-seal\", function (a) {\n  if (a !== \"yes\" || !taskOpen(\"t10\") || !has(\"contE\")) return;\n  take(\"contE\"); give(\"contF\"); disableZone(\"signal\"); hideZone(\"signal\"); stopTimer(\"sig\"); navOff();\n  setStepResult(\"t10\", \"🧰\", \"источник в контейнере\");\n  set(\"lesson\", \"Источник в контейнере? Неси контейнер мне.\");\n  setTaskText(\"t10\", \"Источник в контейнере — детектор затих. Отнеси контейнер торговцу.\");\n  message(\"Источник заглушён\", \"Крышка щёлкнула — детектор затих. Неси контейнер торговцу.\", \"Сдать контейнер.\", \"trader\");\n});\nonTimer(\"sig\", function () { if (taskOpen(\"t10\") && has(\"contE\")) message(\"Озарение\", \"Сигнал сильнее \" + get(\"sigWhere\") + \".\", \"Искать там.\"); });\n// 11 — the beacon: the detector leads, the lock needs the picks the player already has; a hint ladder after 5 min\nfunction askBeacon() { askSearch(\"beacon\", \"Тайник с маяком: вскрыть замок отмычками?\", \"Вскрыть\"); }\nonEnter(\"beacon\", function () {\n  if (!taskOpen(\"t11\") || get(\"beaconDone\")) return;\n  navOff(); showZone(\"beacon\"); stopTimer(\"bcn\");\n  if (has(\"picks\")) askBeacon(); else message(\"Замок\", \"Тонкий замок — нужны отмычки. Они у местного жителя.\", \"Взять отмычки у жителя.\");\n});\nonExit(\"beacon\", function () { unask(\"ask-beacon\"); });\nonAnswer(\"ask-beacon\", function (a) { if (a === \"yes\" && taskOpen(\"t11\") && has(\"picks\") && !get(\"beaconDone\")) minigame(\"beacon\", \"net\", \"5x5\", {title: \"Замок тайника\", rules: \"Соедини все провода замка — крышка откроется. Можно отказаться и попробовать снова.\", leave: \"close\", zone: \"beacon\"}); });\nonMinigameEnd(\"beacon\", function (r) {\n  if (r !== \"solved\" || get(\"beaconDone\")) return;\n  set(\"beaconDone\", true); disableZone(\"beacon\"); hideZone(\"beacon\"); stopTimer(\"bcn\");\n  spawn(\"supply\"); spawn(\"supply\"); setStepResult(\"t11\", \"🎒\", \"два припаса — добыча твоя\"); completeTask(\"t11\");\n  stage(8, \"Тайники ты знаешь. Дальше — АТП, к Экспериментатору.\");\n  enableZone(\"atp\"); navigate(\"atp\", \"arrow\", \"cells\");\n  message(\"Обучение пройдено\", \"Торговец по рации: «Тайники ты теперь знаешь. Добыча твоя. Иди на АТП — там Экспериментатор \" + get(\"sciName\") + \", он даёт замеры».\", \"Дойти до АТП.\");\n});\nonTimer(\"bcn\", function () { if (taskOpen(\"t11\") && !get(\"beaconDone\")) { message(\"Озарение\", \"Маяк где-то \" + get(\"beaconWhere\") + \". Подсвечу район.\", \"Искать в подсвеченных секторах.\"); navigate(\"beacon\", \"arrow\", \"cells\"); } });\n// ATP — the experimenter's board\nonEnter(\"atp\", function () {\n  if (get(\"atpOpen\") || get(\"stage\") < 8) return; set(\"atpOpen\", true); // opens after the training only\n  navOff(); showZone(\"atp\"); show(\"sci\"); enableInvite(\"sci\");\n  message(\"АТП\", \"Экспериментатор \" + get(\"sciName\") + \" на месте — у него значок «нажми». Замеры: новые функции и прогон старых. Один замер за раз.\", \"Взять замер у Экспериментатора.\");\n});\nfunction startZ(z) {\n  if (get(\"zRun\") !== \"\") return;\n  set(\"zRun\", ZTITLE[z]); startActivity(z);\n  if (z === \"z1\") { showZone(\"zp1\"); enableZone(\"zp1\"); navigate(\"zp1\", \"arrow\", \"exact\"); }\n  if (z === \"z2\") { show(\"mech\"); enableInvite(\"mech\"); }\n  if (z === \"z3\") { showZone(\"zp3\"); enableZone(\"zp3\"); }\n  if (z === \"z4\") { showZone(\"zp4\"); enableZone(\"zp4\"); }\n}\nonEnter(\"zp1\", function () { if (taskOpen(\"z1t\")) { navOff(); message(\"Сработало\", \"Вход засчитан. Сколько метров было до точки? Около 15 — норма.\", \"\"); feedback(\"z1\"); } });\nonEnter(\"zp3\", function () { if (taskOpen(\"z3t\")) { setCommand(\"zp3\", \"search\", {enabled: true}); askSearch(\"zp3\", \"Тайник на АТП\"); } });\nonExit(\"zp3\", function () { setCommand(\"zp3\", \"search\", {enabled: false}); unask(\"ask-zp3\"); });\nonCommand(\"zp3\", \"search\", function () { if (taskOpen(\"z3t\")) askSearch(\"zp3\", \"Тайник на АТП\"); });\nonAnswer(\"ask-zp3\", function (a) { if (a === \"yes\" && taskOpen(\"z3t\")) { setStepResult(\"z3t\", \"✅\", \"найдено\"); setCommand(\"zp3\", \"search\", {hidden: true}); feedback(\"z3\"); } });\nonEnter(\"zp4\", function () { if (taskOpen(\"z4t\")) { message(\"Сигнал\", \"Это сообщение должно было прозвучать твоим звуком и с вибрацией.\", \"\"); feedback(\"z4\"); } });\n// the feedback stays open anywhere (near: null): walking on does not answer it\nfunction feedback(z) { ask(\"fb-\" + z, \"Замер «\" + ZTITLE[z] + \"»: всё сработало?\", [\"Да\", \"Нет\", \"Было странно\"], [\"ok\", \"no\", \"odd\"], {near: null}); }\n[\"z1\", \"z2\", \"z3\", \"z4\"].forEach(function (z) {\n  onAnswer(\"fb-\" + z, function (a) {\n    if (a !== \"ok\" && a !== \"no\" && a !== \"odd\") return;\n    say(\"Отзыв по замеру «\" + ZTITLE[z] + \"»: \" + (a === \"ok\" ? \"всё сработало\" : a === \"no\" ? \"не сработало\" : \"было странно\"));\n    if (z === \"z1\") hideZone(\"zp1\");\n    if (z === \"z2\") hide(\"mech\");\n    if (z === \"z3\") hideZone(\"zp3\");\n    if (z === \"z4\") hideZone(\"zp4\");\n    completeTask(z + \"t\"); set(\"zRun\", \"\");\n    if (!get(\"did-\" + z)) { set(\"did-\" + z, true); set(\"zDone\", get(\"zDone\") + 1); }\n    if (get(\"zDone\") >= 3) rankUp(3);\n    message(\"Замер записан\", \"Отзыв ушёл в отчёт. Следующий замер — у Экспериментатора.\", \"\");\n  });\n});\n\n"
  }
 }
