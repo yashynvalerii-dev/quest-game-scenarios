@@ -24,7 +24,8 @@
   "scout": "разведчик",
   "researcher": "учёный",
   "specialist": "специалист",
-  "bandit": "бандит"
+  "bandit": "бандит",
+  "military": "военный"
  },
  "byRole": {
   "mentor": [
@@ -949,6 +950,96 @@
     "tags": [
      "harsh",
      "industrial"
+    ]
+   }
+  ],
+  "military": [
+   {
+    "name": "Прапор",
+    "weight": 3,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Сержант",
+    "weight": 3,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Дозорный",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "neutral"
+    ]
+   },
+   {
+    "name": "Караульный",
+    "weight": 2,
+    "tags": [
+     "neutral"
+    ]
+   },
+   {
+    "name": "Ефрейтор",
+    "weight": 2,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Часовой",
+    "weight": 2,
+    "tags": [
+     "neutral",
+     "night"
+    ]
+   },
+   {
+    "name": "Старшина",
+    "weight": 2,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Вахтёр",
+    "weight": 1,
+    "tags": [
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Рядовой",
+    "weight": 2,
+    "tags": [
+     "tutorial"
+    ]
+   },
+   {
+    "name": "Шлагбаум",
+    "weight": 1,
+    "tags": [
+     "classic"
+    ]
+   },
+   {
+    "name": "Кирза",
+    "weight": 2,
+    "tags": [
+     "classic",
+     "harsh"
+    ]
+   },
+   {
+    "name": "Погон",
+    "weight": 1,
+    "tags": [
+     "classic"
     ]
    }
   ]
