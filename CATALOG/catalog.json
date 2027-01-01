@@ -60,12 +60,12 @@
    "area": "Аэродром Brand",
    "author": "claude",
    "status": "field",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "updated": "2026-12-27",
    "questId": "q-echo-cycle01-brand",
    "questTitle": "Эхо периметра · замкнутые циклы · аэродром Brand v0.2.0",
    "file": "items/echo-cycles-brand/quest.json",
-   "bytes": 154097
+   "bytes": 155314
   }
  ]
 }

@@ -531,8 +531,8 @@
    "activity": "story-c",
    "type": "task",
    "title": "Взломать тайник",
-   "text": "Реши головоломку.",
-   "revision": 1,
+   "text": "Тайник заперт. Подойди к нему — откроется головоломка замка.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -550,8 +550,8 @@
    "activity": "story-c",
    "type": "task",
    "title": "Забрать приёмник",
-   "text": "Забери содержимое.",
-   "revision": 1,
+   "text": "Замок открыт. Забери из тайника, что там лежит.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -607,8 +607,8 @@
    "activity": "story-c",
    "type": "task",
    "title": "Забрать маяк",
-   "text": "Подтверди взятие.",
-   "revision": 1,
+   "text": "Маяк рядом. Подойди к нему с приёмником в руке и забери.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -626,8 +626,8 @@
    "activity": "story-c",
    "type": "task",
    "title": "Вернуться к Куратору",
-   "text": "Следуй к Куратору.",
-   "revision": 1,
+   "text": "Маяк у тебя. Вернись к Куратору.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -645,8 +645,8 @@
    "activity": "story-c",
    "type": "task",
    "title": "Сдать маяк и приёмник",
-   "text": "Поговори с Куратором.",
-   "revision": 1,
+   "text": "Отдай Куратору маяк и приёмник.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -691,8 +691,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Проверить находки у Учёного",
-   "text": "Вернись к Учёному.",
-   "revision": 1,
+   "text": "Находки у тебя. Покажи их Учёному.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -729,8 +729,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Доложить Учёному",
-   "text": "Вернись к Учёному.",
-   "revision": 1,
+   "text": "Чужие вещи возвращены. Доложи Учёному.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -767,8 +767,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Собрать прибор",
-   "text": "Вернись к Учёному.",
-   "revision": 1,
+   "text": "Деталь у тебя. Отнеси её Учёному — он соберёт прибор.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -786,8 +786,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Установить прибор",
-   "text": "Отмечена аномалия.",
-   "revision": 1,
+   "text": "Прибор собран и у тебя. Установи его в аномалии — она отмечена на карте.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -824,8 +824,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Забрать прибор",
-   "text": "Вернись к месту исследования.",
-   "revision": 1,
+   "text": "Замер закончен. Вернись к аномалии и забери прибор.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -843,8 +843,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Доложить об исчезновении",
-   "text": "Вернись к Учёному.",
-   "revision": 1,
+   "text": "Прибор исчез. Расскажи об этом Учёному.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -862,8 +862,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Настроить приёмник",
-   "text": "Настрой по листу через рюкзак.",
-   "revision": 1,
+   "text": "Приёмник и лист настройки у тебя. Открой рюкзак и настрой приёмник по листу.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -881,8 +881,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Найти прибор по сигналу",
-   "text": "Возьми приёмник в руку.",
-   "revision": 1,
+   "text": "Приёмник настроен. Возьми его в руку — где сигнал сильнее, там прибор.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -900,8 +900,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Забрать прибор",
-   "text": "Подойди с приёмником в руке.",
-   "revision": 1,
+   "text": "Прибор рядом. Подойди к нему с приёмником в руке и забери.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -919,8 +919,8 @@
    "activity": "story-s",
    "type": "task",
    "title": "Сдать результаты Учёному",
-   "text": "Сдай прибор, лист и приёмник.",
-   "revision": 1,
+   "text": "Прибор у тебя. Сдай Учёному прибор, лист и приёмник.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -1041,8 +1041,8 @@
    "activity": "story-e",
    "type": "task",
    "title": "Собрать карту у Инженера",
-   "text": "Сдай пять фрагментов.",
-   "revision": 1,
+   "text": "Все пять фрагментов у тебя. Отнеси их Инженеру.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -1060,8 +1060,8 @@
    "activity": "story-e",
    "type": "task",
    "title": "Обследовать район",
-   "text": "Район отмечен на карте.",
-   "revision": 1,
+   "text": "Карта собрана. Дойди до странного района — его сектора отмечены на карте.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -1079,8 +1079,8 @@
    "activity": "story-e",
    "type": "task",
    "title": "Доложить Инженеру",
-   "text": "Расскажи о помехах.",
-   "revision": 1,
+   "text": "В районе помехи. Вернись к Инженеру и расскажи.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -1098,8 +1098,8 @@
    "activity": "story-e",
    "type": "task",
    "title": "Получить детектор",
-   "text": "Взять у Инженера.",
-   "revision": 1,
+   "text": "Инженер выдаст детектор — поговори с ним.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -1117,8 +1117,8 @@
    "activity": "story-e",
    "type": "task",
    "title": "Найти источник",
-   "text": "Держи карту и детектор в рюкзаке.",
-   "revision": 1,
+   "text": "Детектор у тебя. Вернись в район и ищи источник; карта и детектор — в рюкзаке.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -1136,8 +1136,8 @@
    "activity": "story-e",
    "type": "task",
    "title": "Забрать неизвестный объект",
-   "text": "Подтверди взятие.",
-   "revision": 1,
+   "text": "Неизвестный объект найден. Забери его.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -1155,8 +1155,8 @@
    "activity": "story-e",
    "type": "task",
    "title": "Сдать результаты Инженеру",
-   "text": "Передай объект, карту и детектор.",
-   "revision": 1,
+   "text": "Объект у тебя. Передай Инженеру объект, карту и детектор.",
+   "revision": 2,
    "show": {
     "mode": "text"
    },
@@ -6232,5 +6232,6 @@
  "script": {
   "code": "var C={\"aliases\":{\"hist-node-2414434111\":\"Башня\",\"hist-node-4771566489\":\"Дымовая труба №1\",\"hist-node-8643005634\":\"Мачта №1\",\"hist-node-8643005635\":\"Мачта №2\",\"hist-way-135246352\":\"Однокомнатное панельное здание №1\",\"hist-way-135246355\":\"Раздвижной сборный павильон №1\",\"hist-way-135246359\":\"Раздвижной сборный павильон №2\",\"hist-way-135246376\":\"Однокомнатное панельное здание №2\",\"hist-way-135246384\":\"Водопроводная станция №1\",\"hist-way-135246385\":\"Водопроводная станция №2\",\"hist-way-135246396\":\"Котельная\",\"hist-way-135246402\":\"Душевые\",\"hist-way-135246410\":\"Театр / кинотеатр\",\"hist-way-135247863\":\"Кухня\",\"hist-way-135247870\":\"Столовая\",\"hist-way-135248672\":\"Бассейн №1\",\"hist-way-213894350\":\"Бассейн №2\",\"hist-way-233102003\":\"Проекторная открытого кинотеатра\",\"hist-way-233102025\":\"Сцена / экран открытого кинотеатра\",\"hist-way-233102029\":\"Теплица\",\"hist-way-233102070\":\"Детская школа\",\"hist-way-233102295\":\"Дымовая труба №2\",\"hist-way-294194972\":\"Дамба №1\",\"hist-way-294194974\":\"Дамба №2\",\"hist-way-294194977\":\"Дамба №3\",\"hist-way-294194979\":\"Дамба №4\",\"hist-way-294194989\":\"Бывшее полицейское помещение\",\"hist-way-294194990\":\"Бывшее помещение заключения\",\"hist-way-294195009\":\"Сауна\",\"hist-way-332858819\":\"Резервуар воды №1\",\"hist-way-332858820\":\"Резервуар воды №2\",\"hist-way-460870035\":\"Руины — место обитания летучих мышей\",\"hist-way-932355553\":\"Одноместное бомбоубежище\",\"hist-way-932409201\":\"Дымовая труба №3\",\"hist-way-1372700249\":\"Мост\",\"hist-way-135246362\":\"6\",\"hist-way-135246366\":\"9\",\"hist-way-135246368\":\"10\",\"hist-way-135246371\":\"12\",\"hist-way-135246374\":\"14\",\"hist-way-135246378\":\"15\",\"hist-way-135246380\":\"17\",\"hist-way-135246388\":\"19\",\"hist-way-135246390\":\"21\",\"hist-way-135246395\":\"22\",\"hist-way-135246397\":\"23\",\"hist-way-135246406\":\"29\",\"hist-way-135246407\":\"30\",\"hist-way-135246408\":\"31\",\"hist-way-135247829\":\"32\",\"hist-way-135247839\":\"33\",\"hist-way-135247846\":\"35\",\"hist-way-135247853\":\"38\",\"hist-way-135247858\":\"39\",\"hist-way-135247880\":\"42\",\"hist-way-135247889\":\"43\",\"hist-way-135247891\":\"45\",\"hist-way-135248668\":\"47\",\"hist-way-135251189\":\"48\",\"hist-way-135251190\":\"49\",\"hist-way-213894390\":\"52\",\"hist-way-213894421\":\"53\",\"hist-way-233102005\":\"59\",\"hist-way-233102008\":\"61\",\"hist-way-233102010\":\"62\",\"hist-way-233102016\":\"65\",\"zone1\":\"Волна\",\"zone2\":\"Кварц\",\"zone3\":\"Иней\",\"sector1\":\"Район поиска 1\",\"sector2\":\"Район поиска 2\",\"sector3\":\"Район поиска 3\",\"sector4\":\"Район поиска 4\",\"sector5\":\"Район поиска 5\",\"sector6\":\"Район поиска 6\",\"sector7\":\"Район поиска 7\",\"sector8\":\"Район поиска 8\",\"sector9\":\"Район поиска 9\",\"sector10\":\"Район поиска 10\"},\"named\":[\"hist-node-2414434111\",\"hist-node-4771566489\",\"hist-node-8643005634\",\"hist-node-8643005635\",\"hist-way-135246352\",\"hist-way-135246355\",\"hist-way-135246359\",\"hist-way-135246376\",\"hist-way-135246384\",\"hist-way-135246385\",\"hist-way-135246396\",\"hist-way-135246402\",\"hist-way-135246410\",\"hist-way-135247863\",\"hist-way-135247870\",\"hist-way-135248672\",\"hist-way-213894350\",\"hist-way-233102003\",\"hist-way-233102025\",\"hist-way-233102029\",\"hist-way-233102070\",\"hist-way-233102295\",\"hist-way-294194972\",\"hist-way-294194974\",\"hist-way-294194977\",\"hist-way-294194979\",\"hist-way-294194989\",\"hist-way-294194990\",\"hist-way-294195009\",\"hist-way-332858819\",\"hist-way-332858820\",\"hist-way-460870035\",\"hist-way-932355553\",\"hist-way-932409201\",\"hist-way-1372700249\"],\"npcPools\":[[\"hist-way-135246352\",\"hist-way-135246355\",\"hist-way-135246359\",\"hist-way-135246376\",\"hist-way-135246402\"],[\"hist-way-135246410\",\"hist-way-135247863\",\"hist-way-135247870\",\"hist-way-233102003\",\"hist-way-233102025\"],[\"hist-way-233102029\",\"hist-way-233102070\",\"hist-way-135246384\",\"hist-way-135246385\",\"hist-way-294195009\"]],\"ordinaryNamed\":[\"hist-way-135246352\",\"hist-way-135246355\",\"hist-way-135246359\",\"hist-way-135246376\",\"hist-way-135246402\",\"hist-way-135246410\",\"hist-way-135247863\",\"hist-way-135247870\",\"hist-way-233102003\",\"hist-way-233102025\",\"hist-way-233102029\",\"hist-way-233102070\",\"hist-way-135246384\",\"hist-way-135246385\",\"hist-way-294195009\"],\"ordinaryNum\":[\"hist-way-135246388\",\"hist-way-135246380\",\"hist-way-135246408\",\"hist-way-135247880\",\"hist-way-135247829\",\"hist-way-233102016\",\"hist-way-135251189\",\"hist-way-135248668\",\"hist-way-233102008\",\"hist-way-135246390\",\"hist-way-135246374\",\"hist-way-135251190\",\"hist-way-135246397\",\"hist-way-135247839\",\"hist-way-135246378\",\"hist-way-135247846\",\"hist-way-233102010\",\"hist-way-135246371\",\"hist-way-135247891\",\"hist-way-135247853\",\"hist-way-135246366\"],\"reserved\":[\"hist-way-233102005\",\"hist-way-135246406\",\"hist-way-135246395\",\"hist-way-135247858\",\"hist-way-135247889\",\"hist-way-213894421\",\"hist-way-135246368\",\"hist-way-135246362\",\"hist-way-213894390\",\"hist-way-135246407\"],\"sectors\":[{\"id\":\"sector1\",\"target\":\"hist-way-233102005\",\"candidates\":[\"hist-way-233102003\",\"hist-way-233102025\",\"hist-way-135251189\",\"hist-way-135251190\",\"hist-way-135247839\"]},{\"id\":\"sector2\",\"target\":\"hist-way-135246406\",\"candidates\":[\"hist-way-294195009\",\"hist-way-135246397\"]},{\"id\":\"sector3\",\"target\":\"hist-way-135246395\",\"candidates\":[\"hist-way-135246384\",\"hist-way-135246385\"]},{\"id\":\"sector4\",\"target\":\"hist-way-135247858\",\"candidates\":[\"hist-way-135246359\",\"hist-way-135247880\"]},{\"id\":\"sector5\",\"target\":\"hist-way-135247889\",\"candidates\":[\"hist-way-135247829\",\"hist-way-135247846\"]},{\"id\":\"sector6\",\"target\":\"hist-way-213894421\",\"candidates\":[\"hist-way-135247863\",\"hist-way-233102070\"]},{\"id\":\"sector7\",\"target\":\"hist-way-135246368\",\"candidates\":[\"hist-way-233102029\",\"hist-way-135246374\"]},{\"id\":\"sector8\",\"target\":\"hist-way-135246362\",\"candidates\":[\"hist-way-233102010\"]},{\"id\":\"sector9\",\"target\":\"hist-way-213894390\",\"candidates\":[\"hist-way-135246371\"]},{\"id\":\"sector10\",\"target\":\"hist-way-135246407\",\"candidates\":[\"hist-way-135246402\"]}]};\nvar allZones=[\"hist-node-2414434111\",\"hist-node-4771566489\",\"hist-node-8643005634\",\"hist-node-8643005635\",\"hist-way-135246352\",\"hist-way-135246355\",\"hist-way-135246359\",\"hist-way-135246376\",\"hist-way-135246384\",\"hist-way-135246385\",\"hist-way-135246396\",\"hist-way-135246402\",\"hist-way-135246410\",\"hist-way-135247863\",\"hist-way-135247870\",\"hist-way-135248672\",\"hist-way-213894350\",\"hist-way-233102003\",\"hist-way-233102025\",\"hist-way-233102029\",\"hist-way-233102070\",\"hist-way-233102295\",\"hist-way-294194972\",\"hist-way-294194974\",\"hist-way-294194977\",\"hist-way-294194979\",\"hist-way-294194989\",\"hist-way-294194990\",\"hist-way-294195009\",\"hist-way-332858819\",\"hist-way-332858820\",\"hist-way-460870035\",\"hist-way-932355553\",\"hist-way-932409201\",\"hist-way-1372700249\",\"hist-way-135246362\",\"hist-way-135246366\",\"hist-way-135246368\",\"hist-way-135246371\",\"hist-way-135246374\",\"hist-way-135246378\",\"hist-way-135246380\",\"hist-way-135246388\",\"hist-way-135246390\",\"hist-way-135246395\",\"hist-way-135246397\",\"hist-way-135246406\",\"hist-way-135246407\",\"hist-way-135246408\",\"hist-way-135247829\",\"hist-way-135247839\",\"hist-way-135247846\",\"hist-way-135247853\",\"hist-way-135247858\",\"hist-way-135247880\",\"hist-way-135247889\",\"hist-way-135247891\",\"hist-way-135248668\",\"hist-way-135251189\",\"hist-way-135251190\",\"hist-way-213894390\",\"hist-way-213894421\",\"hist-way-233102005\",\"hist-way-233102008\",\"hist-way-233102010\",\"hist-way-233102016\",\"zone1\",\"zone2\",\"zone3\",\"sector1\",\"sector2\",\"sector3\",\"sector4\",\"sector5\",\"sector6\",\"sector7\",\"sector8\",\"sector9\",\"sector10\"];\n\nvar parts=[\"fz2-coil\",\"fz2-sensor\",\"fz2-control\",\"fz2-case\",\"fz2-cap\",\"fz2-power\"];\nvar partNames=[\"Катушка\",\"Датчик\",\"Контроллер\",\"Корпус\",\"Конденсатор\",\"Блок питания\"];\nvar QUAD={\"sector1|hist-way-233102003\": \"северо-западной\", \"sector1|hist-way-233102025\": \"северо-западной\", \"sector1|hist-way-135251189\": \"юго-западной\", \"sector1|hist-way-135251190\": \"юго-западной\", \"sector1|hist-way-135247839\": \"северо-восточной\", \"sector2|hist-way-294195009\": \"юго-восточной\", \"sector2|hist-way-135246397\": \"юго-западной\", \"sector3|hist-way-135246384\": \"юго-западной\", \"sector3|hist-way-135246385\": \"северо-западной\", \"sector4|hist-way-135246359\": \"юго-западной\", \"sector4|hist-way-135247880\": \"северо-восточной\", \"sector5|hist-way-135247829\": \"северо-западной\", \"sector5|hist-way-135247846\": \"северо-западной\", \"sector6|hist-way-135247863\": \"юго-западной\", \"sector6|hist-way-233102070\": \"юго-восточной\", \"sector7|hist-way-233102029\": \"северо-восточной\", \"sector7|hist-way-135246374\": \"юго-восточной\", \"sector8|hist-way-233102010\": \"юго-западной\", \"sector9|hist-way-135246371\": \"юго-западной\", \"sector10|hist-way-135246402\": \"юго-восточной\"};\nvar GH={\"sector1|hist-way-233102005\": {\"cells\": [\"u31zcp2\", \"u31zcp3\", \"u31zcp0\", \"u31zcp1\"], \"strong\": \"u31zcp0\", \"text\": \"cp2, cp3, cp0 и cp1 (лист u31z)\"}, \"sector1|hist-way-135251189\": {\"cells\": [\"u31zbzp\", \"u31zcp0\"], \"strong\": \"u31zcp0\", \"text\": \"bzp и cp0 (лист u31z)\"}, \"sector1|hist-way-233102003\": {\"cells\": [\"u31zbzr\", \"u31zcp2\"], \"strong\": \"u31zcp2\", \"text\": \"bzr и cp2 (лист u31z)\"}, \"sector1|hist-way-135247839\": {\"cells\": [\"u31zcp3\", \"u31zcp6\"], \"strong\": \"u31zcp3\", \"text\": \"cp3 и cp6 (лист u31z)\"}, \"sector1|hist-way-135251190\": {\"cells\": [\"u31zcp0\", \"u31zcp1\"], \"strong\": \"u31zcp1\", \"text\": \"cp0 и cp1 (лист u31z)\"}, \"sector1|hist-way-233102025\": {\"cells\": [\"u31zbzr\", \"u31zcp2\"], \"strong\": \"u31zcp2\", \"text\": \"bzr и cp2 (лист u31z)\"}, \"sector2|hist-way-135246397\": {\"cells\": [\"u31zcp9\", \"u31zcpd\", \"u31zcp3\", \"u31zcp6\"], \"strong\": \"u31zcp3\", \"text\": \"cp9, cpd, cp3 и cp6 (лист u31z)\"}, \"sector2|hist-way-135246406\": {\"cells\": [\"u31zcp9\", \"u31zcpd\"], \"strong\": \"u31zcpd\", \"text\": \"cp9 и cpd (лист u31z)\"}, \"sector2|hist-way-294195009\": {\"cells\": [\"u31zcpd\", \"u31zcpe\"], \"strong\": \"u31zcpd\", \"text\": \"cpd и cpe (лист u31z)\"}, \"sector3|hist-way-135246395\": {\"cells\": [\"u31zbzw\", \"u31zbzx\", \"u31zbzq\", \"u31zbzr\"], \"strong\": \"u31zbzw\", \"text\": \"bzw, bzx, bzq и bzr (лист u31z)\"}, \"sector3|hist-way-135246385\": {\"cells\": [\"u31zbzt\", \"u31zbzw\"], \"strong\": \"u31zbzw\", \"text\": \"bzt и bzw (лист u31z)\"}, \"sector3|hist-way-135246384\": {\"cells\": [\"u31zbzk\", \"u31zbzm\"], \"strong\": \"u31zbzm\", \"text\": \"bzk и bzm (лист u31z)\"}, \"sector4|hist-way-135247880\": {\"cells\": [\"u31zcp6\", \"u31zcp7\"], \"strong\": \"u31zcp6\", \"text\": \"cp6 и cp7 (лист u31z)\"}, \"sector4|hist-way-135247858\": {\"cells\": [\"u31zcp6\", \"u31zcp7\", \"u31zcp4\", \"u31zcp5\"], \"strong\": \"u31zcp6\", \"text\": \"cp6, cp7, cp4 и cp5 (лист u31z)\"}, \"sector4|hist-way-135246359\": {\"cells\": [\"u31zcp3\", \"u31zcp6\", \"u31zcp1\", \"u31zcp4\"], \"strong\": \"u31zcp1\", \"text\": \"cp3, cp6, cp1 и cp4 (лист u31z)\"}, \"sector5|hist-way-135247829\": {\"cells\": [\"u31zcp8\", \"u31zcp9\", \"u31zcp2\", \"u31zcp3\"], \"strong\": \"u31zcp8\", \"text\": \"cp8, cp9, cp2 и cp3 (лист u31z)\"}, \"sector5|hist-way-135247889\": {\"cells\": [\"u31zcp2\", \"u31zcp3\"], \"strong\": \"u31zcp3\", \"text\": \"cp2 и cp3 (лист u31z)\"}, \"sector5|hist-way-135247846\": {\"cells\": [\"u31zbzr\", \"u31zcp2\"], \"strong\": \"u31zcp2\", \"text\": \"bzr и cp2 (лист u31z)\"}, \"sector6|hist-way-233102070\": {\"cells\": [\"u31zcp1\", \"u31zcp4\"], \"strong\": \"u31zcp1\", \"text\": \"cp1 и cp4 (лист u31z)\"}, \"sector6|hist-way-213894421\": {\"cells\": [\"u31zcp1\", \"u31zcp4\"], \"strong\": \"u31zcp1\", \"text\": \"cp1 и cp4 (лист u31z)\"}, \"sector6|hist-way-135247863\": {\"cells\": [\"u31zcp0\", \"u31zcp1\", \"u31zcnb\", \"u31zcnc\"], \"strong\": \"u31zcp1\", \"text\": \"cp0, cp1, cnb и cnc (лист u31z)\"}, \"sector7|hist-way-233102029\": {\"cells\": [\"u31zbzq\", \"u31zbzr\"], \"strong\": \"u31zbzr\", \"text\": \"bzq и bzr (лист u31z)\"}, \"sector7|hist-way-135246374\": {\"cells\": [\"u31zbzn\", \"u31zbzp\"], \"strong\": \"u31zbzn\", \"text\": \"bzn и bzp (лист u31z)\"}, \"sector7|hist-way-135246368\": {\"cells\": [\"u31zbzj\", \"u31zbzn\"], \"strong\": \"u31zbzn\", \"text\": \"bzj и bzn (лист u31z)\"}, \"sector8|hist-way-233102010\": {\"cells\": [\"u31zbzv\", \"u31zbzy\"], \"strong\": \"u31zbzy\", \"text\": \"bzv и bzy (лист u31z)\"}, \"sector8|hist-way-135246362\": {\"cells\": [\"u31zbzz\", \"u31zcpb\"], \"strong\": \"u31zbzz\", \"text\": \"bzz и cpb (лист u31z)\"}, \"sector9|hist-way-213894390\": {\"cells\": [\"u31zcp3\", \"u31zcp6\"], \"strong\": \"u31zcp6\", \"text\": \"cp3 и cp6 (лист u31z)\"}, \"sector9|hist-way-135246371\": {\"cells\": [\"u31zcp2\", \"u31zcp3\"], \"strong\": \"u31zcp3\", \"text\": \"cp2 и cp3 (лист u31z)\"}, \"sector10|hist-way-135246407\": {\"cells\": [\"u31zbzz\", \"u31zcpb\"], \"strong\": \"u31zcpb\", \"text\": \"bzz и cpb (лист u31z)\"}, \"sector10|hist-way-135246402\": {\"cells\": [\"u31zcp8\", \"u31zcp9\"], \"strong\": \"u31zcp8\", \"text\": \"cp8 и cp9 (лист u31z)\"}};var GHZ=[\"gh-u31zbzm\", \"gh-u31zbzn\", \"gh-u31zbzr\", \"gh-u31zbzw\", \"gh-u31zbzy\", \"gh-u31zbzz\", \"gh-u31zcp0\", \"gh-u31zcp1\", \"gh-u31zcp2\", \"gh-u31zcp3\", \"gh-u31zcp6\", \"gh-u31zcp8\", \"gh-u31zcpb\", \"gh-u31zcpd\"];\nvar LOST_MIN=8,NEAR_M=200,GAIN_M=10;\nvar GRID_TIP=\" Включи сетку: ⚙️ на карте → «# Сетка Geohash».\";\nfunction npcName(i){return i===0?\"Куратор\":(i===1?\"Учёный\":\"Инженер\");}\nfunction ghKey(k){return k===\"c\"?get(\"hint\")+\"|\"+get(\"beacon\"):(k===\"s\"?get(\"sHint\")+\"|\"+get(\"sTarget\"):get(\"region\")+\"|\"+get(\"artifactZone\"));}\nfunction ghNames(k){var g=GH[ghKey(k)];return g?g.text:\"отмеченного района\";}\nfunction ghStrong(k){var g=GH[ghKey(k)];return g?g.strong.slice(4):\"\";}\nfunction ghHide(){(get(\"ghShown\")||[]).forEach(function(c){hideZone(\"gh-\"+c);});set(\"ghShown\",[]);}\nfunction ghShow(k){var g=GH[ghKey(k)];if(!g)return;ghHide();var z=\"gh-\"+g.strong;zoneTitle(z,\"Сектор \"+g.strong.slice(4));showZone(z);set(\"ghShown\",[g.strong]);}\nfunction hunt(){var p=phase();if(p===\"c-hunt\")return {id:\"c\",key:\"c\",npc:0,on:inHand(\"fz-receiver-1\"),tgt:get(\"beacon\")};if(p===\"s-hunt\")return {id:\"s\",key:\"s\",npc:1,on:inHand(\"fz-receiver-2\"),tgt:get(\"sTarget\")};if(p===\"e-survey\")return {id:\"e1\",key:\"e\",npc:2,on:has(\"map-item\"),tgt:get(\"region\")};if(p===\"e-hunt\")return {id:\"e2\",key:\"e\",npc:2,on:has(\"detector-item\"),tgt:get(\"artifactZone\")};return null;}\n// struggle detection (owner 2026-12-27): near the target with the device on, no closer for LOST_MIN minutes\nonTimer(\"lost\",function(){timer(\"lost\",60);var h=hunt();if(!h)return;if(get(\"lostId\")!==h.id){set(\"lostId\",h.id);set(\"lostBest\",-1);set(\"lostN\",0);}if(!h.on||(get(\"lostSaid\")||[]).indexOf(h.id)>=0)return;var d=distanceTo(h.tgt);if(typeof d!==\"number\"||d>NEAR_M)return;var b=get(\"lostBest\");if(b<0||d<b-GAIN_M){set(\"lostBest\",d);set(\"lostN\",0);return;}set(\"lostN\",get(\"lostN\")+1);if(get(\"lostN\")<LOST_MIN)return;var said=get(\"lostSaid\")||[];said.push(h.id);set(\"lostSaid\",said);set(\"lostAsk\",h.id);showNpc(h.npc);message(\"Озарение\",\"Похоже, я хожу кругами. \"+npcName(h.npc)+\" подскажет точнее — надо снова выйти на связь.\",\"Уточнить у: \"+npcName(h.npc)+\".\");});\nfunction phase(){return get(\"phase\");}\nfunction setP(p){set(\"phase\",p);}\nfunction message(t,body,insight){var o={title:t,diary:true};if(insight)o.insight=insight;popup(\"echo-msg\",body,o);}\nfunction alias(z){return C.aliases[z]||z;}\nfunction choose(a){return a[Math.floor(random()*a.length)];}\nfunction retire(z){if(!z)return;disableInvite(z);hideZone(z);disableZone(z);unask(\"ask-\"+z);}\nfunction reveal(z,title,invite){zoneTitle(z,title);showZone(z);enableZone(z);if(invite)enableInvite(z);}\nfunction hidden(z){hideZone(z);disableInvite(z);enableZone(z);}\nfunction done(next){var p=phase();if(!taskOpen(p))return false;setP(next);completeTask(p);return true;}\nfunction clearNav(){var a=get(\"navAct\");if(a&&activityState(a)===\"running\")finishActivity(a);set(\"navAct\",\"\");}\nfunction hideNPC(){[\"NPC1\",\"NPC2\",\"NPC3\"].forEach(function(n){hide(n);disableInvite(n);});}\nfunction guide(i){navOff();clearNav();hideNPC();var id=\"NPC\"+(i+1),ix=get(\"npcChoices\")[i];show(id);enableInvite(id);var a=\"nav\"+i+\"-\"+ix;set(\"navAct\",a);startActivity(a);}\nfunction arrival(i){var a=get(\"navAct\");if(a&&a.indexOf(\"nav\"+i+\"-\")===0){clearNav();if(phase()===\"c-back\")done(\"c-submit\");}}\nfunction showNpc(i){var id=\"NPC\"+(i+1);show(id);enableInvite(id);}\nfunction startStory(id,p){clearNav();hideNPC();setP(p);startActivity(id);}\nfunction pickRole(used,onlyNum,filter){var n=C.ordinaryNamed.filter(function(z){return used.indexOf(z)<0&&(!filter||filter.indexOf(z)>=0);});\n var u=C.ordinaryNum.filter(function(z){return used.indexOf(z)<0&&(!filter||filter.indexOf(z)>=0);});var a=onlyNum?u:(random()<.75?n:u);if(!a.length&&!onlyNum)a=n.length?n:u;if(!a.length)error(\"Нет допустимых кандидатов\");var z=choose(a);used.push(z);return z;}\nfunction seed(){\n var ix=C.npcPools.map(function(a){return Math.floor(random()*a.length);}),npc=ix.map(function(x,i){return C.npcPools[i][x];});set(\"npcChoices\",ix);set(\"mentor\",choose([\"Жмот\",\"Счётчик\",\"Мелочь\",\"Завсклад\",\"Пломба\"]));\n var used=npc.slice(),sec=choose(C.sectors),eligible=[];\n C.sectors.forEach(function(s){if(s.id!==sec.id)s.candidates.forEach(function(z){if(eligible.indexOf(z)<0)eligible.push(z);});});\n var beacon=pickRole(used,false,eligible),hint=C.sectors.filter(function(s){return s.id!==sec.id&&s.candidates.indexOf(beacon)>=0;})[0].id;\n // the device is hidden inside a search sector, never at its centre (owner 2026-12-22): picked from sector candidates first\n var elig2=[];C.sectors.forEach(function(s){if(s.id!==sec.id&&s.id!==hint)s.candidates.forEach(function(z){if(elig2.indexOf(z)<0&&used.indexOf(z)<0)elig2.push(z);});});\n var target=pickRole(used,false,elig2),sHint=C.sectors.filter(function(s){return s.id!==sec.id&&s.id!==hint&&s.candidates.indexOf(target)>=0;})[0].id;\n var cache=pickRole(used,false),sc=[];for(var i=0;i<5;i++)sc.push(pickRole(used,false));\n var ec=[];for(var j=0;j<5;j++)ec.push(pickRole(used,true));\n set(\"curCache\",cache);set(\"beacon\",beacon);set(\"hint\",hint);set(\"sCaches\",sc);set(\"sDone\",[]);set(\"sTarget\",target);set(\"sHint\",sHint);set(\"eCaches\",ec);set(\"region\",sec.id);set(\"artifactZone\",sec.target);set(\"anomaly\",choose([\"zone1\",\"zone2\",\"zone3\"]));set(\"hintUsed\",false);set(\"detSeen\",false);set(\"coins\",0);\n npc.forEach(function(z,i){moveTo(\"NPC\"+(i+1),z);});\n}\nonStart(function(){allZones.forEach(retire);GHZ.forEach(function(z){hideZone(z);disableZone(z);});set(\"ghShown\",[]);set(\"lostSaid\",[]);set(\"lostAsk\",\"\");timer(\"lost\",60);hideNPC();seed();setP(\"c-offer\");guide(0);message(\"Эхо периметра\",\"☢️ Героям-ликвидаторам аварии на ЧАЭС посвящается. 26 апреля 1986 года. Все предметы виртуальные. Не входи в закрытые здания. Ну, здравствуй, сталкер. Добро пожаловать в Форст Цинну!\",\"Найти Куратора.\");});\nfor(var i=0;i<3;i++)for(var j=0;j<5;j++)(function(n,k){onArrive(\"nav\"+n+\"-\"+k+\"-goal\",function(){arrival(n);});})(i,j);\nfunction mode(){var p=phase();if(p===\"c-offer\")return 1;if(p===\"c-hunt\")return 2;if(p===\"c-submit\"||p===\"c-back\")return 3;if(p===\"s-reward\")return 4;if(p===\"s-buy\")return 5;if(p===\"e-reward\")return 6;if(p===\"s-offer\")return 7;if(p===\"s-check\")return 8;if(p===\"s-report\")return 9;if(p===\"s-assemble\")return 10;if(p===\"s-vanish\")return 11;if(p===\"s-submit\")return 12;if(p===\"e-offer\")return 13;if(p===\"e-map\")return 14;if(p===\"e-report\"||p===\"e-detector\")return 15;if(p===\"e-submit\")return 16;if(get(\"lostAsk\")===\"s\"&&p===\"s-hunt\")return 21;if((get(\"lostAsk\")===\"e1\"&&p===\"e-survey\")||(get(\"lostAsk\")===\"e2\"&&p===\"e-hunt\"))return 22;return 0;}\nfunction brokenName(){return get(\"brokenName\")||\"Деталь\";}\nfunction curatorName(){return get(\"mentor\")||\"Куратор\";}\nfunction surveySummary(){var a=get(\"sCaches\")||[];return a.map(function(z,i){return (i===2||i===3?\"❌ \":\"✅ \")+alias(z)+(i===2||i===3?\" (пусто)\":\"\");}).join(\" · \");}\npure(\"mode\");pure(\"brokenName\");pure(\"curatorName\");pure(\"surveySummary\");\nfunction act(a){\n var p=phase();\n if(a===\"caccept\"&&p===\"c-offer\"&&isNear(\"NPC1\")){arrival(0);startStory(\"story-c\",\"c-find\");reveal(get(\"curCache\"),\"Тайник \"+alias(get(\"curCache\")),true);message(\"Куратор\",\"Я отметил тайник на карте. Он заперт.\",\"Найти тайник и открыть замок.\");}\n else if(a===\"hint\"&&hunt()&&isNear(\"NPC\"+(hunt().npc+1))){var h=hunt();arrival(h.npc);set(\"hintUsed\",true);set(\"lostAsk\",\"\");if(h.id===\"c\")setCommand(\"fz-receiver-1\",\"help\",{hidden:true});ghShow(h.key);hideNPC();message(npcName(h.npc),\"Из секторов \"+ghNames(h.key)+\" сигнал сильнее в \"+ghStrong(h.key)+\". Отметил его на карте.\",\"Искать в секторе \"+ghStrong(h.key)+\".\");}\n else if(a===\"csubmit\"&&(p===\"c-back\"||p===\"c-submit\")&&isNear(\"NPC1\")&&has(\"fz-receiver-1\")&&has(\"fz-beacon-1\")){arrival(0);if(phase()===\"c-back\")done(\"c-submit\");take(\"fz-receiver-1\");take(\"fz-beacon-1\");done(\"s-offer\");points(100);guide(1);message(\"Куратор\",\"Неплохо справился. Награда твоя. Есть знакомый Учёный, ему нужен помощник.\",\"Поговорить с Учёным.\");}\n else if(a===\"saccept\"&&p===\"s-offer\"&&isNear(\"NPC2\")){arrival(1);startStory(\"story-s\",\"s-cache\");set(\"coins\",100);get(\"sCaches\").forEach(function(z){reveal(z,\"Объект \"+alias(z),true);});recommend();message(\"Учёный\",\"Обыщи пять мест в любом порядке. Вот тебе 100 монет авансом.\",\"Обыскать все пять объектов.\");}\n else if(a===\"scheck\"&&p===\"s-check\"&&isNear(\"NPC2\")){arrival(1);var f=get(\"foreign\");if(!f||!f.every(function(id){return has(id);}))return;done(\"s-return\");hideNPC();var z=get(\"sCaches\")[4];reveal(z,\"Тайник возврата \"+alias(z),true);message(\"Учёный\",\"Верни оба чужих предмета в исходный тайник.\",\"Вернуть плату и модуль.\");}\n else if(a===\"sbreak\"&&p===\"s-report\"&&isNear(\"NPC2\")){arrival(1);if(!parts.every(function(c){return countOf(c)===1;}))return;var k=Math.floor(random()*parts.length),id=itemsOf(parts[k]).filter(function(i){return has(i);})[0];destroy(id);set(\"broken\",parts[k]);set(\"brokenName\",partNames[k]);done(\"s-buy\");guide(0);message(\"Учёный\",\"Вышла из строя деталь: \"+partNames[k]+\". Куратор просит 40 монет.\",\"Купить замену.\");}\n else if(a===\"buy\"&&p===\"s-buy\"&&isNear(\"NPC1\")&&get(\"coins\")>=40){arrival(0);spawn(get(\"broken\"),\"player\");add(\"coins\",-40);done(\"s-assemble\");guide(1);message(\"Куратор\",\"Вот, держи. Осталось \"+get(\"coins\")+\" монет.\",\"Вернуться к Учёному.\");}\n else if(a===\"sassemble\"&&p===\"s-assemble\"&&isNear(\"NPC2\")&&parts.every(function(c){return countOf(c)===1;})){arrival(1);parts.forEach(function(c){takeOf(c,1);});var id=spawn(\"fz2-device\",\"player\");set(\"device\",id);setProp(id,\"serial\",\"FZ-\"+id);done(\"s-deploy\");hideNPC();reveal(get(\"anomaly\"),\"Аномалия \"+alias(get(\"anomaly\")),true);message(\"Учёный\",\"Ну вот, заработал! Отнеси прибор в отмеченную аномалию.\",\"Установить прибор.\");}\n else if(a===\"sissue\"&&p===\"s-vanish\"&&isNear(\"NPC2\")){arrival(1);give(\"fz-receiver-2\");set(\"sheet\",spawn(\"fz2-sheet\",\"player\"));setCommand(\"fz-receiver-2\",\"n2tune\",{enabled:true});done(\"s-tune\");hideNPC();message(\"Учёный\",\"Настрой приёмник по листу; лист сохрани. Прибор где-то в секторах \"+ghNames(\"s\")+\".\"+GRID_TIP,\"Настроить приёмник.\");}\n else if(a===\"ssubmit\"&&p===\"s-submit\"&&isNear(\"NPC2\")&&has(get(\"device\"))&&has(get(\"sheet\"))&&has(\"fz-receiver-2\")&&prop(get(\"device\"),\"data\")>=180000){arrival(1);take(get(\"device\"));take(get(\"sheet\"));take(\"fz-receiver-2\");done(\"s-reward\");guide(0);}\n else if(a===\"sreward\"&&p===\"s-reward\"&&isNear(\"NPC1\")){arrival(0);points(200);setP(\"e-offer\");guide(2);message(\"Куратор\",\"Инженер ищет причину исчезновения приборов. Зайди к нему.\",\"Найти Инженера.\");}\n else if(a===\"eaccept\"&&p===\"e-offer\"&&isNear(\"NPC3\")){arrival(2);startStory(\"story-e\",\"e1\");eNext();}\n else if(a===\"emap\"&&p===\"e-map\"&&isNear(\"NPC3\")){arrival(2);for(var i=1;i<=5;i++)if(!has(\"fragment\"+i))return;for(var j=1;j<=5;j++)take(\"fragment\"+j);give(\"map-item\");done(\"e-survey\");hideNPC();hidden(get(\"region\"));message(\"Инженер\",\"Карта собрана. Странный район — секторы \"+ghNames(\"e\")+\".\"+GRID_TIP,\"Дойти до секторов \"+ghNames(\"e\")+\".\");}\n else if(a===\"eissue\"&&(p===\"e-report\"||p===\"e-detector\")&&isNear(\"NPC3\")&&has(\"map-item\")){arrival(2);if(p===\"e-report\")done(\"e-detector\");give(\"detector-item\");done(\"e-hunt\");hideNPC();clearGlitch();hidden(get(\"region\"));message(\"Инженер\",\"Детектор у тебя. Возвращайся в секторы \"+ghNames(\"e\")+\".\",\"Найти источник детектором.\");if(inZone(get(\"region\")))detect();}\n else if(a===\"esubmit\"&&p===\"e-submit\"&&isNear(\"NPC3\")&&has(\"artifact-item\")&&has(\"map-item\")&&has(\"detector-item\")){arrival(2);take(\"artifact-item\");take(\"map-item\");take(\"detector-item\");done(\"e-reward\");guide(0);}\n else if(a===\"ereward\"&&p===\"e-reward\"&&isNear(\"NPC1\")){arrival(0);setP(\"free\");message(\"Куратор\",\"Вознаграждение получено. Операция «Детектор» завершена.\",\"Свободное исследование.\");}\n}\nfunction askZone(z,t,label){if(!inZone(z))return;enableInvite(z);setCommand(z,\"interact\",{hidden:true});ask(\"ask-\"+z,t,[label,\"Отмена\"],[\"ok\",\"cancel\"],{near:z});}\nfunction recommend(){var left=get(\"sCaches\").filter(function(z){return get(\"sDone\").indexOf(z)<0;});if(!left.length){navOff();return;}left.sort(function(a,b){return distanceTo(a)-distanceTo(b);});navigate(left[0],\"arrow\",\"none\");setProgress(\"s-cache\",\"Обыскано\",get(\"sDone\").length,5);}\nfunction eNext(){var i=Number(phase().slice(1)),z=get(\"eCaches\")[i-1];hidden(z);navigate(z,\"arrow\",\"none\");if(inZone(z))interact(z);}\nfunction clearGlitch(){hideIndicator(\"interference-hud\");stopTimer(\"interference-tick\");}\nfunction detect(){if((phase()!==\"e-hunt\"&&phase()!==\"e-take\")||!has(\"map-item\")||!has(\"detector-item\")||!inZone(get(\"region\")))return;clearGlitch();hidden(get(\"artifactZone\"));navigate(get(\"artifactZone\"),\"detector\",\"none\");if(!get(\"detSeen\")){set(\"detSeen\",true);message(\"Детектор\",\"Заработал детектор! Значит, я в нужном месте. Нужно следить за его показаниями.\");}if(inZone(get(\"artifactZone\")))interact(get(\"artifactZone\"));}\nfunction regionEnter(){if(!has(\"map-item\"))return;if(phase()===\"e-survey\"){set(\"interference\",19);showIndicator(\"interference-hud\");sound(\"glitch_003\");timer(\"interference-tick\",1);done(\"e-report\");guide(2);message(\"Озарение\",\"Мой ПДА выдаёт непонятные показания и сигналы. Странно… Нужно об этом сказать Инженеру.\");}else if(phase()===\"e-report\"&&!has(\"detector-item\")){showIndicator(\"interference-hud\");sound(\"glitch_003\");timer(\"interference-tick\",1);message(\"ПДА\",\"Нужен детектор. Вернись к Инженеру.\");}else if(phase()===\"e-hunt\"||phase()===\"e-take\")detect();}\nonTimer(\"interference-tick\",function(){if(!inZone(get(\"region\"))||has(\"detector-item\")||phase()!==\"e-report\"){clearGlitch();return;}set(\"interference\",Math.floor(random()*85)+10);timer(\"interference-tick\",1);});\nfunction radioFound(){\n if(phase()===\"c-hunt\"&&inHand(\"fz-receiver-1\")&&inZone(get(\"beacon\"))){done(\"c-beacon\");ghHide();retire(get(\"hint\"));reveal(get(\"beacon\"),\"Радиомаяк \"+alias(get(\"beacon\")),true);message(\"Маяк обнаружен\",\"Вот и источник сигнала. Маяк рядом.\",\"Забрать маяк.\");interact(get(\"beacon\"));}\n else if(phase()===\"s-hunt\"&&inHand(\"fz-receiver-2\")&&inZone(get(\"sTarget\"))){done(\"s-take\");ghHide();retire(get(\"sHint\"));setItemHidden(get(\"device\"),false);reveal(get(\"sTarget\"),\"Исследовательский прибор \"+alias(get(\"sTarget\")),true);message(\"Прибор найден\",\"Это тот самый прибор.\",\"Забрать прибор.\");interact(get(\"sTarget\"));}\n}\nonHand(function(){if(phase()===\"c-hand\"&&inHand(\"fz-receiver-1\")){done(\"c-hunt\");hidden(get(\"beacon\"));setCommand(\"fz-receiver-1\",\"help\",{enabled:true});message(\"Приёмник включён\",\"Маяк где-то в секторах \"+ghNames(\"c\")+\". Ориентируйся по сигналу.\"+GRID_TIP,\"Найти маяк в секторах \"+ghNames(\"c\")+\".\");}radioFound();});\nonCommand(\"fz-receiver\",\"help\",function(target,subject){if(phase()!==\"c-hunt\"||subject!==\"fz-receiver-1\"||get(\"hintUsed\"))return;guide(0);message(\"ПДА\",\"Куратор скажет, в каком секторе сигнал сильнее, и отметит его на карте. Сигнал приёмника при этом не пропадает.\",\"Найти Куратора.\");});\nonCommand(\"fz-receiver\",\"n2tune\",function(target,subject){if(phase()!==\"s-tune\"||subject!==\"fz-receiver-2\"||!has(get(\"sheet\")))return;setCommand(subject,\"n2tune\",{hidden:true});setItemText(subject,\"Перенастроен на передатчик исследовательского прибора.\");done(\"s-hunt\");hidden(get(\"sTarget\"));message(\"Приёмник настроен\",\"Возьми приёмник в руку. Чем сильнее сигнал, тем ближе прибор.\",\"Найти прибор по сигналу.\");radioFound();});\nfunction interact(z){\n var p=phase();if(!inZone(z))return;\n if(p===\"c-find\"&&z===get(\"curCache\")){done(\"c-lock\");p=phase();}\n if(p===\"c-lock\"&&z===get(\"curCache\")){askZone(z,\"Ты у тайника. Взломать замок?\",\"Взломать\");}\n else if(p===\"c-take\"&&z===get(\"curCache\"))askZone(z,\"Замок открыт. Забрать содержимое?\",\"Забрать\");\n else if(p===\"c-beacon\"&&z===get(\"beacon\")&&inHand(\"fz-receiver-1\"))askZone(z,\"Обнаружен радиомаяк. Забрать?\",\"Забрать\");\n else if(p===\"s-cache\"&&get(\"sCaches\").indexOf(z)>=0&&get(\"sDone\").indexOf(z)<0)askZone(z,\"Ты у объекта. Обыскать?\",\"Обыскать\");\n else if(p===\"s-return\"&&z===get(\"sCaches\")[4])askZone(z,\"Вернуть оба чужих предмета?\",\"Вернуть\");\n else if(p===\"s-deploy\"&&z===get(\"anomaly\"))askZone(z,\"Установить исследовательский прибор?\",\"Установить\");\n else if(p===\"s-retrieve\"&&z===get(\"anomaly\"))askZone(z,\"Забрать прибор?\",\"Забрать\");\n else if(p===\"s-take\"&&z===get(\"sTarget\")&&inHand(\"fz-receiver-2\"))askZone(z,\"Забрать исследовательский прибор?\",\"Забрать\");\n else if([\"e1\",\"e2\",\"e3\",\"e4\",\"e5\"].indexOf(p)>=0&&z===get(\"eCaches\")[Number(p.slice(1))-1]){reveal(z,\"Тайник №\"+alias(z),true);askZone(z,\"Ты у тайника №\"+alias(z)+\". Обыскать?\",\"Обыскать\");}\n else if((p===\"e-hunt\"||p===\"e-take\")&&z===get(\"artifactZone\")&&has(\"detector-item\")&&inZone(get(\"region\"))){if(p===\"e-hunt\")done(\"e-take\");reveal(z,\"Неизвестный объект\",true);askZone(z,\"Обнаружен неизвестный объект. Забрать?\",\"Забрать\");}\n}\nfunction answer(z,a){\n if(!inZone(z)||a===\"left\")return;if(a===\"cancel\"){setCommand(z,\"interact\",{enabled:true});enableInvite(z);return;}if(a!==\"ok\")return;var p=phase();\n if(p===\"c-lock\"&&z===get(\"curCache\")){minigame(\"echo-lock\",\"fz-lock-net\",\"3x3\",{leave:\"warn\",seconds:30,zone:z,text:\"Вернись к тайнику!\"});}\n else if(p===\"c-take\"&&z===get(\"curCache\")){give(\"fz-receiver-1\");retire(z);done(\"c-hand\");message(\"Приёмник\",\"Возьми его в руку через рюкзак — он включится. Чем сильнее сигнал и чаще щелчки, тем ближе маяк.\",\"Взять приёмник в руку.\");}\n else if(p===\"c-beacon\"&&z===get(\"beacon\")&&inHand(\"fz-receiver-1\")){give(\"fz-beacon-1\");retire(z);setCommand(\"fz-receiver-1\",\"help\",{hidden:true});done(\"c-back\");guide(0);message(\"Маяк в рюкзаке\",\"Возвращайся к Куратору.\",\"Сдать маяк и приёмник.\");}\n else if(p===\"s-cache\"&&get(\"sCaches\").indexOf(z)>=0&&get(\"sDone\").indexOf(z)<0){var i=get(\"sCaches\").indexOf(z),list=get(\"sDone\");list.push(z);set(\"sDone\",list);var txt=\"Пусто. Ничего полезного.\";if(i===0||i===1){var ns=parts.slice(i*3,i*3+3);ns.forEach(function(k){spawn(k,\"player\");});txt=\"Найдены: \"+partNames.slice(i*3,i*3+3).join(\", \")+ \".\";}else if(i===4){set(\"foreign\",[spawn(\"fz2-unknown-a\",\"player\"),spawn(\"fz2-unknown-b\",\"player\")]);txt=\"Незнакомая плата и модуль. Надо показать Учёному.\";}retire(z);if(list.length===5){navOff();done(\"s-check\");guide(1);message(\"Обыскано 5 из 5 · находок 3\",txt,\"Вернуться к Учёному.\");}else{recommend();message(\"Обыскано \"+list.length+\" из 5\",txt,\"Проверить оставшиеся объекты.\");}}\n else if(p===\"s-return\"&&z===get(\"sCaches\")[4]){var ids=get(\"foreign\");if(!ids.every(function(id){return has(id);}))return;ids.forEach(function(id){place(id,z);setItemHidden(id,true);setCommand(id,\"take\",{hidden:true});});retire(z);done(\"s-report\");guide(1);message(\"Возврат выполнен\",\"Оба предмета на месте.\",\"Доложить Учёному.\");}\n else if(p===\"s-deploy\"&&z===get(\"anomaly\")&&has(get(\"device\"))){var id=get(\"device\");setProp(id,\"since\",now());setCommand(id,\"take\",{enabled:false,reason:\"Идёт исследование\"});place(id,z);disableInvite(z);done(\"s-wait\");setProgress(\"s-wait\",\"Исследование, секунд\",0,180);timer(\"research\",180);timer(\"progress\",1);message(\"Исследование\",\"Прибор работает три минуты.\",\"Дождаться результата.\");}\n else if(p===\"s-retrieve\"&&z===get(\"anomaly\")){var id=get(\"device\");setItemHidden(id,true);place(id,get(\"sTarget\"));retire(z);done(\"s-vanish\");guide(1);message(\"Прибор исчез\",\"Что за чертовщина? Прибора здесь нет!\",\"Сообщить Учёному.\");}\n else if(p===\"s-take\"&&z===get(\"sTarget\")&&inHand(\"fz-receiver-2\")){give(get(\"device\"));retire(z);done(\"s-submit\");guide(1);message(\"Прибор найден\",\"Нужно отнести его Учёному.\",\"Сдать прибор, приёмник и лист.\");}\n else if([\"e1\",\"e2\",\"e3\",\"e4\",\"e5\"].indexOf(p)>=0&&z===get(\"eCaches\")[Number(p.slice(1))-1]){var i=Number(p.slice(1));give(\"fragment\"+i);retire(z);navOff();if(i===5){done(\"e-map\");guide(2);message(\"Пять фрагментов\",\"Все фрагменты собраны.\",\"Вернуться к Инженеру.\");}else{done(\"e\"+(i+1));eNext();}}\n else if(p===\"e-take\"&&z===get(\"artifactZone\")&&has(\"detector-item\")&&has(\"map-item\")&&inZone(get(\"region\"))){give(\"artifact-item\");navOff();retire(z);ghHide();retire(get(\"region\"));done(\"e-submit\");guide(2);message(\"Озарение\",\"Возможно, именно этот объект перемещает приборы Учёного. Нужно показать его Инженеру.\");}\n}\nonMinigameEnd(\"echo-lock\",function(r){if(phase()!==\"c-lock\")return;if(r===\"solved\"){done(\"c-take\");message(\"Замок открыт\",\"Забери содержимое тайника.\");interact(get(\"curCache\"));}else{setCommand(get(\"curCache\"),\"interact\",{enabled:true});message(\"Замок\",\"Не вышло? Попробуй ещё раз.\");}});\nonTimer(\"progress\",function(){if(phase()!==\"s-wait\")return;setProgress(\"s-wait\",\"Исследование, секунд\",Math.min(180,Math.floor((now()-prop(get(\"device\"),\"since\"))/1000)),180);timer(\"progress\",1);});\nonTimer(\"research\",function(){if(phase()!==\"s-wait\")return;var elapsed=now()-prop(get(\"device\"),\"since\");if(elapsed<180000){timer(\"research\",Math.ceil((180000-elapsed)/1000));return;}setProp(get(\"device\"),\"data\",elapsed);stopTimer(\"progress\");done(\"s-retrieve\");enableInvite(get(\"anomaly\"));message(\"Исследование завершено\",\"Замер закончен.\",\"Вернуться и забрать прибор.\");if(inZone(get(\"anomaly\")))interact(get(\"anomaly\"));});\nallZones.forEach(function(z){\n if(z.indexOf(\"sector\")===0){onEnter(z,function(){if(z===get(\"region\"))regionEnter();});onExit(z,function(){if(z===get(\"region\")){clearGlitch();if(phase()===\"e-hunt\"||phase()===\"e-take\"){navOff();retire(get(\"artifactZone\"));}}});return;}\n onEnter(z,function(){radioFound();interact(z);});\n onExit(z,function(){unask(\"ask-\"+z);if([\"e1\",\"e2\",\"e3\",\"e4\",\"e5\"].indexOf(phase())>=0&&get(\"eCaches\")[Number(phase().slice(1))-1]===z){hideZone(z);disableInvite(z);}if((phase()===\"e-hunt\"||phase()===\"e-take\")&&z===get(\"artifactZone\")){hideZone(z);disableInvite(z);}});\n onCommand(z,\"interact\",function(){interact(z);});onAnswer(\"ask-\"+z,function(a){answer(z,a);});\n});\n",
   "mode": "code"
- }
+ },
+ "version": "0.2.0"
 }
