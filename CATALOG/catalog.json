@@ -11,13 +11,13 @@
    "area": "Аэродром Brand",
    "author": "claude",
    "status": "lab",
-   "version": "0.4.3",
+   "version": "0.4.4",
    "updated": "2027-01-01",
    "generator": "kordon-v1",
    "questId": "q-kordon",
-   "questTitle": "Кордон · мир тестировщика · v0.4.3 · Brand",
+   "questTitle": "Кордон · мир тестировщика · v0.4.4 · Brand",
    "file": "items/kordon-brand/quest.json",
-   "bytes": 101068
+   "bytes": 101098
   },
   {
    "slug": "whats-new-2-brand",
@@ -28,12 +28,12 @@
    "area": "Аэродром Brand",
    "author": "claude",
    "status": "lab",
-   "version": "0.99.34 · 7",
+   "version": "0.99.34 · 7.1",
    "updated": "2026-12-31",
    "questId": "q-whats-new-2-brand",
    "questTitle": "Что нового · v0.99.26–34 · аэродром Brand · район тайников",
    "file": "items/whats-new-2-brand/quest.json",
-   "bytes": 18111
+   "bytes": 15331
   },
   {
    "slug": "whats-new-1-brand",
@@ -60,12 +60,12 @@
    "area": "Аэродром Brand",
    "author": "claude",
    "status": "field",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "updated": "2026-12-27",
    "questId": "q-echo-cycle01-brand",
    "questTitle": "Эхо периметра · замкнутые циклы · аэродром Brand v0.2.0",
    "file": "items/echo-cycles-brand/quest.json",
-   "bytes": 155314
+   "bytes": 122813
   }
  ]
 }
